@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-02T21:27:23.293+08:00",
+  "last_updated": "2026-12-04T01:43:44.738+08:00",
   "now_playing": [
     {
       "id": 1300968,
@@ -10,7 +10,7 @@
       "posterPath": "https://image.tmdb.org/t/p/w500/r47dh8cGfgJ7yCq07oBY7bS1sKs.jpg",
       "backdropPath": "https://image.tmdb.org/t/p/w500/oRsu3HqtGOQlPZIIT0XLYGf0Z60.jpg",
       "releaseDate": "2026-11-20",
-      "rating": 7.7,
+      "rating": 7.6,
       "mediaType": "movie"
     },
     {
@@ -22,7 +22,7 @@
       "posterPath": "https://image.tmdb.org/t/p/w500/8AKvV4bJsfUBUZ7cgW41iv3EYaG.jpg",
       "backdropPath": "https://image.tmdb.org/t/p/w500/f1TVhqJJdxMvUsUDuKHS0ekgYkk.jpg",
       "releaseDate": "2026-11-27",
-      "rating": 7.4,
+      "rating": 7.501,
       "mediaType": "movie"
     },
     {
@@ -34,19 +34,7 @@
       "posterPath": "https://image.tmdb.org/t/p/w500/jsAhBolI6Rn9Iva635bNf27rJc2.jpg",
       "backdropPath": "https://image.tmdb.org/t/p/w500/wdjW11Tp4w9EfDBxbjyBJvDVHDA.jpg",
       "releaseDate": "2026-11-27",
-      "rating": 6.441,
-      "mediaType": "movie"
-    },
-    {
-      "id": 1195803,
-      "type": "tmdb",
-      "title": "编个丈夫",
-      "originalTitle": "Wicker",
-      "description": "海边小镇里有一个身上散发臭味的打渔女，饱受狭隘的邻居嘲讽，而她为自己找了个柳条做成的丈夫。这段离经叛道的爱情在保守的小镇里引起了怒火、嫉妒和轩然大波。",
-      "posterPath": "https://image.tmdb.org/t/p/w500/2cmkk84vXmcQWtjAurvHuvgD53Z.jpg",
-      "backdropPath": "https://image.tmdb.org/t/p/w500/9vVJCgiUJXbUSFOz1P4QOxHYnUU.jpg",
-      "releaseDate": "2026-12-05",
-      "rating": 7.5,
+      "rating": 6.518,
       "mediaType": "movie"
     },
     {
@@ -58,7 +46,19 @@
       "posterPath": "https://image.tmdb.org/t/p/w500/aYKyogZGZmrdn5QdEzPvViBkkVZ.jpg",
       "backdropPath": "https://image.tmdb.org/t/p/w500/eZ239CUp1d6OryZEBPnO2n87gMG.jpg",
       "releaseDate": "2024-03-08",
-      "rating": 8.144,
+      "rating": 8.145,
+      "mediaType": "movie"
+    },
+    {
+      "id": 1195803,
+      "type": "tmdb",
+      "title": "编个丈夫",
+      "originalTitle": "Wicker",
+      "description": "海边小镇里有一个身上散发臭味的打渔女，饱受狭隘的邻居嘲讽，而她为自己找了个柳条做成的丈夫。这段离经叛道的爱情在保守的小镇里引起了怒火、嫉妒和轩然大波。",
+      "posterPath": "https://image.tmdb.org/t/p/w500/2cmkk84vXmcQWtjAurvHuvgD53Z.jpg",
+      "backdropPath": "https://image.tmdb.org/t/p/w500/9vVJCgiUJXbUSFOz1P4QOxHYnUU.jpg",
+      "releaseDate": "2026-12-05",
+      "rating": 7.6,
       "mediaType": "movie"
     },
     {
@@ -82,7 +82,7 @@
       "posterPath": "https://image.tmdb.org/t/p/w500/6qBLbcj7kM2pkrkGHAOwcleVVqy.jpg",
       "backdropPath": "https://image.tmdb.org/t/p/w500/9y9o686DsQg0KzPtERzcW7Cf8IE.jpg",
       "releaseDate": "2026-11-06",
-      "rating": 7.368,
+      "rating": 7.385,
       "mediaType": "movie"
     },
     {
@@ -126,23 +126,11 @@
       "type": "tmdb",
       "title": "目击者约瑟芬",
       "originalTitle": "Josephine",
-      "description": "8岁的约瑟芬在金门公园意外目睹了一起犯罪事件后，为了重新掌控自己的安全，她做出了一些过激的行为，而成年人却无力安慰她。 编剧兼导演贝丝·德·阿劳霍以紧张、震撼且极具同理心的笔触，描绘了一位年轻女孩在遭遇暴力后，内心涌现出难以摆脱的恐惧和愤怒，她既无法逃避，也无法完全理解这种恐惧和愤怒。格雷塔·佐祖拉精准的摄影技巧加剧了这种不安感，她频繁地将我们置于约瑟芬脆弱而沮丧的视角，影片以大胆而独特的视觉语言，展现了这段经历如何持续地困扰着她。 梅森·里夫斯饰演的约瑟芬细腻动人，表演充满探索精神。查宁·塔图姆和嘉玛·陈分别饰演她那极力保护女儿的父亲和敏感的母亲，他们深情演绎了这对父母，他们全心全意地爱着这个身处困境却又深爱着的孩子，却无力应对家庭即将面临的巨变。菲利普·埃廷格在一个至关重要且复杂的配角中贡献了令人难忘的表演。",
+      "description": "8岁的约瑟芬在公园目睹了一场残酷的意外事件，这场经历彻底改变了她的童年，恐惧与焦虑从此如影随形。父亲与母亲拼尽全力守护女儿，却束手无策。一道残酷的两难摆在全家面前：想要将施暴者绳之以法，就必须让年幼的她站上法庭 作证。",
       "posterPath": "https://image.tmdb.org/t/p/w500/alBLQvssdxxhdQaghXVG6EhWRi5.jpg",
       "backdropPath": "https://image.tmdb.org/t/p/w500/mFC8CT6L6PaoPc3s8WpvALPNLRD.jpg",
       "releaseDate": "2026-12-04",
       "rating": 9,
-      "mediaType": "movie"
-    },
-    {
-      "id": 1720486,
-      "type": "tmdb",
-      "title": "史迪奇抓喵喵",
-      "originalTitle": "Lilo & Scratch",
-      "description": "故事设定在2002年原作之后：史迪奇终于在新家庭中过上了幸福安稳的日子，直到莉萝带回家一位新成员——一只粉色的外星小猫喵喵琦。这位新成员捣乱成性、光芒四射，无孔不入地渗透进史迪奇的生活，把他的整个世界搅了个天翻地覆。",
-      "posterPath": "https://image.tmdb.org/t/p/w500/1XaadQbZVQ27Kk2aekVYC1nUlLX.jpg",
-      "backdropPath": "https://image.tmdb.org/t/p/w500/iYivIgRjEbxsS3Jgt64k4zpCTyv.jpg",
-      "releaseDate": "2026-11-27",
-      "rating": 6.6,
       "mediaType": "movie"
     },
     {
@@ -154,7 +142,19 @@
       "posterPath": "https://image.tmdb.org/t/p/w500/ytOxdx2jwJtRgx8jc0kUqp6HMnD.jpg",
       "backdropPath": "https://image.tmdb.org/t/p/w500/4t8IXJF4umwCfbdpeKLvlN3zkKp.jpg",
       "releaseDate": "2026-11-28",
-      "rating": 7.221,
+      "rating": 7.218,
+      "mediaType": "movie"
+    },
+    {
+      "id": 1720486,
+      "type": "tmdb",
+      "title": "史迪奇抓喵喵",
+      "originalTitle": "Lilo & Scratch",
+      "description": "故事设定在2002年原作之后：史迪奇终于在新家庭中过上了幸福安稳的日子，直到莉萝带回家一位新成员——一只粉色的外星小猫喵喵琦。这位新成员捣乱成性、光芒四射，无孔不入地渗透进史迪奇的生活，把他的整个世界搅了个天翻地覆。",
+      "posterPath": "https://image.tmdb.org/t/p/w500/1XaadQbZVQ27Kk2aekVYC1nUlLX.jpg",
+      "backdropPath": "https://image.tmdb.org/t/p/w500/iYivIgRjEbxsS3Jgt64k4zpCTyv.jpg",
+      "releaseDate": "2026-11-27",
+      "rating": 6.545,
       "mediaType": "movie"
     },
     {
@@ -170,15 +170,15 @@
       "mediaType": "movie"
     },
     {
-      "id": 1603262,
+      "id": 1650345,
       "type": "tmdb",
-      "title": "珠穆朗玛：云中彼岸",
-      "originalTitle": "Everest: The Other Side",
-      "description": "真实记录登山滑雪运动员吉姆·莫里森于2025年10月成功沿珠穆朗玛峰北坡霍恩拜因雪沟登顶，并成为全球首位在该危险路线完成滑雪速降的历史性壮举。",
-      "posterPath": "https://image.tmdb.org/t/p/w500/cWbDLsCIChns73qh5Gd6u2e5zQ4.jpg",
-      "backdropPath": "https://image.tmdb.org/t/p/w500/ySbav9wRhnA1yGadMIpoQnLgTq6.jpg",
-      "releaseDate": "2026-11-06",
-      "rating": 7,
+      "title": "指尖谋杀",
+      "originalTitle": "指尖谋杀",
+      "description": "　　一次随手敲击，正在无声吞噬每个人。 　　一段被篡改的影像流传开来，铺天盖地的流言将当事人陈云舒（周依然 饰）推向社会性死亡，无差别围猎不断发酵。始料未及的突发事件层层叠加，反转频出，未婚夫王铮（梁靖康 饰）、检察官丁凡（周放 饰）、好友俞蓉（曾梦雪 饰）等等，越来越多的人被卷入，事态向着更加扑朔迷离的方向发展。受害者、加害者、旁观者、被牵连者，人人都拿着一把“指尖刀”，人人又都被“指尖刀”捅伤。是谁隐匿在黑暗中操控着这一切？真相又是什么？",
+      "posterPath": "https://image.tmdb.org/t/p/w500/ddIQCbb4NnEQ9HsVuokYgRqmH4T.jpg",
+      "backdropPath": "https://image.tmdb.org/t/p/w500/tPfsiWaYvcshAqMA6AjYcSMgl0D.jpg",
+      "releaseDate": "2026-11-28",
+      "rating": 6,
       "mediaType": "movie"
     },
     {
@@ -194,6 +194,18 @@
       "mediaType": "movie"
     },
     {
+      "id": 1603262,
+      "type": "tmdb",
+      "title": "珠穆朗玛：云中彼岸",
+      "originalTitle": "Everest: The Other Side",
+      "description": "真实记录登山滑雪运动员吉姆·莫里森于2025年10月成功沿珠穆朗玛峰北坡霍恩拜因雪沟登顶，并成为全球首位在该危险路线完成滑雪速降的历史性壮举。",
+      "posterPath": "https://image.tmdb.org/t/p/w500/cWbDLsCIChns73qh5Gd6u2e5zQ4.jpg",
+      "backdropPath": "https://image.tmdb.org/t/p/w500/ySbav9wRhnA1yGadMIpoQnLgTq6.jpg",
+      "releaseDate": "2026-11-06",
+      "rating": 6.333,
+      "mediaType": "movie"
+    },
+    {
       "id": 18672,
       "type": "tmdb",
       "title": "笑傲江湖2：东方不败",
@@ -206,15 +218,15 @@
       "mediaType": "movie"
     },
     {
-      "id": 1650345,
+      "id": 1841905,
       "type": "tmdb",
-      "title": "指尖谋杀",
-      "originalTitle": "指尖谋杀",
-      "description": "　　一次随手敲击，正在无声吞噬每个人。 　　一段被篡改的影像流传开来，铺天盖地的流言将当事人陈云舒（周依然 饰）推向社会性死亡，无差别围猎不断发酵。始料未及的突发事件层层叠加，反转频出，未婚夫王铮（梁靖康 饰）、检察官丁凡（周放 饰）、好友俞蓉（曾梦雪 饰）等等，越来越多的人被卷入，事态向着更加扑朔迷离的方向发展。受害者、加害者、旁观者、被牵连者，人人都拿着一把“指尖刀”，人人又都被“指尖刀”捅伤。是谁隐匿在黑暗中操控着这一切？真相又是什么？",
-      "posterPath": "https://image.tmdb.org/t/p/w500/ddIQCbb4NnEQ9HsVuokYgRqmH4T.jpg",
-      "backdropPath": "https://image.tmdb.org/t/p/w500/tPfsiWaYvcshAqMA6AjYcSMgl0D.jpg",
-      "releaseDate": "2026-11-28",
-      "rating": 6,
+      "title": "像风一样自由",
+      "originalTitle": "像风一样自由",
+      "description": "女主角伊娜(屈菁菁饰)和未婚夫古兵(范逸臣饰)历经7年的爱情长跑后，终于决定走入婚姻的殿堂。然而在婚礼前夕，伊娜却打包行装只身奔赴古老的村落……",
+      "posterPath": "https://image.tmdb.org/t/p/w500/1cuvc6ovOqBrEm6Nxtvu9doY7tK.jpg",
+      "backdropPath": "https://image.tmdb.org/t/p/w500/lEyluO4WrXLnlhJt4E4vDU7C96F.jpg",
+      "releaseDate": "2026-11-27",
+      "rating": 0,
       "mediaType": "movie"
     },
     {
@@ -227,18 +239,6 @@
       "backdropPath": "https://image.tmdb.org/t/p/w500/my0Be7yOeJzSaVBh77b7cyXE97a.jpg",
       "releaseDate": "2026-12-05",
       "rating": 7,
-      "mediaType": "movie"
-    },
-    {
-      "id": 1841905,
-      "type": "tmdb",
-      "title": "像风一样自由",
-      "originalTitle": "像风一样自由",
-      "description": "女主角伊娜(屈菁菁饰)和未婚夫古兵(范逸臣饰)历经7年的爱情长跑后，终于决定走入婚姻的殿堂。然而在婚礼前夕，伊娜却打包行装只身奔赴古老的村落……",
-      "posterPath": "https://image.tmdb.org/t/p/w500/1cuvc6ovOqBrEm6Nxtvu9doY7tK.jpg",
-      "backdropPath": "https://image.tmdb.org/t/p/w500/lEyluO4WrXLnlhJt4E4vDU7C96F.jpg",
-      "releaseDate": "2026-11-27",
-      "rating": 0,
       "mediaType": "movie"
     }
   ],
