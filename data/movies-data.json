@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-09T09:35:47.542+08:00",
+  "last_updated": "2026-12-10T14:01:32.235+08:00",
   "now_playing": [
     {
       "id": 1003596,
@@ -19,10 +19,10 @@
       "title": "泥面人",
       "originalTitle": "Clayface",
       "description": "马特·哈根曾是哥谭街头一个出身平凡的少年，一路飞升为好莱坞当红巨星，却因当地黑帮头目的残暴行径惨遭毁容，星途戛然而止。马特被团队抛弃，一无所有之时，一种前沿疗法竟奇迹般帮他恢复了容貌……",
-      "posterPath": "https://image.tmdb.org/t/p/w500/8AKvV4bJsfUBUZ7cgW41iv3EYaG.jpg",
+      "posterPath": "https://image.tmdb.org/t/p/w500/lyCEs8sX2dB5vX02Vab5UJq22ix.jpg",
       "backdropPath": "https://image.tmdb.org/t/p/w500/f1TVhqJJdxMvUsUDuKHS0ekgYkk.jpg",
       "releaseDate": "2026-11-27",
-      "rating": 7.666,
+      "rating": 7.701,
       "mediaType": "movie"
     },
     {
@@ -34,7 +34,7 @@
       "posterPath": "https://image.tmdb.org/t/p/w500/r47dh8cGfgJ7yCq07oBY7bS1sKs.jpg",
       "backdropPath": "https://image.tmdb.org/t/p/w500/aqFZcr2dxSZ2UwWSo1WC6C0rwDf.jpg",
       "releaseDate": "2026-11-20",
-      "rating": 7.638,
+      "rating": 7.636,
       "mediaType": "movie"
     },
     {
@@ -46,19 +46,7 @@
       "posterPath": "https://image.tmdb.org/t/p/w500/aYKyogZGZmrdn5QdEzPvViBkkVZ.jpg",
       "backdropPath": "https://image.tmdb.org/t/p/w500/eZ239CUp1d6OryZEBPnO2n87gMG.jpg",
       "releaseDate": "2024-03-08",
-      "rating": 8.146,
-      "mediaType": "movie"
-    },
-    {
-      "id": 1538497,
-      "type": "tmdb",
-      "title": "魔法秘境",
-      "originalTitle": "Hexed",
-      "description": "一名冲动、不拘一格的少女比莉意外发现自己拥有隐藏的魔法能力，由此进入广阔的女巫王国赫克塞。她与谨慎的母亲艾丽丝联手，揭开可能改变女巫世界的家族秘密。",
-      "posterPath": "https://image.tmdb.org/t/p/w500/jsAhBolI6Rn9Iva635bNf27rJc2.jpg",
-      "backdropPath": "https://image.tmdb.org/t/p/w500/wdjW11Tp4w9EfDBxbjyBJvDVHDA.jpg",
-      "releaseDate": "2026-11-27",
-      "rating": 6.4,
+      "rating": 8.147,
       "mediaType": "movie"
     },
     {
@@ -74,6 +62,18 @@
       "mediaType": "movie"
     },
     {
+      "id": 1538497,
+      "type": "tmdb",
+      "title": "魔法秘境",
+      "originalTitle": "Hexed",
+      "description": "一名冲动、不拘一格的少女比莉意外发现自己拥有隐藏的魔法能力，由此进入广阔的女巫王国赫克塞。她与谨慎的母亲艾丽丝联手，揭开可能改变女巫世界的家族秘密。",
+      "posterPath": "https://image.tmdb.org/t/p/w500/jsAhBolI6Rn9Iva635bNf27rJc2.jpg",
+      "backdropPath": "https://image.tmdb.org/t/p/w500/wdjW11Tp4w9EfDBxbjyBJvDVHDA.jpg",
+      "releaseDate": "2026-11-27",
+      "rating": 6.397,
+      "mediaType": "movie"
+    },
+    {
       "id": 1195803,
       "type": "tmdb",
       "title": "编个丈夫",
@@ -82,7 +82,7 @@
       "posterPath": "https://image.tmdb.org/t/p/w500/2cmkk84vXmcQWtjAurvHuvgD53Z.jpg",
       "backdropPath": "https://image.tmdb.org/t/p/w500/9vVJCgiUJXbUSFOz1P4QOxHYnUU.jpg",
       "releaseDate": "2026-12-05",
-      "rating": 7.6,
+      "rating": 7.616,
       "mediaType": "movie"
     },
     {
@@ -92,21 +92,21 @@
       "originalTitle": "The Cat in the Hat",
       "description": "改编自苏斯博士创作的同名儿童绘本。一只古灵精怪的猫接到最艰巨的任务：帮助一对因搬家而闷闷不乐的兄妹加比和塞巴斯蒂安重拾快乐。这场充满魔法与恶作剧的冒险，也可能成为他证明自己的最后机会，否则就将失去魔法帽。",
       "posterPath": "https://image.tmdb.org/t/p/w500/6qBLbcj7kM2pkrkGHAOwcleVVqy.jpg",
-      "backdropPath": "https://image.tmdb.org/t/p/w500/tqaEZxmZyzvN0bPXHRKmJHxXVVe.jpg",
+      "backdropPath": "https://image.tmdb.org/t/p/w500/9QkFzfMS35nj21MMzqmLkfQq55a.jpg",
       "releaseDate": "2026-11-06",
-      "rating": 7.333,
+      "rating": 7.3,
       "mediaType": "movie"
     },
     {
-      "id": 1316427,
+      "id": 1299329,
       "type": "tmdb",
-      "title": "七犬特攻：沙漠惊天",
-      "originalTitle": "7 كلاب",
-      "description": "国际刑警精英特工哈立德（艾哈迈德·埃兹 饰）成功逮捕了国际神秘犯罪集团“七犬（7 Dogs）”的高层头目加利（卡里姆·阿卜杜勒·阿齐兹 饰）。一年后，该集团再次抬头，并开始在跨国市场大肆分销一种名为“粉红女郎（Pink Lady）”的致命新型合成毒品。由于局势失控，哈立德被迫与被囚禁的加利达成一项极具风险的不信任合作，依靠加利对集团内部的了解来瓦解这个庞大的网络。两人在多名国际特工的协助下，辗转于沙特利雅得、上海、孟买、拉斯维加斯等多个国际大都市，在充满背叛、爆炸与暗杀的险境中与欧洲毒枭朱莉娅（莫妮卡·贝鲁奇 饰）及其他幕后势力展开殊死搏斗。",
-      "posterPath": "https://image.tmdb.org/t/p/w500/a7Nb9825KlAIjlrSOsZAIkRiqJl.jpg",
-      "backdropPath": "https://image.tmdb.org/t/p/w500/4atbuigi6il1dEMSt3BkR8RvmV6.jpg",
-      "releaseDate": "2026-11-28",
-      "rating": 5.4,
+      "title": "目击者约瑟芬",
+      "originalTitle": "Josephine",
+      "description": "8岁的约瑟芬在公园目睹了一场残酷的意外事件，这场经历彻底改变了她的童年，恐惧与焦虑从此如影随形。父亲与母亲拼尽全力守护女儿，却束手无策。一道残酷的两难摆在全家面前：想要将施暴者绳之以法，就必须让年幼的她站上法庭 作证。",
+      "posterPath": "https://image.tmdb.org/t/p/w500/alBLQvssdxxhdQaghXVG6EhWRi5.jpg",
+      "backdropPath": "https://image.tmdb.org/t/p/w500/mFC8CT6L6PaoPc3s8WpvALPNLRD.jpg",
+      "releaseDate": "2026-12-04",
+      "rating": 8.692,
       "mediaType": "movie"
     },
     {
@@ -122,15 +122,15 @@
       "mediaType": "movie"
     },
     {
-      "id": 1299329,
+      "id": 1316427,
       "type": "tmdb",
-      "title": "目击者约瑟芬",
-      "originalTitle": "Josephine",
-      "description": "8岁的约瑟芬在公园目睹了一场残酷的意外事件，这场经历彻底改变了她的童年，恐惧与焦虑从此如影随形。父亲与母亲拼尽全力守护女儿，却束手无策。一道残酷的两难摆在全家面前：想要将施暴者绳之以法，就必须让年幼的她站上法庭 作证。",
-      "posterPath": "https://image.tmdb.org/t/p/w500/alBLQvssdxxhdQaghXVG6EhWRi5.jpg",
-      "backdropPath": "https://image.tmdb.org/t/p/w500/mFC8CT6L6PaoPc3s8WpvALPNLRD.jpg",
-      "releaseDate": "2026-12-04",
-      "rating": 8.692,
+      "title": "七犬特攻：沙漠惊天",
+      "originalTitle": "7 كلاب",
+      "description": "国际刑警精英特工哈立德（艾哈迈德·埃兹 饰）成功逮捕了国际神秘犯罪集团“七犬（7 Dogs）”的高层头目加利（卡里姆·阿卜杜勒·阿齐兹 饰）。一年后，该集团再次抬头，并开始在跨国市场大肆分销一种名为“粉红女郎（Pink Lady）”的致命新型合成毒品。由于局势失控，哈立德被迫与被囚禁的加利达成一项极具风险的不信任合作，依靠加利对集团内部的了解来瓦解这个庞大的网络。两人在多名国际特工的协助下，辗转于沙特利雅得、上海、孟买、拉斯维加斯等多个国际大都市，在充满背叛、爆炸与暗杀的险境中与欧洲毒枭朱莉娅（莫妮卡·贝鲁奇 饰）及其他幕后势力展开殊死搏斗。",
+      "posterPath": "https://image.tmdb.org/t/p/w500/a7Nb9825KlAIjlrSOsZAIkRiqJl.jpg",
+      "backdropPath": "https://image.tmdb.org/t/p/w500/4atbuigi6il1dEMSt3BkR8RvmV6.jpg",
+      "releaseDate": "2026-11-28",
+      "rating": 5.528,
       "mediaType": "movie"
     },
     {
@@ -170,6 +170,18 @@
       "mediaType": "movie"
     },
     {
+      "id": 1241803,
+      "type": "tmdb",
+      "title": "悲惨世界",
+      "originalTitle": "Les Misérables",
+      "description": "改编自维克多·雨果同名小说。冉·阿让因偷窃面包服刑19年后获释，决心改过自新，以新身份成为受人尊敬的乡绅。他承诺照顾濒死女工芳汀的女儿珂赛特，却始终遭到警探沙威的追捕。在动荡的革命巴黎，冉·阿让为保护珂赛特而踏上救赎之路。",
+      "posterPath": "https://image.tmdb.org/t/p/w500/4BXPzuodW6MLFbd8WCUugwGnRFW.jpg",
+      "backdropPath": "https://image.tmdb.org/t/p/w500/2IAY24dGrbGnafJ3ENXmCDTDvxg.jpg",
+      "releaseDate": "2026-11-28",
+      "rating": 6.995,
+      "mediaType": "movie"
+    },
+    {
       "id": 1603262,
       "type": "tmdb",
       "title": "珠穆朗玛：云中彼岸",
@@ -194,18 +206,6 @@
       "mediaType": "movie"
     },
     {
-      "id": 1241803,
-      "type": "tmdb",
-      "title": "悲惨世界",
-      "originalTitle": "Les Misérables",
-      "description": "改编自维克多·雨果同名小说。冉·阿让因偷窃面包服刑19年后获释，决心改过自新，以新身份成为受人尊敬的乡绅。他承诺照顾濒死女工芳汀的女儿珂赛特，却始终遭到警探沙威的追捕。在动荡的革命巴黎，冉·阿让为保护珂赛特而踏上救赎之路。",
-      "posterPath": "https://image.tmdb.org/t/p/w500/4BXPzuodW6MLFbd8WCUugwGnRFW.jpg",
-      "backdropPath": "https://image.tmdb.org/t/p/w500/2IAY24dGrbGnafJ3ENXmCDTDvxg.jpg",
-      "releaseDate": "2026-11-28",
-      "rating": 6.951,
-      "mediaType": "movie"
-    },
-    {
       "id": 1650345,
       "type": "tmdb",
       "title": "指尖谋杀",
@@ -214,7 +214,7 @@
       "posterPath": "https://image.tmdb.org/t/p/w500/ddIQCbb4NnEQ9HsVuokYgRqmH4T.jpg",
       "backdropPath": "https://image.tmdb.org/t/p/w500/tPfsiWaYvcshAqMA6AjYcSMgl0D.jpg",
       "releaseDate": "2026-11-28",
-      "rating": 6.5,
+      "rating": 6,
       "mediaType": "movie"
     },
     {
@@ -238,7 +238,7 @@
       "posterPath": "https://image.tmdb.org/t/p/w500/xqu6u29ToxZos0PojcgXy2hEx9b.jpg",
       "backdropPath": "https://image.tmdb.org/t/p/w500/my0Be7yOeJzSaVBh77b7cyXE97a.jpg",
       "releaseDate": "2026-12-05",
-      "rating": 6.375,
+      "rating": 6.857,
       "mediaType": "movie"
     }
   ],
@@ -264,78 +264,54 @@
       "posterPath": "https://image.tmdb.org/t/p/w500/KDlLzHTTE7vjplaXT5SfRZahwZ.jpg",
       "backdropPath": "https://image.tmdb.org/t/p/w500/Ab0xvjvnZIbqKUItfX08jf1qH17.jpg",
       "releaseDate": "2026-12-19",
+      "rating": 7.3,
+      "mediaType": "movie"
+    },
+    {
+      "id": 1300926,
+      "type": "tmdb",
+      "title": "愤怒的小鸟3",
+      "originalTitle": "The Angry Birds Movie 3",
+      "description": "不会飞的鸟儿们世世代代生活在鸟岛，过着平静的生活。脾气火爆、长着一对招牌粗眉毛的胖红，如今已经和心爱的炫舞银结为夫妻，还当上了三个孩子的爸爸！然而，养育孩子可没那么容易。面对好奇心旺盛、正值高中年纪的儿子格莱德，以及正处于青春叛逆期的女儿琼，胖红常常感到头疼不已。偏偏这时候，炫舞银决定重返职场，照顾家中年幼的小儿子奥利的重任便落在了胖红一个人身上。面对毫无经验的育儿生活，胖红不得不手忙脚乱地应对各种挑战。 可就在这时，鸟岛有史以来最大的危机降临了……",
+      "posterPath": "https://image.tmdb.org/t/p/w500/99BuTG4IzbOeCDjoKuiR49LBzKF.jpg",
+      "backdropPath": "https://image.tmdb.org/t/p/w500/ieAytQ8YcWEZGQpbBy7vHVddwd.jpg",
+      "releaseDate": "2026-12-31",
       "rating": 0,
       "mediaType": "movie"
     },
     {
-      "id": 1165366,
+      "id": 1710414,
       "type": "tmdb",
-      "title": "戴高乐之战：淬炼时代",
-      "originalTitle": "La Bataille de Gaulle : L’Âge de fer",
-      "description": "传记片《戴高乐之战》两部曲第一部。1940年6月，法国战败并签署停战协定。戴高乐将军拒绝投降，独自前往伦敦，试图说服世界继续抵抗。面对重重困境，英国、法国和非洲各地逐渐集结起反抗力量，为自由而战。",
-      "posterPath": "https://image.tmdb.org/t/p/w500/m5ZHHxx6g4AhSD30MIvibwhrPZ5.jpg",
-      "backdropPath": "https://image.tmdb.org/t/p/w500/eZA5G4Ahe02jpVnF3bzy02F5wqD.jpg",
-      "releaseDate": "2026-12-08",
-      "rating": 7.8,
-      "mediaType": "movie"
-    },
-    {
-      "id": 748681,
-      "type": "tmdb",
-      "title": "沧海琴声",
-      "originalTitle": "The Violinist",
-      "description": "一九三零年代的新加坡，菲与凯因音乐结缘，共同梦想登上世界顶尖舞台。然而战火席卷东南亚，两人被迫分离。凯投身保卫家园，将小提琴托付给菲，并承诺归来。数十年后，菲虽已成为著名小提琴家，却始终无法忘记失去的挚友与那段未曾放下的往事。",
-      "posterPath": "https://image.tmdb.org/t/p/w500/cg6y09U0NFbB1ey0vKq13CBDuZ1.jpg",
-      "backdropPath": "https://image.tmdb.org/t/p/w500/cM880xhKvr8vp7nfacFi8g6wWkG.jpg",
-      "releaseDate": "2026-12-12",
-      "rating": 0,
-      "mediaType": "movie"
-    },
-    {
-      "id": 1609560,
-      "type": "tmdb",
-      "title": "偷偷藏不住",
-      "originalTitle": "偷偷藏不住",
-      "description": "　　暗恋这件事，偷偷藏不住。  　　桑稚青春里最隐秘的少女心事，是喜欢上哥哥桑延的大学室友段嘉许。这份因为年龄差距不敢言说的青涩暗恋，被小桑稚笨拙地藏了起来，不敢让任何人发现。  　　几年后再度重逢，桑稚长大成为明媚阳光的模样，而段嘉许也在相处中因她身上的光芒而心动。曾经悄无声息的喜欢，终于变成了彼此心照不宣的悸动……",
-      "posterPath": "https://image.tmdb.org/t/p/w500/fPP5X3xlc94r5JsGBmrQYdNb9Xv.jpg",
-      "backdropPath": "https://image.tmdb.org/t/p/w500/2xbcQOwsef0CXToyoKozDB4Y9hc.jpg",
-      "releaseDate": "2026-12-12",
-      "rating": 0,
-      "mediaType": "movie"
-    },
-    {
-      "id": 1855273,
-      "type": "tmdb",
-      "title": "王俊凯 “当·潮汐漫溢”演唱会",
-      "originalTitle": "王俊凯 “当·潮汐漫溢”演唱会",
-      "description": "2026「当・潮汐漫溢」巡回演唱会，是王俊凯亲手构建的潮汐音乐宇宙，以日升月落、潮汐涌动为舞台概念。错落铺展的全新歌单，灯光与旋律交织，心跳在乐园盘旋，王俊凯释放无限音乐魅力，把舞台热浪搬上银幕。",
-      "posterPath": "https://image.tmdb.org/t/p/w500/aUAtFq8A5L6gH4gP5YucbMHVv6.jpg",
+      "title": "活久久",
+      "originalTitle": "活久久",
+      "description": "　　一纸癌症确诊书使得新婚夫妻大乔和孙倩的人生瞬间跌入谷底，爱情、事业、亲友的重压兜头而来。孙倩为自己取下新的名字“霍九九”，向命运宣战。在命途的终点前，他们用爱奏响生命的摇滚乐章，重新定义人生的维度。  　　影片根据真实故事改编。",
+      "posterPath": "https://image.tmdb.org/t/p/w500/3apeYCnkOcYabQZlygwPzP2MO26.jpg",
       "backdropPath": null,
-      "releaseDate": "2026-12-10",
+      "releaseDate": "2026-12-31",
       "rating": 0,
       "mediaType": "movie"
     },
     {
-      "id": 1856668,
+      "id": 1858633,
       "type": "tmdb",
-      "title": "园长妈妈",
-      "originalTitle": "园长妈妈",
-      "description": "电影将目光聚焦困境儿童，从“孤儿与事实无人抚养儿童”这一特殊、脆弱群体的养育问题，纪实呈现了湘西州慈爱园如何从生活照料、教育保障、心理辅导、素质拓展、就业帮扶等多方位铺就并托举这一特殊群体的成人成才之路",
-      "posterPath": "https://image.tmdb.org/t/p/w500/6pNq85EPnReQq00GCGQ7BJs4Liu.jpg",
+      "title": "五月天5525大电影：昨日重现",
+      "originalTitle": "五月天 5525 大電影：昨日重現",
+      "description": "聚焦巡回经典现场，定格最具共鸣的舞台时刻。电影收录巡演中最具代表性的舞台段落，包含跨年场烟火、彩带、万人合唱、全场灯海等经典画面。选择在跨年夜上映，是希望在年末时刻，用一场满载回忆的舞台影像，和听众一起整理时光、告别旧岁。",
+      "posterPath": "https://image.tmdb.org/t/p/w500/lntfx7gLGb4pU6BZT7lEhdPxpFc.jpg",
       "backdropPath": null,
-      "releaseDate": "2026-12-12",
+      "releaseDate": "2026-12-31",
       "rating": 0,
       "mediaType": "movie"
     },
     {
-      "id": 1843354,
+      "id": 1858780,
       "type": "tmdb",
-      "title": "灰耳朵也是勇士",
-      "originalTitle": "灰耳朵也是勇士",
-      "description": "影片致敬革命先辈、纪念中国工农红军长征胜利90周年，从战马与红军战士的双重视角切入，讲述一支红军小分队护送重要通信物资、在绝境中闯出生路的故事，展现了革命先辈坚定的信念与无畏的勇气。",
-      "posterPath": "https://image.tmdb.org/t/p/w500/8mSQl6YCDd05fWeSmNGjVT2lH7f.jpg",
+      "title": "骗我一辈子",
+      "originalTitle": "骗我一辈子",
+      "description": "　　中年音乐制作人骆阳与年轻的女歌手程心儿结婚后生下有音乐天赋的女儿骆可可。骆阳为创作的一首歌曲使得程心儿一炮而红。但由于夫妻俩工作繁忙而忽略女儿的照顾，一次意外导致骆可可高烧后失明，导致程心儿精神衰弱而失踪。  　　在记者围攻下，骆阳决定放弃一切搬到一个偏远的村庄独自照顾失明的女儿骆可可。虽然可可失明，但骆阳想尽办法营造了一个与世隔绝的童话世界让可可不知道自己与别的小朋友不一样。两人住的小村庄里与一群老人和留守儿童为邻。  　　程心儿身体恢复后，到处寻找骆阳与可可的下落。程心儿寻找到骆阳与骆可可时，两人对可可的教育方式有着不一样的价值观而产生矛盾。最后乐观勇敢的骆可可化解了骆阳与程心儿的心结。",
+      "posterPath": "https://image.tmdb.org/t/p/w500/tl8YoyKezc90MwpZN982iAZShUa.jpg",
       "backdropPath": null,
-      "releaseDate": "2026-12-12",
+      "releaseDate": "2026-12-31",
       "rating": 0,
       "mediaType": "movie"
     },
@@ -348,6 +324,18 @@
       "posterPath": "https://image.tmdb.org/t/p/w500/usqQj0X3WHtsCg5VjbMk5lZyzI0.jpg",
       "backdropPath": "https://image.tmdb.org/t/p/w500/5xdAB8SJAU3lJWCW7sUcmb2druB.jpg",
       "releaseDate": "2026-12-18",
+      "rating": 0,
+      "mediaType": "movie"
+    },
+    {
+      "id": 1866931,
+      "type": "tmdb",
+      "title": "见春天",
+      "originalTitle": "见春天",
+      "description": "　　改编自纵虎嗅花在晋江连载的小说《见春天》。\r 　　魏清越有一个执念，想要找到高中时给他写信的女孩江渡，但十八年来江渡却像人间蒸发一样不知所踪。终于，魏清越通过曾经让两人结缘的杂志找到了有关她的消息，也揭开了两人曾经炙热、真诚、互相慰藉却充满遗憾的青春。",
+      "posterPath": "https://image.tmdb.org/t/p/w500/6fkXVeUmCRW2hflKxM1Q8anx1jw.jpg",
+      "backdropPath": null,
+      "releaseDate": "2026-12-31",
       "rating": 0,
       "mediaType": "movie"
     }
