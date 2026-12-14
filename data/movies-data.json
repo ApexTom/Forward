@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-13T14:10:17.982+08:00",
+  "last_updated": "2026-12-14T14:00:10.468+08:00",
   "now_playing": [
     {
       "id": 1003596,
@@ -22,7 +22,7 @@
       "posterPath": "https://image.tmdb.org/t/p/w500/8AKvV4bJsfUBUZ7cgW41iv3EYaG.jpg",
       "backdropPath": "https://image.tmdb.org/t/p/w500/egKlexikp6Gty2xgd7TacPnS3oF.jpg",
       "releaseDate": "2026-11-27",
-      "rating": 7.7,
+      "rating": 7.708,
       "mediaType": "movie"
     },
     {
@@ -34,7 +34,7 @@
       "posterPath": "https://image.tmdb.org/t/p/w500/r47dh8cGfgJ7yCq07oBY7bS1sKs.jpg",
       "backdropPath": "https://image.tmdb.org/t/p/w500/aqFZcr2dxSZ2UwWSo1WC6C0rwDf.jpg",
       "releaseDate": "2026-11-20",
-      "rating": 7.628,
+      "rating": 7.61,
       "mediaType": "movie"
     },
     {
@@ -46,7 +46,7 @@
       "posterPath": "https://image.tmdb.org/t/p/w500/aYKyogZGZmrdn5QdEzPvViBkkVZ.jpg",
       "backdropPath": "https://image.tmdb.org/t/p/w500/24Ov8wnusgnzXwjV1eDm0Lzo5da.jpg",
       "releaseDate": "2024-03-08",
-      "rating": 8.1,
+      "rating": 8.145,
       "mediaType": "movie"
     },
     {
@@ -58,7 +58,7 @@
       "posterPath": "https://image.tmdb.org/t/p/w500/pJ39749QfmtCJELCct9JzMTtrjE.jpg",
       "backdropPath": "https://image.tmdb.org/t/p/w500/zRKQW58MBEY078AxkHxEJzUskCl.jpg",
       "releaseDate": "2021-10-22",
-      "rating": 7.8,
+      "rating": 7.788,
       "mediaType": "movie"
     },
     {
@@ -70,7 +70,7 @@
       "posterPath": "https://image.tmdb.org/t/p/w500/jsAhBolI6Rn9Iva635bNf27rJc2.jpg",
       "backdropPath": "https://image.tmdb.org/t/p/w500/wdjW11Tp4w9EfDBxbjyBJvDVHDA.jpg",
       "releaseDate": "2026-11-27",
-      "rating": 6.4,
+      "rating": 6.397,
       "mediaType": "movie"
     },
     {
@@ -82,7 +82,7 @@
       "posterPath": "https://image.tmdb.org/t/p/w500/2cmkk84vXmcQWtjAurvHuvgD53Z.jpg",
       "backdropPath": "https://image.tmdb.org/t/p/w500/9vVJCgiUJXbUSFOz1P4QOxHYnUU.jpg",
       "releaseDate": "2026-12-05",
-      "rating": 7.556,
+      "rating": 7.557,
       "mediaType": "movie"
     },
     {
@@ -118,7 +118,7 @@
       "posterPath": "https://image.tmdb.org/t/p/w500/oIItgRbcXmOFvxMm4MvGqdTbu6.jpg",
       "backdropPath": "https://image.tmdb.org/t/p/w500/eZA5G4Ahe02jpVnF3bzy02F5wqD.jpg",
       "releaseDate": "2026-12-08",
-      "rating": 7.8,
+      "rating": 7.824,
       "mediaType": "movie"
     },
     {
@@ -134,18 +134,6 @@
       "mediaType": "movie"
     },
     {
-      "id": 1316427,
-      "type": "tmdb",
-      "title": "七犬特攻：沙漠惊天",
-      "originalTitle": "7 كلاب",
-      "description": "国际刑警精英特工哈立德（艾哈迈德·埃兹 饰）成功逮捕了国际神秘犯罪集团“七犬（7 Dogs）”的高层头目加利（卡里姆·阿卜杜勒·阿齐兹 饰）。一年后，该集团再次抬头，并开始在跨国市场大肆分销一种名为“粉红女郎（Pink Lady）”的致命新型合成毒品。由于局势失控，哈立德被迫与被囚禁的加利达成一项极具风险的不信任合作，依靠加利对集团内部的了解来瓦解这个庞大的网络。两人在多名国际特工的协助下，辗转于沙特利雅得、上海、孟买、拉斯维加斯等多个国际大都市，在充满背叛、爆炸与暗杀的险境中与欧洲毒枭朱莉娅（莫妮卡·贝鲁奇 饰）及其他幕后势力展开殊死搏斗。",
-      "posterPath": "https://image.tmdb.org/t/p/w500/a7Nb9825KlAIjlrSOsZAIkRiqJl.jpg",
-      "backdropPath": "https://image.tmdb.org/t/p/w500/4atbuigi6il1dEMSt3BkR8RvmV6.jpg",
-      "releaseDate": "2026-11-28",
-      "rating": 5.5,
-      "mediaType": "movie"
-    },
-    {
       "id": 1100099,
       "type": "tmdb",
       "title": "时间里的爱人",
@@ -158,6 +146,18 @@
       "mediaType": "movie"
     },
     {
+      "id": 1316427,
+      "type": "tmdb",
+      "title": "七犬特攻：沙漠惊天",
+      "originalTitle": "7 كلاب",
+      "description": "国际刑警精英特工哈立德（艾哈迈德·埃兹 饰）成功逮捕了国际神秘犯罪集团“七犬（7 Dogs）”的高层头目加利（卡里姆·阿卜杜勒·阿齐兹 饰）。一年后，该集团再次抬头，并开始在跨国市场大肆分销一种名为“粉红女郎（Pink Lady）”的致命新型合成毒品。由于局势失控，哈立德被迫与被囚禁的加利达成一项极具风险的不信任合作，依靠加利对集团内部的了解来瓦解这个庞大的网络。两人在多名国际特工的协助下，辗转于沙特利雅得、上海、孟买、拉斯维加斯等多个国际大都市，在充满背叛、爆炸与暗杀的险境中与欧洲毒枭朱莉娅（莫妮卡·贝鲁奇 饰）及其他幕后势力展开殊死搏斗。",
+      "posterPath": "https://image.tmdb.org/t/p/w500/a7Nb9825KlAIjlrSOsZAIkRiqJl.jpg",
+      "backdropPath": "https://image.tmdb.org/t/p/w500/4atbuigi6il1dEMSt3BkR8RvmV6.jpg",
+      "releaseDate": "2026-11-28",
+      "rating": 5.5,
+      "mediaType": "movie"
+    },
+    {
       "id": 1376400,
       "type": "tmdb",
       "title": "蛛楼",
@@ -166,7 +166,7 @@
       "posterPath": "https://image.tmdb.org/t/p/w500/gVkcQybYz3Xj48TyEu086PelFhw.jpg",
       "backdropPath": "https://image.tmdb.org/t/p/w500/nLOXUrCKxCbQtezUbXWUZbOlX7T.jpg",
       "releaseDate": "2026-12-04",
-      "rating": 6.136,
+      "rating": 6.109,
       "mediaType": "movie"
     },
     {
@@ -182,15 +182,15 @@
       "mediaType": "movie"
     },
     {
-      "id": 1603262,
+      "id": 1650345,
       "type": "tmdb",
-      "title": "珠穆朗玛：云中彼岸",
-      "originalTitle": "Everest: The Other Side",
-      "description": "真实记录登山滑雪运动员吉姆·莫里森于2025年10月成功沿珠穆朗玛峰北坡霍恩拜因雪沟登顶，并成为全球首位在该危险路线完成滑雪速降的历史性壮举。",
-      "posterPath": "https://image.tmdb.org/t/p/w500/cWbDLsCIChns73qh5Gd6u2e5zQ4.jpg",
-      "backdropPath": "https://image.tmdb.org/t/p/w500/ySbav9wRhnA1yGadMIpoQnLgTq6.jpg",
-      "releaseDate": "2026-11-06",
-      "rating": 6.333,
+      "title": "指尖谋杀",
+      "originalTitle": "指尖谋杀",
+      "description": "　　一次随手敲击，正在无声吞噬每个人。 　　一段被篡改的影像流传开来，铺天盖地的流言将当事人陈云舒（周依然 饰）推向社会性死亡，无差别围猎不断发酵。始料未及的突发事件层层叠加，反转频出，未婚夫王铮（梁靖康 饰）、检察官丁凡（周放 饰）、好友俞蓉（曾梦雪 饰）等等，越来越多的人被卷入，事态向着更加扑朔迷离的方向发展。受害者、加害者、旁观者、被牵连者，人人都拿着一把“指尖刀”，人人又都被“指尖刀”捅伤。是谁隐匿在黑暗中操控着这一切？真相又是什么？",
+      "posterPath": "https://image.tmdb.org/t/p/w500/ddIQCbb4NnEQ9HsVuokYgRqmH4T.jpg",
+      "backdropPath": "https://image.tmdb.org/t/p/w500/tPfsiWaYvcshAqMA6AjYcSMgl0D.jpg",
+      "releaseDate": "2026-11-28",
+      "rating": 6,
       "mediaType": "movie"
     },
     {
@@ -206,15 +206,15 @@
       "mediaType": "movie"
     },
     {
-      "id": 1650345,
+      "id": 1603262,
       "type": "tmdb",
-      "title": "指尖谋杀",
-      "originalTitle": "指尖谋杀",
-      "description": "　　一次随手敲击，正在无声吞噬每个人。 　　一段被篡改的影像流传开来，铺天盖地的流言将当事人陈云舒（周依然 饰）推向社会性死亡，无差别围猎不断发酵。始料未及的突发事件层层叠加，反转频出，未婚夫王铮（梁靖康 饰）、检察官丁凡（周放 饰）、好友俞蓉（曾梦雪 饰）等等，越来越多的人被卷入，事态向着更加扑朔迷离的方向发展。受害者、加害者、旁观者、被牵连者，人人都拿着一把“指尖刀”，人人又都被“指尖刀”捅伤。是谁隐匿在黑暗中操控着这一切？真相又是什么？",
-      "posterPath": "https://image.tmdb.org/t/p/w500/ddIQCbb4NnEQ9HsVuokYgRqmH4T.jpg",
-      "backdropPath": "https://image.tmdb.org/t/p/w500/tPfsiWaYvcshAqMA6AjYcSMgl0D.jpg",
-      "releaseDate": "2026-11-28",
-      "rating": 6,
+      "title": "珠穆朗玛：云中彼岸",
+      "originalTitle": "Everest: The Other Side",
+      "description": "真实记录登山滑雪运动员吉姆·莫里森于2025年10月成功沿珠穆朗玛峰北坡霍恩拜因雪沟登顶，并成为全球首位在该危险路线完成滑雪速降的历史性壮举。",
+      "posterPath": "https://image.tmdb.org/t/p/w500/cWbDLsCIChns73qh5Gd6u2e5zQ4.jpg",
+      "backdropPath": "https://image.tmdb.org/t/p/w500/ySbav9wRhnA1yGadMIpoQnLgTq6.jpg",
+      "releaseDate": "2026-11-06",
+      "rating": 6.333,
       "mediaType": "movie"
     },
     {
@@ -230,14 +230,14 @@
       "mediaType": "movie"
     },
     {
-      "id": 1455429,
+      "id": 1822400,
       "type": "tmdb",
-      "title": "我没错！",
-      "originalTitle": "我没错！",
-      "description": "讲述因一次鬼使神差的见义勇为，锋芒耀眼的警校毕业生黎晓初沦为了被判二缓二的在矫人员，在自证清白的路上，与司法助理员杜云曦一起揭破犯罪，收获个人成长，最终选择投入群众，守护群众的故事。",
-      "posterPath": "https://image.tmdb.org/t/p/w500/oYiwcKZAaS1WBBEDqyAXoDbZtXR.jpg",
-      "backdropPath": "https://image.tmdb.org/t/p/w500/s8JUBEKWjIQIS0C3XqviSghViYP.jpg",
-      "releaseDate": "2026-11-14",
+      "title": "金哲",
+      "originalTitle": "金哲",
+      "description": "1983年夏，七岁的尚民到吉童村姥姥家过暑假，遇见了被全村叫作\"傻子\"的金哲。山野间的疯跑嬉戏，抓河蚌、捉迷藏，让尚民读懂了他藏在\"傻\"背后的孤独，而这份不掺杂质的陪伴，也让长久被轻视的金哲，第一次萌生出了为自己赢一次的勇气。夏末，村里摔跤赛开场，金哲第一次代表村子站上赛场赢得尊严。",
+      "posterPath": "https://image.tmdb.org/t/p/w500/FBcloDR9qkTyxHOjmwAinYhPMr.jpg",
+      "backdropPath": "https://image.tmdb.org/t/p/w500/gAsZJaQ16P8NnBBUIUPAow63Btg.jpg",
+      "releaseDate": "2026-11-20",
       "rating": 0,
       "mediaType": "movie"
     }
@@ -252,7 +252,7 @@
       "posterPath": "https://image.tmdb.org/t/p/w500/8vLatLOSrVS5nyljHw6lBWA5aBu.jpg",
       "backdropPath": "https://image.tmdb.org/t/p/w500/tXNt66khUBZcusc22INKCeGRr4l.jpg",
       "releaseDate": "2026-12-16",
-      "rating": 7.8,
+      "rating": 7.9,
       "mediaType": "movie"
     },
     {
@@ -264,7 +264,7 @@
       "posterPath": "https://image.tmdb.org/t/p/w500/KDlLzHTTE7vjplaXT5SfRZahwZ.jpg",
       "backdropPath": "https://image.tmdb.org/t/p/w500/Ab0xvjvnZIbqKUItfX08jf1qH17.jpg",
       "releaseDate": "2026-12-19",
-      "rating": 5.2,
+      "rating": 5.483,
       "mediaType": "movie"
     },
     {
@@ -280,18 +280,6 @@
       "mediaType": "movie"
     },
     {
-      "id": 1357301,
-      "type": "tmdb",
-      "title": "无名之辈：意义非凡",
-      "originalTitle": "无名之辈：意义非凡",
-      "description": "　　Made in Yiwu，go global.（义乌制造，走向世界。）一笔无法兑现的货款，让义乌小老板的工厂摇摇欲坠；一根不应出现的断指，让华人黑帮被当地警察盯上；一次讨债无果的轻生，让债主身陷精心策划的绑架漩涡。他们的故事有着怎样的联系，各自又将如何化险为夷？",
-      "posterPath": "https://image.tmdb.org/t/p/w500/j94LgEE0i4qNCtPkrkwojDRGWxd.jpg",
-      "backdropPath": "https://image.tmdb.org/t/p/w500/d9P7YVYXJwZKBnWJ8G1QuteRQGk.jpg",
-      "releaseDate": "2026-12-31",
-      "rating": 0,
-      "mediaType": "movie"
-    },
-    {
       "id": 1858780,
       "type": "tmdb",
       "title": "骗我一辈子",
@@ -299,6 +287,18 @@
       "description": "　　中年音乐制作人骆阳与年轻的女歌手程心儿结婚后生下有音乐天赋的女儿骆可可。骆阳为创作的一首歌曲使得程心儿一炮而红。但由于夫妻俩工作繁忙而忽略女儿的照顾，一次意外导致骆可可高烧后失明，导致程心儿精神衰弱而失踪。  　　在记者围攻下，骆阳决定放弃一切搬到一个偏远的村庄独自照顾失明的女儿骆可可。虽然可可失明，但骆阳想尽办法营造了一个与世隔绝的童话世界让可可不知道自己与别的小朋友不一样。两人住的小村庄里与一群老人和留守儿童为邻。  　　程心儿身体恢复后，到处寻找骆阳与可可的下落。程心儿寻找到骆阳与骆可可时，两人对可可的教育方式有着不一样的价值观而产生矛盾。最后乐观勇敢的骆可可化解了骆阳与程心儿的心结。",
       "posterPath": "https://image.tmdb.org/t/p/w500/tl8YoyKezc90MwpZN982iAZShUa.jpg",
       "backdropPath": null,
+      "releaseDate": "2026-12-31",
+      "rating": 0,
+      "mediaType": "movie"
+    },
+    {
+      "id": 1357301,
+      "type": "tmdb",
+      "title": "无名之辈：意义非凡",
+      "originalTitle": "无名之辈：意义非凡",
+      "description": "　　Made in Yiwu，go global.（义乌制造，走向世界。）一笔无法兑现的货款，让义乌小老板的工厂摇摇欲坠；一根不应出现的断指，让华人黑帮被当地警察盯上；一次讨债无果的轻生，让债主身陷精心策划的绑架漩涡。他们的故事有着怎样的联系，各自又将如何化险为夷？",
+      "posterPath": "https://image.tmdb.org/t/p/w500/j94LgEE0i4qNCtPkrkwojDRGWxd.jpg",
+      "backdropPath": "https://image.tmdb.org/t/p/w500/d9P7YVYXJwZKBnWJ8G1QuteRQGk.jpg",
       "releaseDate": "2026-12-31",
       "rating": 0,
       "mediaType": "movie"
@@ -346,6 +346,18 @@
       "originalTitle": "见春天",
       "description": "　　改编自纵虎嗅花在晋江连载的小说《见春天》。\r 　　魏清越有一个执念，想要找到高中时给他写信的女孩江渡，但十八年来江渡却像人间蒸发一样不知所踪。终于，魏清越通过曾经让两人结缘的杂志找到了有关她的消息，也揭开了两人曾经炙热、真诚、互相慰藉却充满遗憾的青春。",
       "posterPath": "https://image.tmdb.org/t/p/w500/6fkXVeUmCRW2hflKxM1Q8anx1jw.jpg",
+      "backdropPath": null,
+      "releaseDate": "2026-12-31",
+      "rating": 0,
+      "mediaType": "movie"
+    },
+    {
+      "id": 1424330,
+      "type": "tmdb",
+      "title": "林冲：风雪山神庙",
+      "originalTitle": "林冲：风雪山神庙",
+      "description": "北宋年间，八十万禁军教头林冲，在汴梁安稳度日。然而命运弄人，接连不断的事端将林冲逼上了梁山。",
+      "posterPath": "https://image.tmdb.org/t/p/w500/i19nRC7OI4dRymWnUA8Ky24Rspw.jpg",
       "backdropPath": null,
       "releaseDate": "2026-12-31",
       "rating": 0,
