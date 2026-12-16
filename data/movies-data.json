@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-15T20:24:48.353+08:00",
+  "last_updated": "2026-12-16T15:35:38.410+08:00",
   "now_playing": [
     {
       "id": 1003596,
@@ -10,7 +10,19 @@
       "posterPath": "https://image.tmdb.org/t/p/w500/8vLatLOSrVS5nyljHw6lBWA5aBu.jpg",
       "backdropPath": "https://image.tmdb.org/t/p/w500/dWqNVcZ0NOK9MCNdI6qHTcuSzZ3.jpg",
       "releaseDate": "2026-12-16",
-      "rating": 7.6,
+      "rating": 6.96,
+      "mediaType": "movie"
+    },
+    {
+      "id": 1170608,
+      "type": "tmdb",
+      "title": "沙丘3",
+      "originalTitle": "Dune: Part Three",
+      "description": "保罗·厄崔迪夺取帝国统治权近二十年后，成为冷酷的皇帝。面对旧盟友回归、新威胁浮现与暗中背叛，保罗深陷一场阴谋，并必须直面权力的代价与所爱之人的命运。改编自弗兰克·赫伯特的科幻小说《沙丘2：沙丘救世主》。",
+      "posterPath": "https://image.tmdb.org/t/p/w500/KDlLzHTTE7vjplaXT5SfRZahwZ.jpg",
+      "backdropPath": "https://image.tmdb.org/t/p/w500/Ab0xvjvnZIbqKUItfX08jf1qH17.jpg",
+      "releaseDate": "2026-12-19",
+      "rating": 6.7,
       "mediaType": "movie"
     },
     {
@@ -22,7 +34,7 @@
       "posterPath": "https://image.tmdb.org/t/p/w500/8AKvV4bJsfUBUZ7cgW41iv3EYaG.jpg",
       "backdropPath": "https://image.tmdb.org/t/p/w500/egKlexikp6Gty2xgd7TacPnS3oF.jpg",
       "releaseDate": "2026-11-27",
-      "rating": 7.7,
+      "rating": 7.718,
       "mediaType": "movie"
     },
     {
@@ -34,7 +46,7 @@
       "posterPath": "https://image.tmdb.org/t/p/w500/r47dh8cGfgJ7yCq07oBY7bS1sKs.jpg",
       "backdropPath": "https://image.tmdb.org/t/p/w500/aqFZcr2dxSZ2UwWSo1WC6C0rwDf.jpg",
       "releaseDate": "2026-11-20",
-      "rating": 7.607,
+      "rating": 7.595,
       "mediaType": "movie"
     },
     {
@@ -46,7 +58,7 @@
       "posterPath": "https://image.tmdb.org/t/p/w500/aYKyogZGZmrdn5QdEzPvViBkkVZ.jpg",
       "backdropPath": "https://image.tmdb.org/t/p/w500/24Ov8wnusgnzXwjV1eDm0Lzo5da.jpg",
       "releaseDate": "2024-03-08",
-      "rating": 8.1,
+      "rating": 8.143,
       "mediaType": "movie"
     },
     {
@@ -58,7 +70,7 @@
       "posterPath": "https://image.tmdb.org/t/p/w500/pJ39749QfmtCJELCct9JzMTtrjE.jpg",
       "backdropPath": "https://image.tmdb.org/t/p/w500/zRKQW58MBEY078AxkHxEJzUskCl.jpg",
       "releaseDate": "2021-10-22",
-      "rating": 7.8,
+      "rating": 7.787,
       "mediaType": "movie"
     },
     {
@@ -70,7 +82,7 @@
       "posterPath": "https://image.tmdb.org/t/p/w500/jsAhBolI6Rn9Iva635bNf27rJc2.jpg",
       "backdropPath": "https://image.tmdb.org/t/p/w500/wdjW11Tp4w9EfDBxbjyBJvDVHDA.jpg",
       "releaseDate": "2026-11-27",
-      "rating": 6.5,
+      "rating": 6.454,
       "mediaType": "movie"
     },
     {
@@ -94,19 +106,7 @@
       "posterPath": "https://image.tmdb.org/t/p/w500/4BXPzuodW6MLFbd8WCUugwGnRFW.jpg",
       "backdropPath": "https://image.tmdb.org/t/p/w500/2IAY24dGrbGnafJ3ENXmCDTDvxg.jpg",
       "releaseDate": "2026-11-28",
-      "rating": 7,
-      "mediaType": "movie"
-    },
-    {
-      "id": 1117898,
-      "type": "tmdb",
-      "title": "戴帽子的猫",
-      "originalTitle": "The Cat in the Hat",
-      "description": "改编自苏斯博士创作的同名儿童绘本。一只古灵精怪的猫接到最艰巨的任务：帮助一对因搬家而闷闷不乐的兄妹加比和塞巴斯蒂安重拾快乐。这场充满魔法与恶作剧的冒险，也可能成为他证明自己的最后机会，否则就将失去魔法帽。",
-      "posterPath": "https://image.tmdb.org/t/p/w500/6qBLbcj7kM2pkrkGHAOwcleVVqy.jpg",
-      "backdropPath": "https://image.tmdb.org/t/p/w500/9QkFzfMS35nj21MMzqmLkfQq55a.jpg",
-      "releaseDate": "2026-11-06",
-      "rating": 7.3,
+      "rating": 7.026,
       "mediaType": "movie"
     },
     {
@@ -122,18 +122,6 @@
       "mediaType": "movie"
     },
     {
-      "id": 1299329,
-      "type": "tmdb",
-      "title": "目击者约瑟芬",
-      "originalTitle": "Josephine",
-      "description": "8岁的约瑟芬在公园目睹了一场残酷的意外事件，这场经历彻底改变了她的童年，恐惧与焦虑从此如影随形。父亲与母亲拼尽全力守护女儿，却束手无策。一道残酷的两难摆在全家面前：想要将施暴者绳之以法，就必须让年幼的她站上法庭作证。",
-      "posterPath": "https://image.tmdb.org/t/p/w500/ic7sgKaVQrS9cLiORwfaVkx5wGT.jpg",
-      "backdropPath": "https://image.tmdb.org/t/p/w500/mFC8CT6L6PaoPc3s8WpvALPNLRD.jpg",
-      "releaseDate": "2026-12-04",
-      "rating": 8.467,
-      "mediaType": "movie"
-    },
-    {
       "id": 1100099,
       "type": "tmdb",
       "title": "时间里的爱人",
@@ -143,6 +131,18 @@
       "backdropPath": "https://image.tmdb.org/t/p/w500/4t8IXJF4umwCfbdpeKLvlN3zkKp.jpg",
       "releaseDate": "2026-11-28",
       "rating": 7.212,
+      "mediaType": "movie"
+    },
+    {
+      "id": 1299329,
+      "type": "tmdb",
+      "title": "目击者约瑟芬",
+      "originalTitle": "Josephine",
+      "description": "8岁的约瑟芬在公园目睹了一场残酷的意外事件，这场经历彻底改变了她的童年，恐惧与焦虑从此如影随形。父亲与母亲拼尽全力守护女儿，却束手无策。一道残酷的两难摆在全家面前：想要将施暴者绳之以法，就必须让年幼的她站上法庭作证。",
+      "posterPath": "https://image.tmdb.org/t/p/w500/ic7sgKaVQrS9cLiORwfaVkx5wGT.jpg",
+      "backdropPath": "https://image.tmdb.org/t/p/w500/mFC8CT6L6PaoPc3s8WpvALPNLRD.jpg",
+      "releaseDate": "2026-12-04",
+      "rating": 8.588,
       "mediaType": "movie"
     },
     {
@@ -158,6 +158,18 @@
       "mediaType": "movie"
     },
     {
+      "id": 10376,
+      "type": "tmdb",
+      "title": "海上钢琴师",
+      "originalTitle": "La leggenda del pianista sull'oceano",
+      "description": "1900年，一个被遗弃的婴儿出现在往返欧美的弗吉尼亚号上，被船上的锅炉工丹尼收养，并以新世纪的年份取名为“1900”。丹尼意外去世后，1900继续在船上长大，并逐渐展现出无师自通的惊人钢琴天赋，成为弗吉尼亚号上的钢琴师。他的演奏吸引着来自世界各地的乘客，也让他与小号手麦克斯结下深厚友谊。然而无论船只多少次靠岸，1900始终没有真正踏上陆地，对他而言，这艘船和八十八个琴键就是自己熟悉的整个世界。直到一次偶然的邂逅，让从未离开过大海的他第一次认真考虑走下弗吉尼亚号，面对那个没有边界的陌生世界……",
+      "posterPath": "https://image.tmdb.org/t/p/w500/bXk1kSDSiVPj06LtpESZK7C8HsL.jpg",
+      "backdropPath": "https://image.tmdb.org/t/p/w500/muSeX7fnNw0pv4zHK7RSwZln6Hk.jpg",
+      "releaseDate": "2019-11-09",
+      "rating": 8.23,
+      "mediaType": "movie"
+    },
+    {
       "id": 1316427,
       "type": "tmdb",
       "title": "七犬特攻：沙漠惊天",
@@ -167,18 +179,6 @@
       "backdropPath": "https://image.tmdb.org/t/p/w500/4atbuigi6il1dEMSt3BkR8RvmV6.jpg",
       "releaseDate": "2026-11-28",
       "rating": 5.5,
-      "mediaType": "movie"
-    },
-    {
-      "id": 10376,
-      "type": "tmdb",
-      "title": "海上钢琴师",
-      "originalTitle": "La leggenda del pianista sull'oceano",
-      "description": "1900年，一个被遗弃的婴儿出现在往返欧美的弗吉尼亚号上，被船上的锅炉工丹尼收养，并以新世纪的年份取名为“1900”。丹尼意外去世后，1900继续在船上长大，并逐渐展现出无师自通的惊人钢琴天赋，成为弗吉尼亚号上的钢琴师。他的演奏吸引着来自世界各地的乘客，也让他与小号手麦克斯结下深厚友谊。然而无论船只多少次靠岸，1900始终没有真正踏上陆地，对他而言，这艘船和八十八个琴键就是自己熟悉的整个世界。直到一次偶然的邂逅，让从未离开过大海的他第一次认真考虑走下弗吉尼亚号，面对那个没有边界的陌生世界……",
-      "posterPath": "https://image.tmdb.org/t/p/w500/bXk1kSDSiVPj06LtpESZK7C8HsL.jpg",
-      "backdropPath": "https://image.tmdb.org/t/p/w500/muSeX7fnNw0pv4zHK7RSwZln6Hk.jpg",
-      "releaseDate": "2019-11-09",
-      "rating": 8.231,
       "mediaType": "movie"
     },
     {
@@ -194,15 +194,15 @@
       "mediaType": "movie"
     },
     {
-      "id": 1603262,
+      "id": 1720486,
       "type": "tmdb",
-      "title": "珠穆朗玛：云中彼岸",
-      "originalTitle": "Everest: The Other Side",
-      "description": "真实记录登山滑雪运动员吉姆·莫里森于2025年10月成功沿珠穆朗玛峰北坡霍恩拜因雪沟登顶，并成为全球首位在该危险路线完成滑雪速降的历史性壮举。",
-      "posterPath": "https://image.tmdb.org/t/p/w500/cWbDLsCIChns73qh5Gd6u2e5zQ4.jpg",
-      "backdropPath": "https://image.tmdb.org/t/p/w500/ySbav9wRhnA1yGadMIpoQnLgTq6.jpg",
-      "releaseDate": "2026-11-06",
-      "rating": 6.333,
+      "title": "史迪奇抓喵喵",
+      "originalTitle": "Lilo & Scratch",
+      "description": "故事设定在2002年原作之后：史迪奇终于在新家庭中过上了幸福安稳的日子，直到莉萝带回家一位新成员——一只粉色的外星小猫喵喵琦。这位新成员捣乱成性、光芒四射，无孔不入地渗透进史迪奇的生活，把他的整个世界搅了个天翻地覆。",
+      "posterPath": "https://image.tmdb.org/t/p/w500/1XaadQbZVQ27Kk2aekVYC1nUlLX.jpg",
+      "backdropPath": "https://image.tmdb.org/t/p/w500/iYivIgRjEbxsS3Jgt64k4zpCTyv.jpg",
+      "releaseDate": "2026-11-27",
+      "rating": 6.9,
       "mediaType": "movie"
     },
     {
@@ -218,43 +218,31 @@
       "mediaType": "movie"
     },
     {
-      "id": 1720486,
+      "id": 1455429,
       "type": "tmdb",
-      "title": "史迪奇抓喵喵",
-      "originalTitle": "Lilo & Scratch",
-      "description": "故事设定在2002年原作之后：史迪奇终于在新家庭中过上了幸福安稳的日子，直到莉萝带回家一位新成员——一只粉色的外星小猫喵喵琦。这位新成员捣乱成性、光芒四射，无孔不入地渗透进史迪奇的生活，把他的整个世界搅了个天翻地覆。",
-      "posterPath": "https://image.tmdb.org/t/p/w500/1XaadQbZVQ27Kk2aekVYC1nUlLX.jpg",
-      "backdropPath": "https://image.tmdb.org/t/p/w500/iYivIgRjEbxsS3Jgt64k4zpCTyv.jpg",
-      "releaseDate": "2026-11-27",
-      "rating": 6.9,
+      "title": "我没错！",
+      "originalTitle": "我没错！",
+      "description": "讲述因一次鬼使神差的见义勇为，锋芒耀眼的警校毕业生黎晓初沦为了被判二缓二的在矫人员，在自证清白的路上，与司法助理员杜云曦一起揭破犯罪，收获个人成长，最终选择投入群众，守护群众的故事。",
+      "posterPath": "https://image.tmdb.org/t/p/w500/oYiwcKZAaS1WBBEDqyAXoDbZtXR.jpg",
+      "backdropPath": "https://image.tmdb.org/t/p/w500/s8JUBEKWjIQIS0C3XqviSghViYP.jpg",
+      "releaseDate": "2026-11-14",
+      "rating": 0,
       "mediaType": "movie"
     },
     {
-      "id": 1071640,
+      "id": 748681,
       "type": "tmdb",
-      "title": "火拼",
-      "originalTitle": "衝鋒: 火拼",
-      "description": "香港核心商业地带油尖旺地区近日突发连环抢劫大案，区域内多家珠宝店遭遇悍匪团伙的洗劫！奉命执行任务的冲锋队Car 3在组长郑志斌（方中信 饰）的带领下一路追击，但查探到的线索却令郑志斌心头一紧。原来，悍匪头目阮卓龙（张继聪 饰）、阮卓武（安志杰 饰）是多年前另一桩持枪抢劫案的在逃要犯。如今两兄弟卷土重来，犯案同时还不断向警方挑衅，令整个警队焦灼且困惑。此外，阮氏兄弟的步步紧逼亦令Car 3队员张家和（陈家乐 饰）难以自制，郑志斌看在眼里却也有心无力…..宿命般的四人在不断交锋中，揭开了背后尘封已久的秘密……",
-      "posterPath": "https://image.tmdb.org/t/p/w500/xqu6u29ToxZos0PojcgXy2hEx9b.jpg",
-      "backdropPath": "https://image.tmdb.org/t/p/w500/my0Be7yOeJzSaVBh77b7cyXE97a.jpg",
-      "releaseDate": "2026-12-05",
-      "rating": 6.857,
+      "title": "沧海琴声",
+      "originalTitle": "The Violinist",
+      "description": "一九三零年代的新加坡，菲与凯因音乐结缘，共同梦想登上世界顶尖舞台。然而战火席卷东南亚，两人被迫分离。凯投身保卫家园，将小提琴托付给菲，并承诺归来。数十年后，菲虽已成为著名小提琴家，却始终无法忘记失去的挚友与那段未曾放下的往事。",
+      "posterPath": "https://image.tmdb.org/t/p/w500/cg6y09U0NFbB1ey0vKq13CBDuZ1.jpg",
+      "backdropPath": "https://image.tmdb.org/t/p/w500/cM880xhKvr8vp7nfacFi8g6wWkG.jpg",
+      "releaseDate": "2026-12-12",
+      "rating": 0,
       "mediaType": "movie"
     }
   ],
   "upcoming": [
-    {
-      "id": 1003596,
-      "type": "tmdb",
-      "title": "复仇者联盟5",
-      "originalTitle": "Avengers: Doomsday",
-      "description": "来自三个截然不同宇宙的传奇英雄们，将被推向一场生死对决，并最终直面一股前所未见、足以撼动万物存亡的终极威胁。改编自漫威漫画旗下《复仇者联盟》系列漫画及相关角色。",
-      "posterPath": "https://image.tmdb.org/t/p/w500/8vLatLOSrVS5nyljHw6lBWA5aBu.jpg",
-      "backdropPath": "https://image.tmdb.org/t/p/w500/dWqNVcZ0NOK9MCNdI6qHTcuSzZ3.jpg",
-      "releaseDate": "2026-12-16",
-      "rating": 7.698,
-      "mediaType": "movie"
-    },
     {
       "id": 1170608,
       "type": "tmdb",
@@ -264,7 +252,19 @@
       "posterPath": "https://image.tmdb.org/t/p/w500/KDlLzHTTE7vjplaXT5SfRZahwZ.jpg",
       "backdropPath": "https://image.tmdb.org/t/p/w500/Ab0xvjvnZIbqKUItfX08jf1qH17.jpg",
       "releaseDate": "2026-12-19",
-      "rating": 5.731,
+      "rating": 6.734,
+      "mediaType": "movie"
+    },
+    {
+      "id": 1260649,
+      "type": "tmdb",
+      "title": "勇敢者游戏3：失控世界",
+      "originalTitle": "Jumanji: Open World",
+      "description": "改编自克里斯·范·奥斯伯格创作的同名图画书。我们的英雄曾成功逃离危机四伏的勇敢者游戏丛林，但这一次，游戏挣脱游戏机的束缚，将混乱席卷现实世界。",
+      "posterPath": "https://image.tmdb.org/t/p/w500/wqCLv1kBlni2WJ8ukMc6zyPGzEf.jpg",
+      "backdropPath": "https://image.tmdb.org/t/p/w500/vaYfhMuwFwsMqyMnu9amtS9hUHE.jpg",
+      "releaseDate": "2027-01-09",
+      "rating": 0,
       "mediaType": "movie"
     },
     {
@@ -292,18 +292,6 @@
       "mediaType": "movie"
     },
     {
-      "id": 1357301,
-      "type": "tmdb",
-      "title": "无名之辈：意义非凡",
-      "originalTitle": "无名之辈：意义非凡",
-      "description": "　　Made in Yiwu，go global.（义乌制造，走向世界。）一笔无法兑现的货款，让义乌小老板的工厂摇摇欲坠；一根不应出现的断指，让华人黑帮被当地警察盯上；一次讨债无果的轻生，让债主身陷精心策划的绑架漩涡。他们的故事有着怎样的联系，各自又将如何化险为夷？",
-      "posterPath": "https://image.tmdb.org/t/p/w500/j94LgEE0i4qNCtPkrkwojDRGWxd.jpg",
-      "backdropPath": "https://image.tmdb.org/t/p/w500/d9P7YVYXJwZKBnWJ8G1QuteRQGk.jpg",
-      "releaseDate": "2026-12-31",
-      "rating": 0,
-      "mediaType": "movie"
-    },
-    {
       "id": 1710414,
       "type": "tmdb",
       "title": "活久久",
@@ -316,14 +304,38 @@
       "mediaType": "movie"
     },
     {
-      "id": 1863399,
+      "id": 1357301,
       "type": "tmdb",
-      "title": "倒“忌”时",
-      "originalTitle": "倒“忌”时",
-      "description": "　　影片讲述了方晴（詹媛源 饰）陷入了一个恐怖的轮回迷局，凌晨一过十二点就是她的男友肖军（王晨阳 饰）的忌日，必死无疑。在这恐怖的一天当中，尸变、车祸、谋杀反复不断上演，带血的乌鸦预示背后藏着一股神秘力量。层层反转直至让你后背发凉，不到最后一刻，永远猜不到真相是什么！",
-      "posterPath": "https://image.tmdb.org/t/p/w500/usqQj0X3WHtsCg5VjbMk5lZyzI0.jpg",
-      "backdropPath": "https://image.tmdb.org/t/p/w500/5xdAB8SJAU3lJWCW7sUcmb2druB.jpg",
-      "releaseDate": "2026-12-18",
+      "title": "无名之辈：意义非凡",
+      "originalTitle": "无名之辈：意义非凡",
+      "description": "　　Made in Yiwu，go global.（义乌制造，走向世界。）一笔无法兑现的货款，让义乌小老板的工厂摇摇欲坠；一根不应出现的断指，让华人黑帮被当地警察盯上；一次讨债无果的轻生，让债主身陷精心策划的绑架漩涡。他们的故事有着怎样的联系，各自又将如何化险为夷？",
+      "posterPath": "https://image.tmdb.org/t/p/w500/j94LgEE0i4qNCtPkrkwojDRGWxd.jpg",
+      "backdropPath": "https://image.tmdb.org/t/p/w500/d9P7YVYXJwZKBnWJ8G1QuteRQGk.jpg",
+      "releaseDate": "2026-12-31",
+      "rating": 0,
+      "mediaType": "movie"
+    },
+    {
+      "id": 1424330,
+      "type": "tmdb",
+      "title": "林冲：风雪山神庙",
+      "originalTitle": "林冲：风雪山神庙",
+      "description": "忍无可忍，不必再忍！痛快掀桌！燃爆跨年！中国文学史上的赛级热血复仇名场面，林冲故事首登大银幕，看老实人如何绝地反杀，拿下大结果！ 北宋末年，贪腐横行、小人当道。八十万禁军教头林冲遭连环陷害，蒙冤发配沧州。他一忍再忍只求安稳，却换来无耻小人一狠再狠赶尽杀绝。老实人被逼至绝境，忍无可忍，便不必再忍！风雪之中，他提枪而起，新仇旧账，一并清算！",
+      "posterPath": "https://image.tmdb.org/t/p/w500/ctklDPxizg6zn1oa08KDHmj972G.jpg",
+      "backdropPath": "https://image.tmdb.org/t/p/w500/5FUKRbCqqfYIlIdVDC1SbkHFbnp.jpg",
+      "releaseDate": "2026-12-31",
+      "rating": 0,
+      "mediaType": "movie"
+    },
+    {
+      "id": 1866931,
+      "type": "tmdb",
+      "title": "见春天",
+      "originalTitle": "见春天",
+      "description": "　　改编自纵虎嗅花在晋江连载的小说《见春天》。\r 　　魏清越有一个执念，想要找到高中时给他写信的女孩江渡，但十八年来江渡却像人间蒸发一样不知所踪。终于，魏清越通过曾经让两人结缘的杂志找到了有关她的消息，也揭开了两人曾经炙热、真诚、互相慰藉却充满遗憾的青春。",
+      "posterPath": "https://image.tmdb.org/t/p/w500/6fkXVeUmCRW2hflKxM1Q8anx1jw.jpg",
+      "backdropPath": null,
+      "releaseDate": "2026-12-31",
       "rating": 0,
       "mediaType": "movie"
     },
@@ -360,42 +372,6 @@
       "posterPath": "https://image.tmdb.org/t/p/w500/2XD0C99ZovR8ihgdYkJ5lh18sDO.jpg",
       "backdropPath": null,
       "releaseDate": "2026-12-26",
-      "rating": 0,
-      "mediaType": "movie"
-    },
-    {
-      "id": 1866931,
-      "type": "tmdb",
-      "title": "见春天",
-      "originalTitle": "见春天",
-      "description": "　　改编自纵虎嗅花在晋江连载的小说《见春天》。\r 　　魏清越有一个执念，想要找到高中时给他写信的女孩江渡，但十八年来江渡却像人间蒸发一样不知所踪。终于，魏清越通过曾经让两人结缘的杂志找到了有关她的消息，也揭开了两人曾经炙热、真诚、互相慰藉却充满遗憾的青春。",
-      "posterPath": "https://image.tmdb.org/t/p/w500/6fkXVeUmCRW2hflKxM1Q8anx1jw.jpg",
-      "backdropPath": null,
-      "releaseDate": "2026-12-31",
-      "rating": 0,
-      "mediaType": "movie"
-    },
-    {
-      "id": 1424330,
-      "type": "tmdb",
-      "title": "林冲：风雪山神庙",
-      "originalTitle": "林冲：风雪山神庙",
-      "description": "忍无可忍，不必再忍！痛快掀桌！燃爆跨年！中国文学史上的赛级热血复仇名场面，林冲故事首登大银幕，看老实人如何绝地反杀，拿下大结果！ 北宋末年，贪腐横行、小人当道。八十万禁军教头林冲遭连环陷害，蒙冤发配沧州。他一忍再忍只求安稳，却换来无耻小人一狠再狠赶尽杀绝。老实人被逼至绝境，忍无可忍，便不必再忍！风雪之中，他提枪而起，新仇旧账，一并清算！",
-      "posterPath": "https://image.tmdb.org/t/p/w500/ctklDPxizg6zn1oa08KDHmj972G.jpg",
-      "backdropPath": "https://image.tmdb.org/t/p/w500/5FUKRbCqqfYIlIdVDC1SbkHFbnp.jpg",
-      "releaseDate": "2026-12-31",
-      "rating": 0,
-      "mediaType": "movie"
-    },
-    {
-      "id": 1830911,
-      "type": "tmdb",
-      "title": "雨季诗章",
-      "originalTitle": "雨季诗章",
-      "description": "讲述的是发⽣在南⽅⼤地上的故事。背负童年丧⺟之痛⼜历经⽣活磨难的晨溪，通过重返故乡追寻⺟亲⾜迹，完成⼀场⾝⼼疗愈的⼈⽣旅程。",
-      "posterPath": "https://image.tmdb.org/t/p/w500/5YS2Mz7FkAFIbvecSfRV1Y8gASh.jpg",
-      "backdropPath": "https://image.tmdb.org/t/p/w500/8Df4qiXil8zof4HHeZhZdHV8oNh.jpg",
-      "releaseDate": "2026-12-16",
       "rating": 0,
       "mediaType": "movie"
     }
