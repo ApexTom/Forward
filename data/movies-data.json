@@ -1,28 +1,16 @@
 {
-  "last_updated": "2026-12-18T04:13:31.277+08:00",
+  "last_updated": "2026-12-19T04:16:21.556+08:00",
   "now_playing": [
     {
       "id": 1003596,
       "type": "tmdb",
       "title": "复仇者联盟5",
       "originalTitle": "Avengers: Doomsday",
-      "description": "来自三个截然不同宇宙的传奇英雄们，将被推向一场生死对决，并最终直面一股前所未见、足以撼动万物存亡的终极威胁。改编自漫威漫画旗下《复仇者联盟》系列漫画及相关角色。",
+      "description": "来自三个截然不同宇宙、深受喜爱的英雄们，被命运推向一场生死对决，并共同面对前所未见、足以威胁万物存亡的终极危机。漫威电影宇宙的多重宇宙传奇将由此翻开全新篇章。",
       "posterPath": "https://image.tmdb.org/t/p/w500/8vLatLOSrVS5nyljHw6lBWA5aBu.jpg",
       "backdropPath": "https://image.tmdb.org/t/p/w500/tXNt66khUBZcusc22INKCeGRr4l.jpg",
       "releaseDate": "2026-12-16",
-      "rating": 6.739,
-      "mediaType": "movie"
-    },
-    {
-      "id": 1170608,
-      "type": "tmdb",
-      "title": "沙丘3",
-      "originalTitle": "Dune: Part Three",
-      "description": "保罗·厄崔迪夺取帝国统治权近二十年后，成为冷酷的皇帝。面对旧盟友回归、新威胁浮现与暗中背叛，保罗深陷一场阴谋，并必须直面权力的代价与所爱之人的命运。改编自弗兰克·赫伯特的科幻小说《沙丘2：沙丘救世主》。",
-      "posterPath": "https://image.tmdb.org/t/p/w500/KDlLzHTTE7vjplaXT5SfRZahwZ.jpg",
-      "backdropPath": "https://image.tmdb.org/t/p/w500/Ab0xvjvnZIbqKUItfX08jf1qH17.jpg",
-      "releaseDate": "2026-12-19",
-      "rating": 7.219,
+      "rating": 6.774,
       "mediaType": "movie"
     },
     {
@@ -34,7 +22,7 @@
       "posterPath": "https://image.tmdb.org/t/p/w500/8AKvV4bJsfUBUZ7cgW41iv3EYaG.jpg",
       "backdropPath": "https://image.tmdb.org/t/p/w500/egKlexikp6Gty2xgd7TacPnS3oF.jpg",
       "releaseDate": "2026-11-27",
-      "rating": 7.721,
+      "rating": 7.729,
       "mediaType": "movie"
     },
     {
@@ -46,7 +34,7 @@
       "posterPath": "https://image.tmdb.org/t/p/w500/r47dh8cGfgJ7yCq07oBY7bS1sKs.jpg",
       "backdropPath": "https://image.tmdb.org/t/p/w500/vezToHmUsQApQKHChwz8E9LBfEA.jpg",
       "releaseDate": "2026-11-20",
-      "rating": 7.592,
+      "rating": 7.578,
       "mediaType": "movie"
     },
     {
@@ -58,7 +46,7 @@
       "posterPath": "https://image.tmdb.org/t/p/w500/aYKyogZGZmrdn5QdEzPvViBkkVZ.jpg",
       "backdropPath": "https://image.tmdb.org/t/p/w500/24Ov8wnusgnzXwjV1eDm0Lzo5da.jpg",
       "releaseDate": "2024-03-08",
-      "rating": 8.143,
+      "rating": 8.142,
       "mediaType": "movie"
     },
     {
@@ -68,9 +56,9 @@
       "originalTitle": "Dune",
       "description": "保罗·厄崔迪随家族前往沙漠星球厄拉科斯，卷入围绕珍贵资源“香料”的权力争斗，并逐渐发现自己肩负的命运。改编自弗兰克·赫伯特的科幻小说《沙丘》。",
       "posterPath": "https://image.tmdb.org/t/p/w500/pJ39749QfmtCJELCct9JzMTtrjE.jpg",
-      "backdropPath": "https://image.tmdb.org/t/p/w500/zRKQW58MBEY078AxkHxEJzUskCl.jpg",
+      "backdropPath": "https://image.tmdb.org/t/p/w500/fAccm71iLrz8MTZ5ite2hgWV7I4.jpg",
       "releaseDate": "2021-10-22",
-      "rating": 7.787,
+      "rating": 7.8,
       "mediaType": "movie"
     },
     {
@@ -82,7 +70,7 @@
       "posterPath": "https://image.tmdb.org/t/p/w500/jsAhBolI6Rn9Iva635bNf27rJc2.jpg",
       "backdropPath": "https://image.tmdb.org/t/p/w500/wdjW11Tp4w9EfDBxbjyBJvDVHDA.jpg",
       "releaseDate": "2026-11-27",
-      "rating": 6.463,
+      "rating": 6.5,
       "mediaType": "movie"
     },
     {
@@ -94,7 +82,7 @@
       "posterPath": "https://image.tmdb.org/t/p/w500/2cmkk84vXmcQWtjAurvHuvgD53Z.jpg",
       "backdropPath": "https://image.tmdb.org/t/p/w500/9vVJCgiUJXbUSFOz1P4QOxHYnUU.jpg",
       "releaseDate": "2026-12-05",
-      "rating": 7.5,
+      "rating": 7.421,
       "mediaType": "movie"
     },
     {
@@ -166,7 +154,7 @@
       "posterPath": "https://image.tmdb.org/t/p/w500/gVkcQybYz3Xj48TyEu086PelFhw.jpg",
       "backdropPath": "https://image.tmdb.org/t/p/w500/nLOXUrCKxCbQtezUbXWUZbOlX7T.jpg",
       "releaseDate": "2026-12-04",
-      "rating": 6.106,
+      "rating": 6.068,
       "mediaType": "movie"
     },
     {
@@ -218,15 +206,15 @@
       "mediaType": "movie"
     },
     {
-      "id": 1455429,
+      "id": 1071640,
       "type": "tmdb",
-      "title": "我没错！",
-      "originalTitle": "我没错！",
-      "description": "讲述因一次鬼使神差的见义勇为，锋芒耀眼的警校毕业生黎晓初沦为了被判二缓二的在矫人员，在自证清白的路上，与司法助理员杜云曦一起揭破犯罪，收获个人成长，最终选择投入群众，守护群众的故事。",
-      "posterPath": "https://image.tmdb.org/t/p/w500/oYiwcKZAaS1WBBEDqyAXoDbZtXR.jpg",
-      "backdropPath": "https://image.tmdb.org/t/p/w500/s8JUBEKWjIQIS0C3XqviSghViYP.jpg",
-      "releaseDate": "2026-11-14",
-      "rating": 0,
+      "title": "火拼",
+      "originalTitle": "衝鋒: 火拼",
+      "description": "香港核心商业地带油尖旺地区近日突发连环抢劫大案，区域内多家珠宝店遭遇悍匪团伙的洗劫！奉命执行任务的冲锋队Car 3在组长郑志斌（方中信 饰）的带领下一路追击，但查探到的线索却令郑志斌心头一紧。原来，悍匪头目阮卓龙（张继聪 饰）、阮卓武（安志杰 饰）是多年前另一桩持枪抢劫案的在逃要犯。如今两兄弟卷土重来，犯案同时还不断向警方挑衅，令整个警队焦灼且困惑。此外，阮氏兄弟的步步紧逼亦令Car 3队员张家和（陈家乐 饰）难以自制，郑志斌看在眼里却也有心无力…..宿命般的四人在不断交锋中，揭开了背后尘封已久的秘密……",
+      "posterPath": "https://image.tmdb.org/t/p/w500/xqu6u29ToxZos0PojcgXy2hEx9b.jpg",
+      "backdropPath": "https://image.tmdb.org/t/p/w500/my0Be7yOeJzSaVBh77b7cyXE97a.jpg",
+      "releaseDate": "2026-12-05",
+      "rating": 6.857,
       "mediaType": "movie"
     },
     {
@@ -238,101 +226,65 @@
       "posterPath": "https://image.tmdb.org/t/p/w500/cg6y09U0NFbB1ey0vKq13CBDuZ1.jpg",
       "backdropPath": "https://image.tmdb.org/t/p/w500/cM880xhKvr8vp7nfacFi8g6wWkG.jpg",
       "releaseDate": "2026-12-12",
+      "rating": 7,
+      "mediaType": "movie"
+    },
+    {
+      "id": 1455429,
+      "type": "tmdb",
+      "title": "我没错！",
+      "originalTitle": "我没错！",
+      "description": "讲述因一次鬼使神差的见义勇为，锋芒耀眼的警校毕业生黎晓初沦为了被判二缓二的在矫人员，在自证清白的路上，与司法助理员杜云曦一起揭破犯罪，收获个人成长，最终选择投入群众，守护群众的故事。",
+      "posterPath": "https://image.tmdb.org/t/p/w500/oYiwcKZAaS1WBBEDqyAXoDbZtXR.jpg",
+      "backdropPath": "https://image.tmdb.org/t/p/w500/s8JUBEKWjIQIS0C3XqviSghViYP.jpg",
+      "releaseDate": "2026-11-14",
       "rating": 0,
       "mediaType": "movie"
     }
   ],
   "upcoming": [
     {
-      "id": 1170608,
-      "type": "tmdb",
-      "title": "沙丘3",
-      "originalTitle": "Dune: Part Three",
-      "description": "保罗·厄崔迪夺取帝国统治权近二十年后，成为冷酷的皇帝。面对旧盟友回归、新威胁浮现与暗中背叛，保罗深陷一场阴谋，并必须直面权力的代价与所爱之人的命运。改编自弗兰克·赫伯特的科幻小说《沙丘2：沙丘救世主》。",
-      "posterPath": "https://image.tmdb.org/t/p/w500/KDlLzHTTE7vjplaXT5SfRZahwZ.jpg",
-      "backdropPath": "https://image.tmdb.org/t/p/w500/Ab0xvjvnZIbqKUItfX08jf1qH17.jpg",
-      "releaseDate": "2026-12-19",
-      "rating": 7.2,
-      "mediaType": "movie"
-    },
-    {
       "id": 1260649,
       "type": "tmdb",
-      "title": "勇敢者游戏3：失控世界",
+      "title": "Jumanji: Open World",
       "originalTitle": "Jumanji: Open World",
-      "description": "改编自克里斯·范·奥斯伯格创作的同名图画书。我们的英雄曾成功逃离危机四伏的勇敢者游戏丛林，但这一次，游戏挣脱游戏机的束缚，将混乱席卷现实世界。",
-      "posterPath": "https://image.tmdb.org/t/p/w500/wqCLv1kBlni2WJ8ukMc6zyPGzEf.jpg",
+      "description": "Our heroes have escaped the ever-changing jungles of Jumanji before, but this time, the game comes home—as Jumanji breaks free of its console, unleashing its chaos into our world.",
+      "posterPath": "https://image.tmdb.org/t/p/w500/qGFuvcXqQdXS5ZNblDlVTOmK6mq.jpg",
       "backdropPath": "https://image.tmdb.org/t/p/w500/vaYfhMuwFwsMqyMnu9amtS9hUHE.jpg",
       "releaseDate": "2027-01-09",
-      "rating": 0,
+      "rating": 8,
       "mediaType": "movie"
     },
     {
       "id": 1300926,
       "type": "tmdb",
-      "title": "愤怒的小鸟3",
+      "title": "The Angry Birds Movie 3",
       "originalTitle": "The Angry Birds Movie 3",
-      "description": "不会飞的鸟儿们世世代代生活在鸟岛，过着平静的生活。脾气火爆、长着一对招牌粗眉毛的胖红，如今已经和心爱的炫舞银结为夫妻，还当上了三个孩子的爸爸！然而，养育孩子可没那么容易。面对好奇心旺盛、正值高中年纪的儿子格莱德，以及正处于青春叛逆期的女儿琼，胖红常常感到头疼不已。偏偏这时候，炫舞银决定重返职场，照顾家中年幼的小儿子奥利的重任便落在了胖红一个人身上。面对毫无经验的育儿生活，胖红不得不手忙脚乱地应对各种挑战。 可就在这时，鸟岛有史以来最大的危机降临了……",
-      "posterPath": "https://image.tmdb.org/t/p/w500/99BuTG4IzbOeCDjoKuiR49LBzKF.jpg",
+      "description": "Red faces his greatest challenge yet—surviving fatherhood… while saving the world.",
+      "posterPath": "https://image.tmdb.org/t/p/w500/xyml31x5gu23tOMIFJ43XO4aTD6.jpg",
       "backdropPath": "https://image.tmdb.org/t/p/w500/ieAytQ8YcWEZGQpbBy7vHVddwd.jpg",
       "releaseDate": "2026-12-31",
       "rating": 0,
       "mediaType": "movie"
     },
     {
-      "id": 1858780,
+      "id": 8966,
       "type": "tmdb",
-      "title": "骗我一辈子",
-      "originalTitle": "骗我一辈子",
-      "description": "　　中年音乐制作人骆阳与年轻的女歌手程心儿结婚后生下有音乐天赋的女儿骆可可。骆阳为创作的一首歌曲使得程心儿一炮而红。但由于夫妻俩工作繁忙而忽略女儿的照顾，一次意外导致骆可可高烧后失明，导致程心儿精神衰弱而失踪。  　　在记者围攻下，骆阳决定放弃一切搬到一个偏远的村庄独自照顾失明的女儿骆可可。虽然可可失明，但骆阳想尽办法营造了一个与世隔绝的童话世界让可可不知道自己与别的小朋友不一样。两人住的小村庄里与一群老人和留守儿童为邻。  　　程心儿身体恢复后，到处寻找骆阳与可可的下落。程心儿寻找到骆阳与骆可可时，两人对可可的教育方式有着不一样的价值观而产生矛盾。最后乐观勇敢的骆可可化解了骆阳与程心儿的心结。",
-      "posterPath": "https://image.tmdb.org/t/p/w500/tl8YoyKezc90MwpZN982iAZShUa.jpg",
-      "backdropPath": null,
-      "releaseDate": "2026-12-31",
-      "rating": 0,
-      "mediaType": "movie"
-    },
-    {
-      "id": 1710414,
-      "type": "tmdb",
-      "title": "活久久",
-      "originalTitle": "活久久",
-      "description": "　　一纸癌症确诊书使得新婚夫妻大乔和孙倩的人生瞬间跌入谷底，爱情、事业、亲友的重压兜头而来。孙倩为自己取下新的名字“霍九九”，向命运宣战。在命途的终点前，他们用爱奏响生命的摇滚乐章，重新定义人生的维度。  　　影片根据真实故事改编。",
-      "posterPath": "https://image.tmdb.org/t/p/w500/3apeYCnkOcYabQZlygwPzP2MO26.jpg",
-      "backdropPath": "https://image.tmdb.org/t/p/w500/chIJtnP7JytFSi34ty8XPRhvoKx.jpg",
-      "releaseDate": "2026-12-31",
-      "rating": 0,
-      "mediaType": "movie"
-    },
-    {
-      "id": 1866931,
-      "type": "tmdb",
-      "title": "见春天",
-      "originalTitle": "见春天",
-      "description": "　　改编自纵虎嗅花在晋江连载的小说《见春天》。  　　魏清越有一个执念，想要找到高中时给他写信的女孩江渡，但十八年来江渡却像人间蒸发一样不知所踪。终于，魏清越通过曾经让两人结缘的杂志找到了有关她的消息，也揭开了两人曾经炙热、真诚、互相慰藉却充满遗憾的青春。",
-      "posterPath": "https://image.tmdb.org/t/p/w500/6fkXVeUmCRW2hflKxM1Q8anx1jw.jpg",
-      "backdropPath": null,
-      "releaseDate": "2026-12-31",
-      "rating": 0,
-      "mediaType": "movie"
-    },
-    {
-      "id": 1357301,
-      "type": "tmdb",
-      "title": "无名之辈：意义非凡",
-      "originalTitle": "无名之辈：意义非凡",
-      "description": "　　Made in Yiwu，go global.（义乌制造，走向世界。）一笔无法兑现的货款，让义乌小老板的工厂摇摇欲坠；一根不应出现的断指，让华人黑帮被当地警察盯上；一次讨债无果的轻生，让债主身陷精心策划的绑架漩涡。他们的故事有着怎样的联系，各自又将如何化险为夷？",
-      "posterPath": "https://image.tmdb.org/t/p/w500/lZAwV2rFiZBT9zFzfi7X3GjczeX.jpg",
-      "backdropPath": "https://image.tmdb.org/t/p/w500/d9P7YVYXJwZKBnWJ8G1QuteRQGk.jpg",
-      "releaseDate": "2026-12-31",
-      "rating": 0,
+      "title": "Twilight",
+      "originalTitle": "Twilight",
+      "description": "When Bella Swan moves to a small town in the Pacific Northwest, she falls in love with Edward Cullen, a mysterious classmate who reveals himself to be a 108-year-old vampire. Despite Edward's repeated cautions, Bella can't stay away from him, a fatal move that endangers her own life.",
+      "posterPath": "https://image.tmdb.org/t/p/w500/3Gkb6jm6962ADUPaCBqzz9CTbn9.jpg",
+      "backdropPath": "https://image.tmdb.org/t/p/w500/weAYfu6FfrNxEDJ3xH1XpgQcqUv.jpg",
+      "releaseDate": "2009-11-25",
+      "rating": 6.268,
       "mediaType": "movie"
     },
     {
       "id": 1666330,
       "type": "tmdb",
-      "title": "恰同学少年",
+      "title": "In the Prime of Life",
       "originalTitle": "恰同学少年",
-      "description": "该片围绕20世纪初，青年时代的毛泽东、蔡和森、向警予、杨开慧革命先辈在湖南一师求学时期的青春校园生活，展现他们立志求学，寻找人生方向，探索救国救民道路的故事。",
+      "description": "Set in early 1900s China, this film follows young Mao Zedong, Cai Hesen, Xiang Jingyu, and Yang Kaihui as they study at Hunan First Normal School. It captures their quest for knowledge, purpose, and a revolutionary path to save the country.",
       "posterPath": "https://image.tmdb.org/t/p/w500/d1xMexyYG5r8yX9GTtDqnppcn98.jpg",
       "backdropPath": "https://image.tmdb.org/t/p/w500/pVJVXMFRPmE3ZERebqrKqVqclcF.jpg",
       "releaseDate": "2026-12-26",
@@ -340,12 +292,24 @@
       "mediaType": "movie"
     },
     {
+      "id": 1357301,
+      "type": "tmdb",
+      "title": "A Cool Fish 3",
+      "originalTitle": "无名之辈：意义非凡",
+      "description": "A mysterious order from Yiwu, China, sets off a storm that involves half the world.",
+      "posterPath": "https://image.tmdb.org/t/p/w500/y4b0h2WJ3C61pCZ1wt6CdZgivfC.jpg",
+      "backdropPath": "https://image.tmdb.org/t/p/w500/d9P7YVYXJwZKBnWJ8G1QuteRQGk.jpg",
+      "releaseDate": "2026-12-31",
+      "rating": 0,
+      "mediaType": "movie"
+    },
+    {
       "id": 1690780,
       "type": "tmdb",
-      "title": "明天，会更好",
+      "title": "The Road Not Taken",
       "originalTitle": "明天，会更好",
-      "description": "王牌主持人沈佳（周迅 饰），在耀眼的职业光环背后，个人生活却溃不成军。 一边是长期“缺位”的丈夫（王骁 饰），一边是高压下失语的女儿（文淇 饰），更有性格执拗、正与家族遗传病抗争的父亲（田壮壮 饰）。当名存实亡的婚姻以离婚收场，命运也开了最残酷的玩笑。当记忆开始褪色，沈佳能否在遗忘之前，重新找回自我？那些与家人共同经历的甜酸苦辣，最终还能留下多少痕迹？",
-      "posterPath": "https://image.tmdb.org/t/p/w500/p3SfKD2KCQFSevpxLlQk5uY0AEP.jpg",
+      "description": "A celebrated TV host, facing a crumbling marriage and a strained family, discovers she—not her father—has a hereditary disease, forcing her to reclaim her identity before memory fades.",
+      "posterPath": "https://image.tmdb.org/t/p/w500/y2bk1ullOo4qSqgeMK3GIEcuHEX.jpg",
       "backdropPath": "https://image.tmdb.org/t/p/w500/fK7MN80VwKLKwBNaaswovDzk2xr.jpg",
       "releaseDate": "2026-12-24",
       "rating": 0,
@@ -354,23 +318,11 @@
     {
       "id": 1424330,
       "type": "tmdb",
-      "title": "林冲：风雪山神庙",
+      "title": "Lin Chong: Wind and Snow Mountain Shrine",
       "originalTitle": "林冲：风雪山神庙",
-      "description": "忍无可忍，不必再忍！痛快掀桌！燃爆跨年！中国文学史上的赛级热血复仇名场面，林冲故事首登大银幕，看老实人如何绝地反杀，拿下大结果！ 北宋末年，贪腐横行、小人当道。八十万禁军教头林冲遭连环陷害，蒙冤发配沧州。他一忍再忍只求安稳，却换来无耻小人一狠再狠赶尽杀绝。老实人被逼至绝境，忍无可忍，便不必再忍！风雪之中，他提枪而起，新仇旧账，一并清算！",
+      "description": "During the Northern Song Dynasty, Lin Chong, an instructor of the Imperial Army’s 800,000 troops, lived a quiet life in Bianliang. Yet fate played a cruel trick on him. One disaster after another drove Lin Chong to take refuge on Liangshan Mountain.",
       "posterPath": "https://image.tmdb.org/t/p/w500/ctklDPxizg6zn1oa08KDHmj972G.jpg",
       "backdropPath": "https://image.tmdb.org/t/p/w500/5FUKRbCqqfYIlIdVDC1SbkHFbnp.jpg",
-      "releaseDate": "2026-12-31",
-      "rating": 0,
-      "mediaType": "movie"
-    },
-    {
-      "id": 1858633,
-      "type": "tmdb",
-      "title": "五月天5525大电影：昨日重现",
-      "originalTitle": "五月天 5525 大電影：昨日重現",
-      "description": "聚焦巡回经典现场，定格最具共鸣的舞台时刻。电影收录巡演中最具代表性的舞台段落，包含跨年场烟火、彩带、万人合唱、全场灯海等经典画面。选择在跨年夜上映，是希望在年末时刻，用一场满载回忆的舞台影像，和听众一起整理时光、告别旧岁。",
-      "posterPath": "https://image.tmdb.org/t/p/w500/lntfx7gLGb4pU6BZT7lEhdPxpFc.jpg",
-      "backdropPath": "https://image.tmdb.org/t/p/w500/8z19g73ooAqwhujX0YGzx5aSIc2.jpg",
       "releaseDate": "2026-12-31",
       "rating": 0,
       "mediaType": "movie"
