@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-20T03:28:42.828+08:00",
+  "last_updated": "2026-12-21T03:44:11.926+08:00",
   "now_playing": [
     {
       "id": 1003596,
@@ -10,7 +10,7 @@
       "posterPath": "https://image.tmdb.org/t/p/w500/8vLatLOSrVS5nyljHw6lBWA5aBu.jpg",
       "backdropPath": "https://image.tmdb.org/t/p/w500/tXNt66khUBZcusc22INKCeGRr4l.jpg",
       "releaseDate": "2026-12-16",
-      "rating": 6.68,
+      "rating": 6.702,
       "mediaType": "movie"
     },
     {
@@ -22,19 +22,7 @@
       "posterPath": "https://image.tmdb.org/t/p/w500/r47dh8cGfgJ7yCq07oBY7bS1sKs.jpg",
       "backdropPath": "https://image.tmdb.org/t/p/w500/3JCU7NkZeljHmEVgGGhfWouuewP.jpg",
       "releaseDate": "2026-11-20",
-      "rating": 7.575,
-      "mediaType": "movie"
-    },
-    {
-      "id": 1400940,
-      "type": "tmdb",
-      "title": "泥面人",
-      "originalTitle": "Clayface",
-      "description": "好莱坞新星马特·哈根遭犯罪头目毁容后，为恢复容貌接受先进治疗，却意外陷入疯狂，走上复仇之路。改编自DC漫画旗下角色泥面人及相关漫画。",
-      "posterPath": "https://image.tmdb.org/t/p/w500/8AKvV4bJsfUBUZ7cgW41iv3EYaG.jpg",
-      "backdropPath": "https://image.tmdb.org/t/p/w500/egKlexikp6Gty2xgd7TacPnS3oF.jpg",
-      "releaseDate": "2026-11-27",
-      "rating": 7.726,
+      "rating": 7.573,
       "mediaType": "movie"
     },
     {
@@ -47,6 +35,18 @@
       "backdropPath": "https://image.tmdb.org/t/p/w500/24Ov8wnusgnzXwjV1eDm0Lzo5da.jpg",
       "releaseDate": "2024-03-08",
       "rating": 8.143,
+      "mediaType": "movie"
+    },
+    {
+      "id": 1400940,
+      "type": "tmdb",
+      "title": "泥面人",
+      "originalTitle": "Clayface",
+      "description": "好莱坞新星马特·哈根遭犯罪头目毁容后，为恢复容貌接受先进治疗，却意外陷入疯狂，走上复仇之路。改编自DC漫画旗下角色泥面人及相关漫画。",
+      "posterPath": "https://image.tmdb.org/t/p/w500/8AKvV4bJsfUBUZ7cgW41iv3EYaG.jpg",
+      "backdropPath": "https://image.tmdb.org/t/p/w500/egKlexikp6Gty2xgd7TacPnS3oF.jpg",
+      "releaseDate": "2026-11-27",
+      "rating": 7.734,
       "mediaType": "movie"
     },
     {
@@ -82,7 +82,7 @@
       "posterPath": "https://image.tmdb.org/t/p/w500/2cmkk84vXmcQWtjAurvHuvgD53Z.jpg",
       "backdropPath": "https://image.tmdb.org/t/p/w500/9vVJCgiUJXbUSFOz1P4QOxHYnUU.jpg",
       "releaseDate": "2026-12-05",
-      "rating": 7.441,
+      "rating": 7.463,
       "mediaType": "movie"
     },
     {
@@ -106,7 +106,7 @@
       "posterPath": "https://image.tmdb.org/t/p/w500/oIItgRbcXmOFvxMm4MvGqdTbu6.jpg",
       "backdropPath": "https://image.tmdb.org/t/p/w500/eZA5G4Ahe02jpVnF3bzy02F5wqD.jpg",
       "releaseDate": "2026-12-08",
-      "rating": 7.809,
+      "rating": 7.816,
       "mediaType": "movie"
     },
     {
@@ -130,7 +130,7 @@
       "posterPath": "https://image.tmdb.org/t/p/w500/gVkcQybYz3Xj48TyEu086PelFhw.jpg",
       "backdropPath": "https://image.tmdb.org/t/p/w500/nLOXUrCKxCbQtezUbXWUZbOlX7T.jpg",
       "releaseDate": "2026-12-04",
-      "rating": 6.068,
+      "rating": 6,
       "mediaType": "movie"
     },
     {
@@ -170,18 +170,6 @@
       "mediaType": "movie"
     },
     {
-      "id": 1650345,
-      "type": "tmdb",
-      "title": "指尖谋杀",
-      "originalTitle": "指尖谋杀",
-      "description": "　　一次随手敲击，正在无声吞噬每个人。 　　一段被篡改的影像流传开来，铺天盖地的流言将当事人陈云舒（周依然 饰）推向社会性死亡，无差别围猎不断发酵。始料未及的突发事件层层叠加，反转频出，未婚夫王铮（梁靖康 饰）、检察官丁凡（周放 饰）、好友俞蓉（曾梦雪 饰）等等，越来越多的人被卷入，事态向着更加扑朔迷离的方向发展。受害者、加害者、旁观者、被牵连者，人人都拿着一把“指尖刀”，人人又都被“指尖刀”捅伤。是谁隐匿在黑暗中操控着这一切？真相又是什么？",
-      "posterPath": "https://image.tmdb.org/t/p/w500/ddIQCbb4NnEQ9HsVuokYgRqmH4T.jpg",
-      "backdropPath": "https://image.tmdb.org/t/p/w500/tPfsiWaYvcshAqMA6AjYcSMgl0D.jpg",
-      "releaseDate": "2026-11-28",
-      "rating": 6,
-      "mediaType": "movie"
-    },
-    {
       "id": 1316427,
       "type": "tmdb",
       "title": "七犬特攻：沙漠惊天",
@@ -191,6 +179,18 @@
       "backdropPath": "https://image.tmdb.org/t/p/w500/4atbuigi6il1dEMSt3BkR8RvmV6.jpg",
       "releaseDate": "2026-11-28",
       "rating": 5.429,
+      "mediaType": "movie"
+    },
+    {
+      "id": 1650345,
+      "type": "tmdb",
+      "title": "指尖谋杀",
+      "originalTitle": "指尖谋杀",
+      "description": "　　一次随手敲击，正在无声吞噬每个人。 　　一段被篡改的影像流传开来，铺天盖地的流言将当事人陈云舒（周依然 饰）推向社会性死亡，无差别围猎不断发酵。始料未及的突发事件层层叠加，反转频出，未婚夫王铮（梁靖康 饰）、检察官丁凡（周放 饰）、好友俞蓉（曾梦雪 饰）等等，越来越多的人被卷入，事态向着更加扑朔迷离的方向发展。受害者、加害者、旁观者、被牵连者，人人都拿着一把“指尖刀”，人人又都被“指尖刀”捅伤。是谁隐匿在黑暗中操控着这一切？真相又是什么？",
+      "posterPath": "https://image.tmdb.org/t/p/w500/ddIQCbb4NnEQ9HsVuokYgRqmH4T.jpg",
+      "backdropPath": "https://image.tmdb.org/t/p/w500/tPfsiWaYvcshAqMA6AjYcSMgl0D.jpg",
+      "releaseDate": "2026-11-28",
+      "rating": 6,
       "mediaType": "movie"
     },
     {
@@ -272,23 +272,11 @@
       "type": "tmdb",
       "title": "暮光之城",
       "originalTitle": "Twilight",
-      "description": "因为父母离异，贝拉（克里斯汀·斯图尔特 饰）随父亲来到小镇生活。在新学校里，贝拉留意到一群举止诡异的怪人，他们特立独行，很是神秘。在实验课上，她遇到了怪人中的一个——金发帅哥爱德华（罗伯特·帕丁森 饰），他俊朗的外形与出众的谈吐令她着迷。在交往中，贝拉渐渐对爱德华产生了感情，但其他怪人对她心存戒备。与此同时，小镇里接连发生死亡事件，贝拉的父亲是警察，负责调查此案。然而，警方的介入并没有阻止死亡威胁的蔓延。在一次意外中，爱德华救出了贝拉。从此，她发现他拥有异于常人的超能力，开始怀疑对方是杀人凶手。在事实面前，爱德华对她坦白，自己是素食吸血鬼，所以凶手另有其人。在杀人凶案的羁绊中，一场人鬼之恋由此展开……",
-      "posterPath": "https://image.tmdb.org/t/p/w500/cTEzg4mlwnvOuxm5TTBHq2c5mDP.jpg",
+      "description": "17岁的贝拉·斯旺搬到华盛顿州福克斯小镇，与父亲一起生活。在新学校，她结识了神秘的爱德华·卡伦，并逐渐发现他隐藏着一个令人震惊的秘密——他是一名吸血鬼。一段危险的爱情也由此展开。改编自斯蒂芬妮·梅尔的同名小说。",
+      "posterPath": "https://image.tmdb.org/t/p/w500/rBthj7T20s4d1MMUcFK34PsDzkv.jpg",
       "backdropPath": "https://image.tmdb.org/t/p/w500/weAYfu6FfrNxEDJ3xH1XpgQcqUv.jpg",
       "releaseDate": "2009-11-25",
       "rating": 6.3,
-      "mediaType": "movie"
-    },
-    {
-      "id": 1710414,
-      "type": "tmdb",
-      "title": "活久久",
-      "originalTitle": "活久久",
-      "description": "　　一纸癌症确诊书使得新婚夫妻大乔和孙倩的人生瞬间跌入谷底，爱情、事业、亲友的重压兜头而来。孙倩为自己取下新的名字“霍九九”，向命运宣战。在命途的终点前，他们用爱奏响生命的摇滚乐章，重新定义人生的维度。  　　影片根据真实故事改编。",
-      "posterPath": "https://image.tmdb.org/t/p/w500/3apeYCnkOcYabQZlygwPzP2MO26.jpg",
-      "backdropPath": "https://image.tmdb.org/t/p/w500/chIJtnP7JytFSi34ty8XPRhvoKx.jpg",
-      "releaseDate": "2026-12-31",
-      "rating": 0,
       "mediaType": "movie"
     },
     {
@@ -299,6 +287,18 @@
       "description": "　　改编自纵虎嗅花在晋江连载的小说《见春天》。  　　魏清越有一个执念，想要找到高中时给他写信的女孩江渡，但十八年来江渡却像人间蒸发一样不知所踪。终于，魏清越通过曾经让两人结缘的杂志找到了有关她的消息，也揭开了两人曾经炙热、真诚、互相慰藉却充满遗憾的青春。",
       "posterPath": "https://image.tmdb.org/t/p/w500/6fkXVeUmCRW2hflKxM1Q8anx1jw.jpg",
       "backdropPath": null,
+      "releaseDate": "2026-12-31",
+      "rating": 0,
+      "mediaType": "movie"
+    },
+    {
+      "id": 1710414,
+      "type": "tmdb",
+      "title": "活久久",
+      "originalTitle": "活久久",
+      "description": "　　一纸癌症确诊书使得新婚夫妻大乔和孙倩的人生瞬间跌入谷底，爱情、事业、亲友的重压兜头而来。孙倩为自己取下新的名字“霍九九”，向命运宣战。在命途的终点前，他们用爱奏响生命的摇滚乐章，重新定义人生的维度。  　　影片根据真实故事改编。",
+      "posterPath": "https://image.tmdb.org/t/p/w500/3apeYCnkOcYabQZlygwPzP2MO26.jpg",
+      "backdropPath": "https://image.tmdb.org/t/p/w500/chIJtnP7JytFSi34ty8XPRhvoKx.jpg",
       "releaseDate": "2026-12-31",
       "rating": 0,
       "mediaType": "movie"
