@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-22T06:48:55.132+08:00",
+  "last_updated": "2026-12-23T05:12:38.311+08:00",
   "now_playing": [
     {
       "id": 1003596,
@@ -10,19 +10,7 @@
       "posterPath": "https://image.tmdb.org/t/p/w500/8vLatLOSrVS5nyljHw6lBWA5aBu.jpg",
       "backdropPath": "https://image.tmdb.org/t/p/w500/tXNt66khUBZcusc22INKCeGRr4l.jpg",
       "releaseDate": "2026-12-16",
-      "rating": 6.645,
-      "mediaType": "movie"
-    },
-    {
-      "id": 1300968,
-      "type": "tmdb",
-      "title": "饥饿游戏：收获日出",
-      "originalTitle": "The Hunger Games: Sunrise on the Reaping",
-      "description": "故事设定在《饥饿游戏》事件发生前24年。第十二区少年海姆伊奇·阿伯纳西入选第50届饥饿游戏，亦称第二次四分区叛乱纪念赛。在这场参赛人数翻倍的残酷竞赛中，他与其他贡品结盟，试图挑战斯诺总统对国会区的统治。改编自苏珊·柯林斯的同名小说。",
-      "posterPath": "https://image.tmdb.org/t/p/w500/r47dh8cGfgJ7yCq07oBY7bS1sKs.jpg",
-      "backdropPath": "https://image.tmdb.org/t/p/w500/aqFZcr2dxSZ2UwWSo1WC6C0rwDf.jpg",
-      "releaseDate": "2026-11-20",
-      "rating": 7.6,
+      "rating": 6.62,
       "mediaType": "movie"
     },
     {
@@ -34,7 +22,19 @@
       "posterPath": "https://image.tmdb.org/t/p/w500/aYKyogZGZmrdn5QdEzPvViBkkVZ.jpg",
       "backdropPath": "https://image.tmdb.org/t/p/w500/24Ov8wnusgnzXwjV1eDm0Lzo5da.jpg",
       "releaseDate": "2024-03-08",
-      "rating": 8.144,
+      "rating": 8.143,
+      "mediaType": "movie"
+    },
+    {
+      "id": 1300968,
+      "type": "tmdb",
+      "title": "饥饿游戏：收获日出",
+      "originalTitle": "The Hunger Games: Sunrise on the Reaping",
+      "description": "故事设定在《饥饿游戏》事件发生前24年。第十二区少年海姆伊奇·阿伯纳西入选第50届饥饿游戏，亦称第二次四分区叛乱纪念赛。在这场参赛人数翻倍的残酷竞赛中，他与其他贡品结盟，试图挑战斯诺总统对国会区的统治。改编自苏珊·柯林斯的同名小说。",
+      "posterPath": "https://image.tmdb.org/t/p/w500/r47dh8cGfgJ7yCq07oBY7bS1sKs.jpg",
+      "backdropPath": "https://image.tmdb.org/t/p/w500/aqFZcr2dxSZ2UwWSo1WC6C0rwDf.jpg",
+      "releaseDate": "2026-11-20",
+      "rating": 7.585,
       "mediaType": "movie"
     },
     {
@@ -58,7 +58,7 @@
       "posterPath": "https://image.tmdb.org/t/p/w500/8AKvV4bJsfUBUZ7cgW41iv3EYaG.jpg",
       "backdropPath": "https://image.tmdb.org/t/p/w500/egKlexikp6Gty2xgd7TacPnS3oF.jpg",
       "releaseDate": "2026-11-27",
-      "rating": 7.735,
+      "rating": 7.737,
       "mediaType": "movie"
     },
     {
@@ -82,7 +82,7 @@
       "posterPath": "https://image.tmdb.org/t/p/w500/2cmkk84vXmcQWtjAurvHuvgD53Z.jpg",
       "backdropPath": "https://image.tmdb.org/t/p/w500/9vVJCgiUJXbUSFOz1P4QOxHYnUU.jpg",
       "releaseDate": "2026-12-05",
-      "rating": 7.401,
+      "rating": 7.402,
       "mediaType": "movie"
     },
     {
@@ -103,10 +103,10 @@
       "title": "戴高乐之战：淬炼时代",
       "originalTitle": "La Bataille de Gaulle : L’Âge de fer",
       "description": "传记片《戴高乐之战》两部曲第一部。1940年6月，法国战败并签署停战协定。戴高乐将军拒绝投降，独自前往伦敦，试图说服世界继续抵抗。面对重重困境，英国、法国和非洲各地逐渐集结起反抗力量，为自由而战。",
-      "posterPath": "https://image.tmdb.org/t/p/w500/oIItgRbcXmOFvxMm4MvGqdTbu6.jpg",
+      "posterPath": "https://image.tmdb.org/t/p/w500/m5ZHHxx6g4AhSD30MIvibwhrPZ5.jpg",
       "backdropPath": "https://image.tmdb.org/t/p/w500/eZA5G4Ahe02jpVnF3bzy02F5wqD.jpg",
       "releaseDate": "2026-12-08",
-      "rating": 7.824,
+      "rating": 7.8,
       "mediaType": "movie"
     },
     {
@@ -130,7 +130,7 @@
       "posterPath": "https://image.tmdb.org/t/p/w500/gVkcQybYz3Xj48TyEu086PelFhw.jpg",
       "backdropPath": "https://image.tmdb.org/t/p/w500/nLOXUrCKxCbQtezUbXWUZbOlX7T.jpg",
       "releaseDate": "2026-12-04",
-      "rating": 5.946,
+      "rating": 5.935,
       "mediaType": "movie"
     },
     {
@@ -252,7 +252,7 @@
       "posterPath": "https://image.tmdb.org/t/p/w500/50vd3yjoLEr9bI7ATAgdNzLD8sa.jpg",
       "backdropPath": "https://image.tmdb.org/t/p/w500/v6WWebk9e4wu9Ft8y623eDVgiYw.jpg",
       "releaseDate": "2027-01-09",
-      "rating": 8.667,
+      "rating": 7.063,
       "mediaType": "movie"
     },
     {
@@ -260,11 +260,11 @@
       "type": "tmdb",
       "title": "愤怒的小鸟3",
       "originalTitle": "The Angry Birds Movie 3",
-      "description": "不会飞的鸟儿们世世代代生活在鸟岛，过着平静的生活。脾气火爆、长着一对招牌粗眉毛的胖红，如今已经和心爱的炫舞银结为夫妻，还当上了三个孩子的爸爸！然而，养育孩子可没那么容易。面对好奇心旺盛、正值高中年纪的儿子格莱德，以及正处于青春叛逆期的女儿琼，胖红常常感到头疼不已。偏偏这时候，炫舞银决定重返职场，照顾家中年幼的小儿子奥利的重任便落在了胖红一个人身上。面对毫无经验的育儿生活，胖红不得不手忙脚乱地应对各种挑战。 可就在这时，鸟岛有史以来最大的危机降临了……",
-      "posterPath": "https://image.tmdb.org/t/p/w500/99BuTG4IzbOeCDjoKuiR49LBzKF.jpg",
+      "description": "愤怒的小鸟胖红与炫舞银已组建家庭，育有三个性格各异的孩子。面对威胁鸟岛的新危机，胖红必须在应对父亲职责的同时，与飞镖黄、炸弹黑等好友并肩作战，守护家人并拯救世界。",
+      "posterPath": "https://image.tmdb.org/t/p/w500/8arjWHYY8BcHEZ3qO7Jk35pRGT1.jpg",
       "backdropPath": "https://image.tmdb.org/t/p/w500/ieAytQ8YcWEZGQpbBy7vHVddwd.jpg",
       "releaseDate": "2026-12-31",
-      "rating": 8,
+      "rating": 6.2,
       "mediaType": "movie"
     },
     {
@@ -280,12 +280,36 @@
       "mediaType": "movie"
     },
     {
+      "id": 1165369,
+      "type": "tmdb",
+      "title": "戴高乐之战：我写下你的名字",
+      "originalTitle": "La Bataille de Gaulle : J'écris ton nom",
+      "description": "1943年，戴高乐在伦敦面临盟军的不信任，尤其是罗斯福试图以吉罗将军取代他。在这场外交较量中，他得到让·穆兰和勒克莱尔将军的支持。传记片《戴高乐之战》两部曲第二部。改编自朱利安·杰克逊书籍《戴高乐将军》。",
+      "posterPath": "https://image.tmdb.org/t/p/w500/yA1qJp3E6Sef1wnqkZkt1aAWYPA.jpg",
+      "backdropPath": "https://image.tmdb.org/t/p/w500/xxV9AJ3n5izxUd88UduwroYqXZp.jpg",
+      "releaseDate": "2026-12-25",
+      "rating": 7.9,
+      "mediaType": "movie"
+    },
+    {
+      "id": 1858633,
+      "type": "tmdb",
+      "title": "五月天5525大电影：昨日重现",
+      "originalTitle": "五月天 5525 大電影：昨日重現",
+      "description": "聚焦巡回经典现场，定格最具共鸣的舞台时刻。电影收录巡演中最具代表性的舞台段落，包含跨年场烟火、彩带、万人合唱、全场灯海等经典画面。选择在跨年夜上映，是希望在年末时刻，用一场满载回忆的舞台影像，和听众一起整理时光、告别旧岁。",
+      "posterPath": "https://image.tmdb.org/t/p/w500/lntfx7gLGb4pU6BZT7lEhdPxpFc.jpg",
+      "backdropPath": "https://image.tmdb.org/t/p/w500/8z19g73ooAqwhujX0YGzx5aSIc2.jpg",
+      "releaseDate": "2026-12-31",
+      "rating": 0,
+      "mediaType": "movie"
+    },
+    {
       "id": 1866931,
       "type": "tmdb",
       "title": "见春天",
       "originalTitle": "见春天",
       "description": "　　改编自纵虎嗅花在晋江连载的小说《见春天》。  　　魏清越有一个执念，想要找到高中时给他写信的女孩江渡，但十八年来江渡却像人间蒸发一样不知所踪。终于，魏清越通过曾经让两人结缘的杂志找到了有关她的消息，也揭开了两人曾经炙热、真诚、互相慰藉却充满遗憾的青春。",
-      "posterPath": "https://image.tmdb.org/t/p/w500/6fkXVeUmCRW2hflKxM1Q8anx1jw.jpg",
+      "posterPath": "https://image.tmdb.org/t/p/w500/eTs3yPgNuD5wkjVuQhO4G1KngLM.jpg",
       "backdropPath": null,
       "releaseDate": "2026-12-31",
       "rating": 0,
@@ -299,18 +323,6 @@
       "description": "　　一纸癌症确诊书使得新婚夫妻大乔和孙倩的人生瞬间跌入谷底，爱情、事业、亲友的重压兜头而来。孙倩为自己取下新的名字“霍九九”，向命运宣战。在命途的终点前，他们用爱奏响生命的摇滚乐章，重新定义人生的维度。  　　影片根据真实故事改编。",
       "posterPath": "https://image.tmdb.org/t/p/w500/3apeYCnkOcYabQZlygwPzP2MO26.jpg",
       "backdropPath": "https://image.tmdb.org/t/p/w500/chIJtnP7JytFSi34ty8XPRhvoKx.jpg",
-      "releaseDate": "2026-12-31",
-      "rating": 0,
-      "mediaType": "movie"
-    },
-    {
-      "id": 1858633,
-      "type": "tmdb",
-      "title": "五月天5525大电影：昨日重现",
-      "originalTitle": "五月天 5525 大電影：昨日重現",
-      "description": "聚焦巡回经典现场，定格最具共鸣的舞台时刻。电影收录巡演中最具代表性的舞台段落，包含跨年场烟火、彩带、万人合唱、全场灯海等经典画面。选择在跨年夜上映，是希望在年末时刻，用一场满载回忆的舞台影像，和听众一起整理时光、告别旧岁。",
-      "posterPath": "https://image.tmdb.org/t/p/w500/lntfx7gLGb4pU6BZT7lEhdPxpFc.jpg",
-      "backdropPath": "https://image.tmdb.org/t/p/w500/8z19g73ooAqwhujX0YGzx5aSIc2.jpg",
       "releaseDate": "2026-12-31",
       "rating": 0,
       "mediaType": "movie"
@@ -352,6 +364,18 @@
       "mediaType": "movie"
     },
     {
+      "id": 1424330,
+      "type": "tmdb",
+      "title": "林冲：风雪山神庙",
+      "originalTitle": "林冲：风雪山神庙",
+      "description": "忍无可忍，不必再忍！痛快掀桌！燃爆跨年！中国文学史上的赛级热血复仇名场面，林冲故事首登大银幕，看老实人如何绝地反杀，拿下大结果！ 北宋末年，贪腐横行、小人当道。八十万禁军教头林冲遭连环陷害，蒙冤发配沧州。他一忍再忍只求安稳，却换来无耻小人一狠再狠赶尽杀绝。老实人被逼至绝境，忍无可忍，便不必再忍！风雪之中，他提枪而起，新仇旧账，一并清算！",
+      "posterPath": "https://image.tmdb.org/t/p/w500/lCq7uJGdWauEReP4CTHJg3gscnH.jpg",
+      "backdropPath": "https://image.tmdb.org/t/p/w500/5FUKRbCqqfYIlIdVDC1SbkHFbnp.jpg",
+      "releaseDate": "2026-12-26",
+      "rating": 0,
+      "mediaType": "movie"
+    },
+    {
       "id": 1357301,
       "type": "tmdb",
       "title": "无名之辈：意义非凡",
@@ -359,18 +383,6 @@
       "description": "一笔回不来的账，即将燃尽小老板工厂里摇摇欲坠的灯火，更要熄灭工人们回家的希望。 一根断指，紧紧扼住了意大利龙王帮老江湖们残破的咽喉，更戳碎了年轻人辞旧迎新的幻想。 隔着半个地球，两桩倒霉事，在年末的寒风里撞了个满怀。生路还没找着，麻烦已经成团。新年的钟声就要敲响，谁能给这一地烂摊子指条明路?",
       "posterPath": "https://image.tmdb.org/t/p/w500/rJ7ERHJldGvTyXd4YpwBiQrQemn.jpg",
       "backdropPath": "https://image.tmdb.org/t/p/w500/d9P7YVYXJwZKBnWJ8G1QuteRQGk.jpg",
-      "releaseDate": "2026-12-31",
-      "rating": 0,
-      "mediaType": "movie"
-    },
-    {
-      "id": 1424330,
-      "type": "tmdb",
-      "title": "林冲：风雪山神庙",
-      "originalTitle": "林冲：风雪山神庙",
-      "description": "忍无可忍，不必再忍！痛快掀桌！燃爆跨年！中国文学史上的赛级热血复仇名场面，林冲故事首登大银幕，看老实人如何绝地反杀，拿下大结果！ 北宋末年，贪腐横行、小人当道。八十万禁军教头林冲遭连环陷害，蒙冤发配沧州。他一忍再忍只求安稳，却换来无耻小人一狠再狠赶尽杀绝。老实人被逼至绝境，忍无可忍，便不必再忍！风雪之中，他提枪而起，新仇旧账，一并清算！",
-      "posterPath": "https://image.tmdb.org/t/p/w500/ctklDPxizg6zn1oa08KDHmj972G.jpg",
-      "backdropPath": "https://image.tmdb.org/t/p/w500/5FUKRbCqqfYIlIdVDC1SbkHFbnp.jpg",
       "releaseDate": "2026-12-31",
       "rating": 0,
       "mediaType": "movie"
