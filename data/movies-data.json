@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-23T05:12:38.311+08:00",
+  "last_updated": "2026-12-24T04:59:55.790+08:00",
   "now_playing": [
     {
       "id": 1003596,
@@ -10,7 +10,7 @@
       "posterPath": "https://image.tmdb.org/t/p/w500/8vLatLOSrVS5nyljHw6lBWA5aBu.jpg",
       "backdropPath": "https://image.tmdb.org/t/p/w500/tXNt66khUBZcusc22INKCeGRr4l.jpg",
       "releaseDate": "2026-12-16",
-      "rating": 6.62,
+      "rating": 6.604,
       "mediaType": "movie"
     },
     {
@@ -22,7 +22,7 @@
       "posterPath": "https://image.tmdb.org/t/p/w500/aYKyogZGZmrdn5QdEzPvViBkkVZ.jpg",
       "backdropPath": "https://image.tmdb.org/t/p/w500/24Ov8wnusgnzXwjV1eDm0Lzo5da.jpg",
       "releaseDate": "2024-03-08",
-      "rating": 8.143,
+      "rating": 8.1,
       "mediaType": "movie"
     },
     {
@@ -34,7 +34,7 @@
       "posterPath": "https://image.tmdb.org/t/p/w500/r47dh8cGfgJ7yCq07oBY7bS1sKs.jpg",
       "backdropPath": "https://image.tmdb.org/t/p/w500/aqFZcr2dxSZ2UwWSo1WC6C0rwDf.jpg",
       "releaseDate": "2026-11-20",
-      "rating": 7.585,
+      "rating": 7.6,
       "mediaType": "movie"
     },
     {
@@ -46,7 +46,7 @@
       "posterPath": "https://image.tmdb.org/t/p/w500/pJ39749QfmtCJELCct9JzMTtrjE.jpg",
       "backdropPath": "https://image.tmdb.org/t/p/w500/fAccm71iLrz8MTZ5ite2hgWV7I4.jpg",
       "releaseDate": "2021-10-22",
-      "rating": 7.789,
+      "rating": 7.8,
       "mediaType": "movie"
     },
     {
@@ -58,7 +58,7 @@
       "posterPath": "https://image.tmdb.org/t/p/w500/8AKvV4bJsfUBUZ7cgW41iv3EYaG.jpg",
       "backdropPath": "https://image.tmdb.org/t/p/w500/egKlexikp6Gty2xgd7TacPnS3oF.jpg",
       "releaseDate": "2026-11-27",
-      "rating": 7.737,
+      "rating": 7.725,
       "mediaType": "movie"
     },
     {
@@ -70,7 +70,19 @@
       "posterPath": "https://image.tmdb.org/t/p/w500/jsAhBolI6Rn9Iva635bNf27rJc2.jpg",
       "backdropPath": "https://image.tmdb.org/t/p/w500/wdjW11Tp4w9EfDBxbjyBJvDVHDA.jpg",
       "releaseDate": "2026-11-27",
-      "rating": 6.5,
+      "rating": 6.485,
+      "mediaType": "movie"
+    },
+    {
+      "id": 1300926,
+      "type": "tmdb",
+      "title": "愤怒的小鸟3",
+      "originalTitle": "The Angry Birds Movie 3",
+      "description": "愤怒的小鸟胖红与炫舞银已组建家庭，育有三个性格各异的孩子。面对威胁鸟岛的新危机，胖红必须在应对父亲职责的同时，与飞镖黄、炸弹黑等好友并肩作战，守护家人并拯救世界。",
+      "posterPath": "https://image.tmdb.org/t/p/w500/8arjWHYY8BcHEZ3qO7Jk35pRGT1.jpg",
+      "backdropPath": "https://image.tmdb.org/t/p/w500/ieAytQ8YcWEZGQpbBy7vHVddwd.jpg",
+      "releaseDate": "2026-12-26",
+      "rating": 6.4,
       "mediaType": "movie"
     },
     {
@@ -82,7 +94,19 @@
       "posterPath": "https://image.tmdb.org/t/p/w500/2cmkk84vXmcQWtjAurvHuvgD53Z.jpg",
       "backdropPath": "https://image.tmdb.org/t/p/w500/9vVJCgiUJXbUSFOz1P4QOxHYnUU.jpg",
       "releaseDate": "2026-12-05",
-      "rating": 7.402,
+      "rating": 7.4,
+      "mediaType": "movie"
+    },
+    {
+      "id": 1165366,
+      "type": "tmdb",
+      "title": "戴高乐之战：淬炼时代",
+      "originalTitle": "La Bataille de Gaulle : L’Âge de fer",
+      "description": "1940年6月，法国战败并签署停战协定。戴高乐将军拒绝投降，独自前往伦敦，试图说服世界继续抵抗。面对重重困境，英国、法国和非洲各地逐渐集结起反抗力量，为自由而战。传记片《戴高乐之战》两部曲第一部。改编自朱利安·杰克逊书籍《戴高乐将军》。",
+      "posterPath": "https://image.tmdb.org/t/p/w500/2IZciUJOqEZPZzOF3Jm09EGZefI.jpg",
+      "backdropPath": "https://image.tmdb.org/t/p/w500/eZA5G4Ahe02jpVnF3bzy02F5wqD.jpg",
+      "releaseDate": "2026-12-08",
+      "rating": 7.8,
       "mediaType": "movie"
     },
     {
@@ -98,18 +122,6 @@
       "mediaType": "movie"
     },
     {
-      "id": 1165366,
-      "type": "tmdb",
-      "title": "戴高乐之战：淬炼时代",
-      "originalTitle": "La Bataille de Gaulle : L’Âge de fer",
-      "description": "传记片《戴高乐之战》两部曲第一部。1940年6月，法国战败并签署停战协定。戴高乐将军拒绝投降，独自前往伦敦，试图说服世界继续抵抗。面对重重困境，英国、法国和非洲各地逐渐集结起反抗力量，为自由而战。",
-      "posterPath": "https://image.tmdb.org/t/p/w500/m5ZHHxx6g4AhSD30MIvibwhrPZ5.jpg",
-      "backdropPath": "https://image.tmdb.org/t/p/w500/eZA5G4Ahe02jpVnF3bzy02F5wqD.jpg",
-      "releaseDate": "2026-12-08",
-      "rating": 7.8,
-      "mediaType": "movie"
-    },
-    {
       "id": 1100099,
       "type": "tmdb",
       "title": "时间里的爱人",
@@ -118,7 +130,19 @@
       "posterPath": "https://image.tmdb.org/t/p/w500/ytOxdx2jwJtRgx8jc0kUqp6HMnD.jpg",
       "backdropPath": "https://image.tmdb.org/t/p/w500/4t8IXJF4umwCfbdpeKLvlN3zkKp.jpg",
       "releaseDate": "2026-11-28",
-      "rating": 7.211,
+      "rating": 7.21,
+      "mediaType": "movie"
+    },
+    {
+      "id": 1165369,
+      "type": "tmdb",
+      "title": "戴高乐之战：我写下你的名字",
+      "originalTitle": "La Bataille de Gaulle : J'écris ton nom",
+      "description": "1943年，戴高乐在伦敦面临盟军的不信任，尤其是罗斯福试图以吉罗将军取代他。在这场外交较量中，他得到让·穆兰和勒克莱尔将军的支持。传记片《戴高乐之战》两部曲第二部。改编自朱利安·杰克逊书籍《戴高乐将军》。",
+      "posterPath": "https://image.tmdb.org/t/p/w500/k1qRZx7kEACuhMT5hCQFdpeVsnB.jpg",
+      "backdropPath": "https://image.tmdb.org/t/p/w500/xxV9AJ3n5izxUd88UduwroYqXZp.jpg",
+      "releaseDate": "2026-12-25",
+      "rating": 7.9,
       "mediaType": "movie"
     },
     {
@@ -130,19 +154,7 @@
       "posterPath": "https://image.tmdb.org/t/p/w500/gVkcQybYz3Xj48TyEu086PelFhw.jpg",
       "backdropPath": "https://image.tmdb.org/t/p/w500/nLOXUrCKxCbQtezUbXWUZbOlX7T.jpg",
       "releaseDate": "2026-12-04",
-      "rating": 5.935,
-      "mediaType": "movie"
-    },
-    {
-      "id": 10376,
-      "type": "tmdb",
-      "title": "海上钢琴师",
-      "originalTitle": "La leggenda del pianista sull'oceano",
-      "description": "1900年，一个被遗弃的婴儿出现在往返欧美的弗吉尼亚号上，被船上的锅炉工丹尼收养，并以新世纪的年份取名为“1900”。丹尼意外去世后，1900继续在船上长大，并逐渐展现出无师自通的惊人钢琴天赋，成为弗吉尼亚号上的钢琴师。他的演奏吸引着来自世界各地的乘客，也让他与小号手麦克斯结下深厚友谊。然而无论船只多少次靠岸，1900始终没有真正踏上陆地，对他而言，这艘船和八十八个琴键就是自己熟悉的整个世界。直到一次偶然的邂逅，让从未离开过大海的他第一次认真考虑走下弗吉尼亚号，面对那个没有边界的陌生世界……",
-      "posterPath": "https://image.tmdb.org/t/p/w500/bXk1kSDSiVPj06LtpESZK7C8HsL.jpg",
-      "backdropPath": "https://image.tmdb.org/t/p/w500/muSeX7fnNw0pv4zHK7RSwZln6Hk.jpg",
-      "releaseDate": "2019-11-09",
-      "rating": 8.227,
+      "rating": 5.912,
       "mediaType": "movie"
     },
     {
@@ -154,7 +166,7 @@
       "posterPath": "https://image.tmdb.org/t/p/w500/ic7sgKaVQrS9cLiORwfaVkx5wGT.jpg",
       "backdropPath": "https://image.tmdb.org/t/p/w500/mFC8CT6L6PaoPc3s8WpvALPNLRD.jpg",
       "releaseDate": "2026-12-04",
-      "rating": 8.6,
+      "rating": 8.605,
       "mediaType": "movie"
     },
     {
@@ -170,18 +182,6 @@
       "mediaType": "movie"
     },
     {
-      "id": 1650345,
-      "type": "tmdb",
-      "title": "指尖谋杀",
-      "originalTitle": "指尖谋杀",
-      "description": "　　一次随手敲击，正在无声吞噬每个人。 　　一段被篡改的影像流传开来，铺天盖地的流言将当事人陈云舒（周依然 饰）推向社会性死亡，无差别围猎不断发酵。始料未及的突发事件层层叠加，反转频出，未婚夫王铮（梁靖康 饰）、检察官丁凡（周放 饰）、好友俞蓉（曾梦雪 饰）等等，越来越多的人被卷入，事态向着更加扑朔迷离的方向发展。受害者、加害者、旁观者、被牵连者，人人都拿着一把“指尖刀”，人人又都被“指尖刀”捅伤。是谁隐匿在黑暗中操控着这一切？真相又是什么？",
-      "posterPath": "https://image.tmdb.org/t/p/w500/ddIQCbb4NnEQ9HsVuokYgRqmH4T.jpg",
-      "backdropPath": "https://image.tmdb.org/t/p/w500/tPfsiWaYvcshAqMA6AjYcSMgl0D.jpg",
-      "releaseDate": "2026-11-28",
-      "rating": 6,
-      "mediaType": "movie"
-    },
-    {
       "id": 1720486,
       "type": "tmdb",
       "title": "史迪奇抓喵喵",
@@ -190,7 +190,7 @@
       "posterPath": "https://image.tmdb.org/t/p/w500/1XaadQbZVQ27Kk2aekVYC1nUlLX.jpg",
       "backdropPath": "https://image.tmdb.org/t/p/w500/iYivIgRjEbxsS3Jgt64k4zpCTyv.jpg",
       "releaseDate": "2026-11-27",
-      "rating": 6.9,
+      "rating": 6.733,
       "mediaType": "movie"
     },
     {
@@ -206,15 +206,15 @@
       "mediaType": "movie"
     },
     {
-      "id": 748681,
+      "id": 1650345,
       "type": "tmdb",
-      "title": "沧海琴声",
-      "originalTitle": "The Violinist",
-      "description": "一九三零年代的新加坡，菲与凯因音乐结缘，共同梦想登上世界顶尖舞台。然而战火席卷东南亚，两人被迫分离。凯投身保卫家园，将小提琴托付给菲，并承诺归来。数十年后，菲虽已成为著名小提琴家，却始终无法忘记失去的挚友与那段未曾放下的往事。",
-      "posterPath": "https://image.tmdb.org/t/p/w500/cg6y09U0NFbB1ey0vKq13CBDuZ1.jpg",
-      "backdropPath": "https://image.tmdb.org/t/p/w500/cM880xhKvr8vp7nfacFi8g6wWkG.jpg",
-      "releaseDate": "2026-12-12",
-      "rating": 7,
+      "title": "指尖谋杀",
+      "originalTitle": "指尖谋杀",
+      "description": "　　一次随手敲击，正在无声吞噬每个人。 　　一段被篡改的影像流传开来，铺天盖地的流言将当事人陈云舒（周依然 饰）推向社会性死亡，无差别围猎不断发酵。始料未及的突发事件层层叠加，反转频出，未婚夫王铮（梁靖康 饰）、检察官丁凡（周放 饰）、好友俞蓉（曾梦雪 饰）等等，越来越多的人被卷入，事态向着更加扑朔迷离的方向发展。受害者、加害者、旁观者、被牵连者，人人都拿着一把“指尖刀”，人人又都被“指尖刀”捅伤。是谁隐匿在黑暗中操控着这一切？真相又是什么？",
+      "posterPath": "https://image.tmdb.org/t/p/w500/ddIQCbb4NnEQ9HsVuokYgRqmH4T.jpg",
+      "backdropPath": "https://image.tmdb.org/t/p/w500/tPfsiWaYvcshAqMA6AjYcSMgl0D.jpg",
+      "releaseDate": "2026-11-28",
+      "rating": 6,
       "mediaType": "movie"
     },
     {
@@ -230,15 +230,15 @@
       "mediaType": "movie"
     },
     {
-      "id": 1455429,
+      "id": 748681,
       "type": "tmdb",
-      "title": "我没错！",
-      "originalTitle": "我没错！",
-      "description": "讲述因一次鬼使神差的见义勇为，锋芒耀眼的警校毕业生黎晓初沦为了被判二缓二的在矫人员，在自证清白的路上，与司法助理员杜云曦一起揭破犯罪，收获个人成长，最终选择投入群众，守护群众的故事。",
-      "posterPath": "https://image.tmdb.org/t/p/w500/oYiwcKZAaS1WBBEDqyAXoDbZtXR.jpg",
-      "backdropPath": "https://image.tmdb.org/t/p/w500/s8JUBEKWjIQIS0C3XqviSghViYP.jpg",
-      "releaseDate": "2026-11-14",
-      "rating": 0,
+      "title": "沧海琴声",
+      "originalTitle": "The Violinist",
+      "description": "一九三零年代的新加坡，菲与凯因音乐结缘，共同梦想登上世界顶尖舞台。然而战火席卷东南亚，两人被迫分离。凯投身保卫家园，将小提琴托付给菲，并承诺归来。数十年后，菲虽已成为著名小提琴家，却始终无法忘记失去的挚友与那段未曾放下的往事。",
+      "posterPath": "https://image.tmdb.org/t/p/w500/cg6y09U0NFbB1ey0vKq13CBDuZ1.jpg",
+      "backdropPath": "https://image.tmdb.org/t/p/w500/cM880xhKvr8vp7nfacFi8g6wWkG.jpg",
+      "releaseDate": "2026-12-12",
+      "rating": 7,
       "mediaType": "movie"
     }
   ],
@@ -252,7 +252,7 @@
       "posterPath": "https://image.tmdb.org/t/p/w500/50vd3yjoLEr9bI7ATAgdNzLD8sa.jpg",
       "backdropPath": "https://image.tmdb.org/t/p/w500/v6WWebk9e4wu9Ft8y623eDVgiYw.jpg",
       "releaseDate": "2027-01-09",
-      "rating": 7.063,
+      "rating": 7.633,
       "mediaType": "movie"
     },
     {
@@ -263,8 +263,8 @@
       "description": "愤怒的小鸟胖红与炫舞银已组建家庭，育有三个性格各异的孩子。面对威胁鸟岛的新危机，胖红必须在应对父亲职责的同时，与飞镖黄、炸弹黑等好友并肩作战，守护家人并拯救世界。",
       "posterPath": "https://image.tmdb.org/t/p/w500/8arjWHYY8BcHEZ3qO7Jk35pRGT1.jpg",
       "backdropPath": "https://image.tmdb.org/t/p/w500/ieAytQ8YcWEZGQpbBy7vHVddwd.jpg",
-      "releaseDate": "2026-12-31",
-      "rating": 6.2,
+      "releaseDate": "2026-12-26",
+      "rating": 6.4,
       "mediaType": "movie"
     },
     {
@@ -280,15 +280,39 @@
       "mediaType": "movie"
     },
     {
-      "id": 1165369,
+      "id": 24021,
       "type": "tmdb",
-      "title": "戴高乐之战：我写下你的名字",
-      "originalTitle": "La Bataille de Gaulle : J'écris ton nom",
-      "description": "1943年，戴高乐在伦敦面临盟军的不信任，尤其是罗斯福试图以吉罗将军取代他。在这场外交较量中，他得到让·穆兰和勒克莱尔将军的支持。传记片《戴高乐之战》两部曲第二部。改编自朱利安·杰克逊书籍《戴高乐将军》。",
-      "posterPath": "https://image.tmdb.org/t/p/w500/yA1qJp3E6Sef1wnqkZkt1aAWYPA.jpg",
-      "backdropPath": "https://image.tmdb.org/t/p/w500/xxV9AJ3n5izxUd88UduwroYqXZp.jpg",
-      "releaseDate": "2026-12-25",
-      "rating": 7.9,
+      "title": "暮光之城：月食",
+      "originalTitle": "The Twilight Saga: Eclipse",
+      "description": "西雅图接连发生神秘命案，一名怀着复仇之心的吸血鬼也在暗中逼近贝拉。面对接踵而至的危险，贝拉必须在爱德华与雅各布之间作出选择，而她的决定可能再次引发吸血鬼与狼人之间的古老纷争。改编自斯蒂芬妮·梅尔的同名小说。",
+      "posterPath": "https://image.tmdb.org/t/p/w500/vOYLucRjpDz1FH2a0hewBCPTDrV.jpg",
+      "backdropPath": "https://image.tmdb.org/t/p/w500/yiWfT2Bl1Nul3Xie39Ahs3FqSjA.jpg",
+      "releaseDate": "2027-01-15",
+      "rating": 6.177,
+      "mediaType": "movie"
+    },
+    {
+      "id": 18239,
+      "type": "tmdb",
+      "title": "暮光之城：新月",
+      "originalTitle": "The Twilight Saga: New Moon",
+      "description": "一次险些夺去贝拉性命的袭击后，爱德华为了保护她而选择离开。陷入悲伤的贝拉逐渐与好友雅各布·布莱克走近，却也因此揭开超自然世界的更多秘密。改编自斯蒂芬妮·梅尔的同名小说。",
+      "posterPath": "https://image.tmdb.org/t/p/w500/vbe6RYcew9zbIe2EPADygGwWs7B.jpg",
+      "backdropPath": "https://image.tmdb.org/t/p/w500/dF2c20sRDgySZLaLS2OUerL07sz.jpg",
+      "releaseDate": "2027-01-14",
+      "rating": 5.975,
+      "mediaType": "movie"
+    },
+    {
+      "id": 406997,
+      "type": "tmdb",
+      "title": "奇迹男孩",
+      "originalTitle": "Wonder",
+      "description": "10岁的奥吉天生面部缺陷，从小经历多次手术，一直由母亲在家中教导。五年级时，他第一次走进普通学校，开始真正接触家人之外的世界。然而与众不同的外表让奥吉成为同学关注和议论的焦点，也让他不得不面对疏远、嘲笑与校园霸凌。好在家人的陪伴和新朋友的善意始终给予他勇气。在一次次受伤、误解与重新接纳中，奥吉努力找到属于自己的位置，而他身边的人也开始学着用不同的眼光去认识这个特别的男孩……",
+      "posterPath": "https://image.tmdb.org/t/p/w500/zIcdHTMML8PSyrOQXFqASW3DOHj.jpg",
+      "backdropPath": "https://image.tmdb.org/t/p/w500/b7xQ5fuyVO4c24igizCfPgF6n7q.jpg",
+      "releaseDate": "2018-01-19",
+      "rating": 8.092,
       "mediaType": "movie"
     },
     {
@@ -328,6 +352,18 @@
       "mediaType": "movie"
     },
     {
+      "id": 1853979,
+      "type": "tmdb",
+      "title": "我们的太空",
+      "originalTitle": "我们的太空",
+      "description": "被“抢”到内蒙古四子王旗“星航小学”上学的肖宇宙，在这里遇到了两个特殊的同学，一位说自己是“航天员的亲人”，一位像“行走的航天百科”。三人从竞争到并肩作战，最后用火山土豆和鸿雁等为灵感造出了最神奇航模。多年后他从火星归来，开舱迎接他的竟是……",
+      "posterPath": "https://image.tmdb.org/t/p/w500/1kMyMnrYkzecrdwUaK4GGMHw3ac.jpg",
+      "backdropPath": "https://image.tmdb.org/t/p/w500/8mtIT2qdrN5WmhxKdSge4o1cAWl.jpg",
+      "releaseDate": "2027-01-19",
+      "rating": 0,
+      "mediaType": "movie"
+    },
+    {
       "id": 1858780,
       "type": "tmdb",
       "title": "骗我一辈子",
@@ -340,14 +376,14 @@
       "mediaType": "movie"
     },
     {
-      "id": 1666330,
+      "id": 1357301,
       "type": "tmdb",
-      "title": "恰同学少年",
-      "originalTitle": "恰同学少年",
-      "description": "该片围绕20世纪初，青年时代的毛泽东、蔡和森、向警予、杨开慧革命先辈在湖南一师求学时期的青春校园生活，展现他们立志求学，寻找人生方向，探索救国救民道路的故事。",
-      "posterPath": "https://image.tmdb.org/t/p/w500/d1xMexyYG5r8yX9GTtDqnppcn98.jpg",
-      "backdropPath": "https://image.tmdb.org/t/p/w500/pVJVXMFRPmE3ZERebqrKqVqclcF.jpg",
-      "releaseDate": "2026-12-26",
+      "title": "无名之辈：意义非凡",
+      "originalTitle": "无名之辈：意义非凡",
+      "description": "一笔回不来的账，即将燃尽小老板工厂里摇摇欲坠的灯火，更要熄灭工人们回家的希望。 一根断指，紧紧扼住了意大利龙王帮老江湖们残破的咽喉，更戳碎了年轻人辞旧迎新的幻想。 隔着半个地球，两桩倒霉事，在年末的寒风里撞了个满怀。生路还没找着，麻烦已经成团。新年的钟声就要敲响，谁能给这一地烂摊子指条明路?",
+      "posterPath": "https://image.tmdb.org/t/p/w500/rJ7ERHJldGvTyXd4YpwBiQrQemn.jpg",
+      "backdropPath": "https://image.tmdb.org/t/p/w500/d9P7YVYXJwZKBnWJ8G1QuteRQGk.jpg",
+      "releaseDate": "2026-12-31",
       "rating": 0,
       "mediaType": "movie"
     },
@@ -376,14 +412,14 @@
       "mediaType": "movie"
     },
     {
-      "id": 1357301,
+      "id": 1866943,
       "type": "tmdb",
-      "title": "无名之辈：意义非凡",
-      "originalTitle": "无名之辈：意义非凡",
-      "description": "一笔回不来的账，即将燃尽小老板工厂里摇摇欲坠的灯火，更要熄灭工人们回家的希望。 一根断指，紧紧扼住了意大利龙王帮老江湖们残破的咽喉，更戳碎了年轻人辞旧迎新的幻想。 隔着半个地球，两桩倒霉事，在年末的寒风里撞了个满怀。生路还没找着，麻烦已经成团。新年的钟声就要敲响，谁能给这一地烂摊子指条明路?",
-      "posterPath": "https://image.tmdb.org/t/p/w500/rJ7ERHJldGvTyXd4YpwBiQrQemn.jpg",
-      "backdropPath": "https://image.tmdb.org/t/p/w500/d9P7YVYXJwZKBnWJ8G1QuteRQGk.jpg",
-      "releaseDate": "2026-12-31",
+      "title": "The Blood of Youth",
+      "originalTitle": "The Blood of Youth",
+      "description": "十年IP《少年歌行》首登大银幕，风云再起，少年集结，组团观影，一起点燃热血！ 北离六皇子萧楚河一朝武功尽废，被逐出天启，只能以萧瑟之名藏身客栈，把过往收进心里。当“南诀入侵北离”的阴谋浮出水面，他与雷无桀、司空千落、唐莲、无心等人重新踏上归途。这一路，有少年间的嬉笑并肩，也有家国危局前的挺身而出；有遗憾与失去，也有重新出发的勇气。前路多艰，风雨欲来，每一步都可能改变他们的命运。面对强敌与抉择，他们能否“凭心而动”守住北离？这场热血与欢笑交织的圆梦之旅，等你赴约！",
+      "posterPath": "https://image.tmdb.org/t/p/w500/cfGlXuYq51NSTiomsLgiIgyETEl.jpg",
+      "backdropPath": null,
+      "releaseDate": "2027-01-15",
       "rating": 0,
       "mediaType": "movie"
     },
@@ -396,6 +432,30 @@
       "posterPath": "https://image.tmdb.org/t/p/w500/qARDFgQAYitKVaM8kCp9VA40Ciy.jpg",
       "backdropPath": null,
       "releaseDate": "2027-01-08",
+      "rating": 0,
+      "mediaType": "movie"
+    },
+    {
+      "id": 1674632,
+      "type": "tmdb",
+      "title": "狼牙行动",
+      "originalTitle": "狼牙行动",
+      "description": "退伍侦察兵尊言在境外遭遇突发冲突与恶意诬陷。为营救身陷险境的同伴陈旭、洗刷自身污名、守护无辜人质，尊言凭借专业能力与坚定意志组建临时小队，深入险境与不法团伙展开激烈对抗，在重重危机中坚守正义、探寻真相。",
+      "posterPath": "https://image.tmdb.org/t/p/w500/jTJuePGMPTHbcGHaO1T7Llc2Rxt.jpg",
+      "backdropPath": "https://image.tmdb.org/t/p/w500/h07NK5hOYjczxwDsxWfpNlllzht.jpg",
+      "releaseDate": "2026-12-31",
+      "rating": 0,
+      "mediaType": "movie"
+    },
+    {
+      "id": 1888987,
+      "type": "tmdb",
+      "title": "和爷的麻将",
+      "originalTitle": "和爷的麻将",
+      "description": "日本水原家族后人想高价收购中国下灌村半副最古老的斑竹麻将，遭下灌村麻将传人“和爷”断然拒绝，于是双方将展开一场巅峰对决。“和爷”要下灌村骆青青引在长沙创业的同学李志刚入局。此时，水原已将麻将世界冠军佐佐木潜入下灌村，被李志刚识破。双方上演了一幕假戏真做又真戏假做的麻将合一之旅。在这场麻将对决过程中，李志刚实现了个人的成长与转变，也收获了属于自己的爱情。",
+      "posterPath": "https://image.tmdb.org/t/p/w500/8LljiFtIWifvUOPO9rWUK5FGb2D.jpg",
+      "backdropPath": "https://image.tmdb.org/t/p/w500/nK0FdbiOKHLeCO6pNcBa9oEqBeS.jpg",
+      "releaseDate": "2027-01-01",
       "rating": 0,
       "mediaType": "movie"
     }
