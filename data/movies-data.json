@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-26T05:02:32.760+08:00",
+  "last_updated": "2026-12-27T03:52:32.003+08:00",
   "now_playing": [
     {
       "id": 1003596,
@@ -10,7 +10,7 @@
       "posterPath": "https://image.tmdb.org/t/p/w500/8vLatLOSrVS5nyljHw6lBWA5aBu.jpg",
       "backdropPath": "https://image.tmdb.org/t/p/w500/tXNt66khUBZcusc22INKCeGRr4l.jpg",
       "releaseDate": "2026-12-16",
-      "rating": 6.607,
+      "rating": 6.58,
       "mediaType": "movie"
     },
     {
@@ -46,7 +46,7 @@
       "posterPath": "https://image.tmdb.org/t/p/w500/r47dh8cGfgJ7yCq07oBY7bS1sKs.jpg",
       "backdropPath": "https://image.tmdb.org/t/p/w500/aqFZcr2dxSZ2UwWSo1WC6C0rwDf.jpg",
       "releaseDate": "2026-11-20",
-      "rating": 7.583,
+      "rating": 7.6,
       "mediaType": "movie"
     },
     {
@@ -58,7 +58,7 @@
       "posterPath": "https://image.tmdb.org/t/p/w500/8AKvV4bJsfUBUZ7cgW41iv3EYaG.jpg",
       "backdropPath": "https://image.tmdb.org/t/p/w500/egKlexikp6Gty2xgd7TacPnS3oF.jpg",
       "releaseDate": "2026-11-27",
-      "rating": 7.719,
+      "rating": 7.721,
       "mediaType": "movie"
     },
     {
@@ -70,7 +70,7 @@
       "posterPath": "https://image.tmdb.org/t/p/w500/8arjWHYY8BcHEZ3qO7Jk35pRGT1.jpg",
       "backdropPath": "https://image.tmdb.org/t/p/w500/ieAytQ8YcWEZGQpbBy7vHVddwd.jpg",
       "releaseDate": "2026-12-26",
-      "rating": 7.4,
+      "rating": 7.5,
       "mediaType": "movie"
     },
     {
@@ -94,7 +94,7 @@
       "posterPath": "https://image.tmdb.org/t/p/w500/2cmkk84vXmcQWtjAurvHuvgD53Z.jpg",
       "backdropPath": "https://image.tmdb.org/t/p/w500/9vVJCgiUJXbUSFOz1P4QOxHYnUU.jpg",
       "releaseDate": "2026-12-05",
-      "rating": 7.385,
+      "rating": 7.4,
       "mediaType": "movie"
     },
     {
@@ -106,7 +106,19 @@
       "posterPath": "https://image.tmdb.org/t/p/w500/2IZciUJOqEZPZzOF3Jm09EGZefI.jpg",
       "backdropPath": "https://image.tmdb.org/t/p/w500/eZA5G4Ahe02jpVnF3bzy02F5wqD.jpg",
       "releaseDate": "2026-12-08",
-      "rating": 7.8,
+      "rating": 7.787,
+      "mediaType": "movie"
+    },
+    {
+      "id": 1299329,
+      "type": "tmdb",
+      "title": "目击者约瑟芬",
+      "originalTitle": "Josephine",
+      "description": "8岁的约瑟芬在公园目睹了一场残酷的意外事件，这场经历彻底改变了她的童年，恐惧与焦虑从此如影随形。父亲与母亲拼尽全力守护女儿，却束手无策。一道残酷的两难摆在全家面前：想要将施暴者绳之以法，就必须让年幼的她站上法庭作证。",
+      "posterPath": "https://image.tmdb.org/t/p/w500/ic7sgKaVQrS9cLiORwfaVkx5wGT.jpg",
+      "backdropPath": "https://image.tmdb.org/t/p/w500/mFC8CT6L6PaoPc3s8WpvALPNLRD.jpg",
+      "releaseDate": "2026-12-04",
+      "rating": 8.6,
       "mediaType": "movie"
     },
     {
@@ -130,7 +142,19 @@
       "posterPath": "https://image.tmdb.org/t/p/w500/ytOxdx2jwJtRgx8jc0kUqp6HMnD.jpg",
       "backdropPath": "https://image.tmdb.org/t/p/w500/4t8IXJF4umwCfbdpeKLvlN3zkKp.jpg",
       "releaseDate": "2026-11-28",
-      "rating": 7.211,
+      "rating": 7.21,
+      "mediaType": "movie"
+    },
+    {
+      "id": 1376400,
+      "type": "tmdb",
+      "title": "蛛楼",
+      "originalTitle": "Crawlers",
+      "description": "一种剧毒蜘蛛入侵高层公寓，警方紧急封锁整栋大楼，住户全部被困。公寓管理员赛琳娜熟悉楼宇每一处通道，但她本身极度惧怕蜘蛛。毒虫不断增殖，在墙体与管道间四处猎捕幸存者，她只能凭借对大楼的了解，带领居民在封闭牢笼里拼死求生。",
+      "posterPath": "https://image.tmdb.org/t/p/w500/gVkcQybYz3Xj48TyEu086PelFhw.jpg",
+      "backdropPath": "https://image.tmdb.org/t/p/w500/nLOXUrCKxCbQtezUbXWUZbOlX7T.jpg",
+      "releaseDate": "2026-12-04",
+      "rating": 5.913,
       "mediaType": "movie"
     },
     {
@@ -142,7 +166,7 @@
       "posterPath": "https://image.tmdb.org/t/p/w500/k1qRZx7kEACuhMT5hCQFdpeVsnB.jpg",
       "backdropPath": "https://image.tmdb.org/t/p/w500/xxV9AJ3n5izxUd88UduwroYqXZp.jpg",
       "releaseDate": "2026-12-25",
-      "rating": 7.896,
+      "rating": 7.899,
       "mediaType": "movie"
     },
     {
@@ -158,27 +182,15 @@
       "mediaType": "movie"
     },
     {
-      "id": 1299329,
+      "id": 1316427,
       "type": "tmdb",
-      "title": "目击者约瑟芬",
-      "originalTitle": "Josephine",
-      "description": "8岁的约瑟芬在公园目睹了一场残酷的意外事件，这场经历彻底改变了她的童年，恐惧与焦虑从此如影随形。父亲与母亲拼尽全力守护女儿，却束手无策。一道残酷的两难摆在全家面前：想要将施暴者绳之以法，就必须让年幼的她站上法庭作证。",
-      "posterPath": "https://image.tmdb.org/t/p/w500/ic7sgKaVQrS9cLiORwfaVkx5wGT.jpg",
-      "backdropPath": "https://image.tmdb.org/t/p/w500/mFC8CT6L6PaoPc3s8WpvALPNLRD.jpg",
-      "releaseDate": "2026-12-04",
-      "rating": 8.6,
-      "mediaType": "movie"
-    },
-    {
-      "id": 1376400,
-      "type": "tmdb",
-      "title": "蛛楼",
-      "originalTitle": "Crawlers",
-      "description": "一种剧毒蜘蛛入侵高层公寓，警方紧急封锁整栋大楼，住户全部被困。公寓管理员赛琳娜熟悉楼宇每一处通道，但她本身极度惧怕蜘蛛。毒虫不断增殖，在墙体与管道间四处猎捕幸存者，她只能凭借对大楼的了解，带领居民在封闭牢笼里拼死求生。",
-      "posterPath": "https://image.tmdb.org/t/p/w500/gVkcQybYz3Xj48TyEu086PelFhw.jpg",
-      "backdropPath": "https://image.tmdb.org/t/p/w500/nLOXUrCKxCbQtezUbXWUZbOlX7T.jpg",
-      "releaseDate": "2026-12-04",
-      "rating": 5.9,
+      "title": "七犬特攻：沙漠惊天",
+      "originalTitle": "7 كلاب",
+      "description": "国际刑警精英特工哈立德（艾哈迈德·埃兹 饰）成功逮捕了国际神秘犯罪集团“七犬（7 Dogs）”的高层头目加利（卡里姆·阿卜杜勒·阿齐兹 饰）。一年后，该集团再次抬头，并开始在跨国市场大肆分销一种名为“粉红女郎（Pink Lady）”的致命新型合成毒品。由于局势失控，哈立德被迫与被囚禁的加利达成一项极具风险的不信任合作，依靠加利对集团内部的了解来瓦解这个庞大的网络。两人在多名国际特工的协助下，辗转于沙特利雅得、上海、孟买、拉斯维加斯等多个国际大都市，在充满背叛、爆炸与暗杀的险境中与欧洲毒枭朱莉娅（莫妮卡·贝鲁奇 饰）及其他幕后势力展开殊死搏斗。",
+      "posterPath": "https://image.tmdb.org/t/p/w500/a7Nb9825KlAIjlrSOsZAIkRiqJl.jpg",
+      "backdropPath": "https://image.tmdb.org/t/p/w500/4atbuigi6il1dEMSt3BkR8RvmV6.jpg",
+      "releaseDate": "2026-11-28",
+      "rating": 5.4,
       "mediaType": "movie"
     },
     {
@@ -191,18 +203,6 @@
       "backdropPath": "https://image.tmdb.org/t/p/w500/iYivIgRjEbxsS3Jgt64k4zpCTyv.jpg",
       "releaseDate": "2026-11-27",
       "rating": 6.719,
-      "mediaType": "movie"
-    },
-    {
-      "id": 1316427,
-      "type": "tmdb",
-      "title": "七犬特攻：沙漠惊天",
-      "originalTitle": "7 كلاب",
-      "description": "国际刑警精英特工哈立德（艾哈迈德·埃兹 饰）成功逮捕了国际神秘犯罪集团“七犬（7 Dogs）”的高层头目加利（卡里姆·阿卜杜勒·阿齐兹 饰）。一年后，该集团再次抬头，并开始在跨国市场大肆分销一种名为“粉红女郎（Pink Lady）”的致命新型合成毒品。由于局势失控，哈立德被迫与被囚禁的加利达成一项极具风险的不信任合作，依靠加利对集团内部的了解来瓦解这个庞大的网络。两人在多名国际特工的协助下，辗转于沙特利雅得、上海、孟买、拉斯维加斯等多个国际大都市，在充满背叛、爆炸与暗杀的险境中与欧洲毒枭朱莉娅（莫妮卡·贝鲁奇 饰）及其他幕后势力展开殊死搏斗。",
-      "posterPath": "https://image.tmdb.org/t/p/w500/a7Nb9825KlAIjlrSOsZAIkRiqJl.jpg",
-      "backdropPath": "https://image.tmdb.org/t/p/w500/4atbuigi6il1dEMSt3BkR8RvmV6.jpg",
-      "releaseDate": "2026-11-28",
-      "rating": 5.4,
       "mediaType": "movie"
     },
     {
@@ -230,15 +230,15 @@
       "mediaType": "movie"
     },
     {
-      "id": 1335881,
+      "id": 552345,
       "type": "tmdb",
-      "title": "喜欢了你一整个青春",
-      "originalTitle": "夜校女生",
-      "description": "高中联考失手的小爱被妈妈安排升读名校「一女中」的夜校部，但即使与日校生共享课室和书桌，成绩上的差距却总让小爱心存距离感，自卑感油然而生。幸好共享书桌的「桌友」敏敏没有因此嫌弃，两人更成为好友，甚至一同喜欢上隔壁学校的资优男生卢克。为了方便走堂，两人经常互换校服，但小爱渐渐舍不得日校生的制服光环，更使用冒牌的一女中身份，瞒着敏敏接近卢克，巨大的谎言坑洞最终变得一发不可收拾。《最乖巧的杀人犯》导演庄景燊延续台湾校园电影浪潮，由新生代演员主演，带领观众重修青春的成长课。",
-      "posterPath": "https://image.tmdb.org/t/p/w500/bGEUwOeVCbHVQFd0hSJLPPvvUHe.jpg",
-      "backdropPath": "https://image.tmdb.org/t/p/w500/hm2rWgEZJrxHP8gv9Pg6yRhOZFB.jpg",
-      "releaseDate": "2026-12-05",
-      "rating": 6.6,
+      "title": "悲伤逆流成河",
+      "originalTitle": "悲伤逆流成河",
+      "description": "多组校园欺凌事件，打破了5位主角本应该美好的青春校园生活。齐铭（赵英博 饰）清俊帅气，是人人称颂的优等生，而易遥（任敏 饰）却是大家口中的“赔钱货”。两人一同长大，感情很好。而这一切，在转学生唐小米（朱丹妮 饰）出现之后发生了翻天覆地的变化。流言成了毁人利器，处处对易瑶进行刁难，易遥的生活开始陷入黑暗，遭受各类残酷欺凌。顾森西（辛云来 饰）教会易瑶对校园暴力进行反击，他的出现给了易遥一丝曙光。可阴差阳错，顾森湘（章若楠 饰）的意外却将她再度推入黑暗。当受害者变成施暴者，当看客变成助推，在这一场名为“玩笑”的闹剧中，没有旁观者，只有施暴者……",
+      "posterPath": "https://image.tmdb.org/t/p/w500/9a6YsnWPgiI4xnLA5DhYuG2hImM.jpg",
+      "backdropPath": "https://image.tmdb.org/t/p/w500/2M7cCFVCWum25OSr3ZdjbNR0rjL.jpg",
+      "releaseDate": "2018-09-21",
+      "rating": 6.324,
       "mediaType": "movie"
     }
   ],
@@ -252,7 +252,7 @@
       "posterPath": "https://image.tmdb.org/t/p/w500/50vd3yjoLEr9bI7ATAgdNzLD8sa.jpg",
       "backdropPath": "https://image.tmdb.org/t/p/w500/a8xudyesPoFALJ7l56MY27MJivu.jpg",
       "releaseDate": "2027-01-09",
-      "rating": 7.818,
+      "rating": 7.6,
       "mediaType": "movie"
     },
     {
@@ -264,7 +264,7 @@
       "posterPath": "https://image.tmdb.org/t/p/w500/8arjWHYY8BcHEZ3qO7Jk35pRGT1.jpg",
       "backdropPath": "https://image.tmdb.org/t/p/w500/ieAytQ8YcWEZGQpbBy7vHVddwd.jpg",
       "releaseDate": "2026-12-26",
-      "rating": 7.4,
+      "rating": 7.5,
       "mediaType": "movie"
     },
     {
@@ -312,7 +312,7 @@
       "posterPath": "https://image.tmdb.org/t/p/w500/vbe6RYcew9zbIe2EPADygGwWs7B.jpg",
       "backdropPath": "https://image.tmdb.org/t/p/w500/dF2c20sRDgySZLaLS2OUerL07sz.jpg",
       "releaseDate": "2027-01-14",
-      "rating": 5.974,
+      "rating": 5.975,
       "mediaType": "movie"
     },
     {
@@ -352,18 +352,6 @@
       "mediaType": "movie"
     },
     {
-      "id": 1710414,
-      "type": "tmdb",
-      "title": "活久久",
-      "originalTitle": "活久久",
-      "description": "　　一纸癌症确诊书使得新婚夫妻大乔和孙倩的人生瞬间跌入谷底，爱情、事业、亲友的重压兜头而来。孙倩为自己取下新的名字“霍九九”，向命运宣战。在命途的终点前，他们用爱奏响生命的摇滚乐章，重新定义人生的维度。  　　影片根据真实故事改编。",
-      "posterPath": "https://image.tmdb.org/t/p/w500/3apeYCnkOcYabQZlygwPzP2MO26.jpg",
-      "backdropPath": "https://image.tmdb.org/t/p/w500/chIJtnP7JytFSi34ty8XPRhvoKx.jpg",
-      "releaseDate": "2026-12-31",
-      "rating": 0,
-      "mediaType": "movie"
-    },
-    {
       "id": 1866943,
       "type": "tmdb",
       "title": "The Blood of Youth",
@@ -372,6 +360,30 @@
       "posterPath": "https://image.tmdb.org/t/p/w500/cfGlXuYq51NSTiomsLgiIgyETEl.jpg",
       "backdropPath": null,
       "releaseDate": "2027-01-15",
+      "rating": 0,
+      "mediaType": "movie"
+    },
+    {
+      "id": 1858780,
+      "type": "tmdb",
+      "title": "骗我一辈子",
+      "originalTitle": "骗我一辈子",
+      "description": "　　中年音乐制作人骆阳与年轻的女歌手程心儿结婚后生下有音乐天赋的女儿骆可可。骆阳为创作的一首歌曲使得程心儿一炮而红。但由于夫妻俩工作繁忙而忽略女儿的照顾，一次意外导致骆可可高烧后失明，导致程心儿精神衰弱而失踪。  　　在记者围攻下，骆阳决定放弃一切搬到一个偏远的村庄独自照顾失明的女儿骆可可。虽然可可失明，但骆阳想尽办法营造了一个与世隔绝的童话世界让可可不知道自己与别的小朋友不一样。两人住的小村庄里与一群老人和留守儿童为邻。  　　程心儿身体恢复后，到处寻找骆阳与可可的下落。程心儿寻找到骆阳与骆可可时，两人对可可的教育方式有着不一样的价值观而产生矛盾。最后乐观勇敢的骆可可化解了骆阳与程心儿的心结。",
+      "posterPath": "https://image.tmdb.org/t/p/w500/tl8YoyKezc90MwpZN982iAZShUa.jpg",
+      "backdropPath": null,
+      "releaseDate": "2026-12-31",
+      "rating": 0,
+      "mediaType": "movie"
+    },
+    {
+      "id": 1710414,
+      "type": "tmdb",
+      "title": "活久久",
+      "originalTitle": "活久久",
+      "description": "　　一纸癌症确诊书使得新婚夫妻大乔和孙倩的人生瞬间跌入谷底，爱情、事业、亲友的重压兜头而来。孙倩为自己取下新的名字“霍九九”，向命运宣战。在命途的终点前，他们用爱奏响生命的摇滚乐章，重新定义人生的维度。  　　影片根据真实故事改编。",
+      "posterPath": "https://image.tmdb.org/t/p/w500/3apeYCnkOcYabQZlygwPzP2MO26.jpg",
+      "backdropPath": "https://image.tmdb.org/t/p/w500/chIJtnP7JytFSi34ty8XPRhvoKx.jpg",
+      "releaseDate": "2026-12-31",
       "rating": 0,
       "mediaType": "movie"
     },
@@ -388,13 +400,25 @@
       "mediaType": "movie"
     },
     {
-      "id": 1858780,
+      "id": 1424330,
       "type": "tmdb",
-      "title": "骗我一辈子",
-      "originalTitle": "骗我一辈子",
-      "description": "　　中年音乐制作人骆阳与年轻的女歌手程心儿结婚后生下有音乐天赋的女儿骆可可。骆阳为创作的一首歌曲使得程心儿一炮而红。但由于夫妻俩工作繁忙而忽略女儿的照顾，一次意外导致骆可可高烧后失明，导致程心儿精神衰弱而失踪。  　　在记者围攻下，骆阳决定放弃一切搬到一个偏远的村庄独自照顾失明的女儿骆可可。虽然可可失明，但骆阳想尽办法营造了一个与世隔绝的童话世界让可可不知道自己与别的小朋友不一样。两人住的小村庄里与一群老人和留守儿童为邻。  　　程心儿身体恢复后，到处寻找骆阳与可可的下落。程心儿寻找到骆阳与骆可可时，两人对可可的教育方式有着不一样的价值观而产生矛盾。最后乐观勇敢的骆可可化解了骆阳与程心儿的心结。",
-      "posterPath": "https://image.tmdb.org/t/p/w500/tl8YoyKezc90MwpZN982iAZShUa.jpg",
-      "backdropPath": null,
+      "title": "林冲：风雪山神庙",
+      "originalTitle": "林冲：风雪山神庙",
+      "description": "忍无可忍，不必再忍！痛快掀桌！燃爆跨年！中国文学史上的赛级热血复仇名场面，林冲故事首登大银幕，看老实人如何绝地反杀，拿下大结果！ 北宋末年，贪腐横行、小人当道。八十万禁军教头林冲遭连环陷害，蒙冤发配沧州。他一忍再忍只求安稳，却换来无耻小人一狠再狠赶尽杀绝。老实人被逼至绝境，忍无可忍，便不必再忍！风雪之中，他提枪而起，新仇旧账，一并清算！",
+      "posterPath": "https://image.tmdb.org/t/p/w500/lCq7uJGdWauEReP4CTHJg3gscnH.jpg",
+      "backdropPath": "https://image.tmdb.org/t/p/w500/5FUKRbCqqfYIlIdVDC1SbkHFbnp.jpg",
+      "releaseDate": "2026-12-26",
+      "rating": 0,
+      "mediaType": "movie"
+    },
+    {
+      "id": 1357301,
+      "type": "tmdb",
+      "title": "无名之辈：意义非凡",
+      "originalTitle": "无名之辈：意义非凡",
+      "description": "一笔回不来的账，即将燃尽小老板工厂里摇摇欲坠的灯火，更要熄灭工人们回家的希望。 一根断指，紧紧扼住了意大利龙王帮老江湖们残破的咽喉，更戳碎了年轻人辞旧迎新的幻想。 隔着半个地球，两桩倒霉事，在年末的寒风里撞了个满怀。生路还没找着，麻烦已经成团。新年的钟声就要敲响，谁能给这一地烂摊子指条明路?",
+      "posterPath": "https://image.tmdb.org/t/p/w500/rJ7ERHJldGvTyXd4YpwBiQrQemn.jpg",
+      "backdropPath": "https://image.tmdb.org/t/p/w500/d9P7YVYXJwZKBnWJ8G1QuteRQGk.jpg",
       "releaseDate": "2026-12-31",
       "rating": 0,
       "mediaType": "movie"
@@ -412,18 +436,6 @@
       "mediaType": "movie"
     },
     {
-      "id": 1424330,
-      "type": "tmdb",
-      "title": "林冲：风雪山神庙",
-      "originalTitle": "林冲：风雪山神庙",
-      "description": "忍无可忍，不必再忍！痛快掀桌！燃爆跨年！中国文学史上的赛级热血复仇名场面，林冲故事首登大银幕，看老实人如何绝地反杀，拿下大结果！ 北宋末年，贪腐横行、小人当道。八十万禁军教头林冲遭连环陷害，蒙冤发配沧州。他一忍再忍只求安稳，却换来无耻小人一狠再狠赶尽杀绝。老实人被逼至绝境，忍无可忍，便不必再忍！风雪之中，他提枪而起，新仇旧账，一并清算！",
-      "posterPath": "https://image.tmdb.org/t/p/w500/lCq7uJGdWauEReP4CTHJg3gscnH.jpg",
-      "backdropPath": "https://image.tmdb.org/t/p/w500/5FUKRbCqqfYIlIdVDC1SbkHFbnp.jpg",
-      "releaseDate": "2026-12-26",
-      "rating": 0,
-      "mediaType": "movie"
-    },
-    {
       "id": 1859879,
       "type": "tmdb",
       "title": "绿茵追梦者",
@@ -432,18 +444,6 @@
       "posterPath": "https://image.tmdb.org/t/p/w500/5jbhC98d4jpTY0kxDQ4XFtlIWAr.jpg",
       "backdropPath": null,
       "releaseDate": "2027-01-09",
-      "rating": 0,
-      "mediaType": "movie"
-    },
-    {
-      "id": 1357301,
-      "type": "tmdb",
-      "title": "无名之辈：意义非凡",
-      "originalTitle": "无名之辈：意义非凡",
-      "description": "一笔回不来的账，即将燃尽小老板工厂里摇摇欲坠的灯火，更要熄灭工人们回家的希望。 一根断指，紧紧扼住了意大利龙王帮老江湖们残破的咽喉，更戳碎了年轻人辞旧迎新的幻想。 隔着半个地球，两桩倒霉事，在年末的寒风里撞了个满怀。生路还没找着，麻烦已经成团。新年的钟声就要敲响，谁能给这一地烂摊子指条明路?",
-      "posterPath": "https://image.tmdb.org/t/p/w500/rJ7ERHJldGvTyXd4YpwBiQrQemn.jpg",
-      "backdropPath": "https://image.tmdb.org/t/p/w500/d9P7YVYXJwZKBnWJ8G1QuteRQGk.jpg",
-      "releaseDate": "2026-12-31",
       "rating": 0,
       "mediaType": "movie"
     },
