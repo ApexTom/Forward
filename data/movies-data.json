@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-30T05:59:04.712+08:00",
+  "last_updated": "2026-12-31T07:39:57.525+08:00",
   "now_playing": [
     {
       "id": 1003596,
@@ -10,19 +10,19 @@
       "posterPath": "https://image.tmdb.org/t/p/w500/8vLatLOSrVS5nyljHw6lBWA5aBu.jpg",
       "backdropPath": "https://image.tmdb.org/t/p/w500/9N21RJNwDuYJP5M0Of3mN4xG3IA.jpg",
       "releaseDate": "2026-12-16",
-      "rating": 6.521,
+      "rating": 6.516,
       "mediaType": "movie"
     },
     {
-      "id": 1300968,
+      "id": 1170608,
       "type": "tmdb",
-      "title": "饥饿游戏：收获日出",
-      "originalTitle": "The Hunger Games: Sunrise on the Reaping",
-      "description": "故事设定在《饥饿游戏》事件发生前24年。第十二区少年黑密斯·阿伯纳西入选第50届饥饿游戏，第二届世纪极限赛。在这场参赛人数翻倍的残酷竞赛中，他与其他贡品结盟，试图挑战斯诺总统对都城的统治。改编自苏珊·柯林斯的同名小说。",
-      "posterPath": "https://image.tmdb.org/t/p/w500/r47dh8cGfgJ7yCq07oBY7bS1sKs.jpg",
-      "backdropPath": "https://image.tmdb.org/t/p/w500/aqFZcr2dxSZ2UwWSo1WC6C0rwDf.jpg",
-      "releaseDate": "2026-11-20",
-      "rating": 7.598,
+      "title": "沙丘3",
+      "originalTitle": "Dune: Part Three",
+      "description": "保罗·厄崔迪夺取帝国统治权近二十年后，成为冷酷的皇帝。面对旧盟友回归、新威胁浮现与暗中背叛，保罗深陷一场阴谋，并必须直面权力的代价与所爱之人的命运。改编自弗兰克·赫伯特的科幻小说《沙丘2：沙丘救世主》。",
+      "posterPath": "https://image.tmdb.org/t/p/w500/KDlLzHTTE7vjplaXT5SfRZahwZ.jpg",
+      "backdropPath": "https://image.tmdb.org/t/p/w500/Ab0xvjvnZIbqKUItfX08jf1qH17.jpg",
+      "releaseDate": "2026-12-31",
+      "rating": 7.409,
       "mediaType": "movie"
     },
     {
@@ -58,7 +58,7 @@
       "posterPath": "https://image.tmdb.org/t/p/w500/8AKvV4bJsfUBUZ7cgW41iv3EYaG.jpg",
       "backdropPath": "https://image.tmdb.org/t/p/w500/egKlexikp6Gty2xgd7TacPnS3oF.jpg",
       "releaseDate": "2026-11-27",
-      "rating": 7.723,
+      "rating": 7.717,
       "mediaType": "movie"
     },
     {
@@ -70,7 +70,7 @@
       "posterPath": "https://image.tmdb.org/t/p/w500/8arjWHYY8BcHEZ3qO7Jk35pRGT1.jpg",
       "backdropPath": "https://image.tmdb.org/t/p/w500/ieAytQ8YcWEZGQpbBy7vHVddwd.jpg",
       "releaseDate": "2026-12-26",
-      "rating": 7.1,
+      "rating": 6.9,
       "mediaType": "movie"
     },
     {
@@ -82,7 +82,7 @@
       "posterPath": "https://image.tmdb.org/t/p/w500/jsAhBolI6Rn9Iva635bNf27rJc2.jpg",
       "backdropPath": "https://image.tmdb.org/t/p/w500/wdjW11Tp4w9EfDBxbjyBJvDVHDA.jpg",
       "releaseDate": "2026-11-27",
-      "rating": 6.472,
+      "rating": 6.459,
       "mediaType": "movie"
     },
     {
@@ -98,6 +98,18 @@
       "mediaType": "movie"
     },
     {
+      "id": 8966,
+      "type": "tmdb",
+      "title": "暮光之城",
+      "originalTitle": "Twilight",
+      "description": "17岁的贝拉·斯旺搬到华盛顿州福克斯小镇，与父亲一起生活。在新学校，她结识了神秘的爱德华·卡伦，并逐渐发现他隐藏着一个令人震惊的秘密——他是一名吸血鬼。一段危险的爱情也由此展开。改编自斯蒂芬妮·梅尔的同名小说。",
+      "posterPath": "https://image.tmdb.org/t/p/w500/rBthj7T20s4d1MMUcFK34PsDzkv.jpg",
+      "backdropPath": "https://image.tmdb.org/t/p/w500/weAYfu6FfrNxEDJ3xH1XpgQcqUv.jpg",
+      "releaseDate": "2009-11-25",
+      "rating": 6.3,
+      "mediaType": "movie"
+    },
+    {
       "id": 1241803,
       "type": "tmdb",
       "title": "悲惨世界",
@@ -106,19 +118,19 @@
       "posterPath": "https://image.tmdb.org/t/p/w500/4BXPzuodW6MLFbd8WCUugwGnRFW.jpg",
       "backdropPath": "https://image.tmdb.org/t/p/w500/2IAY24dGrbGnafJ3ENXmCDTDvxg.jpg",
       "releaseDate": "2026-11-28",
-      "rating": 7.035,
+      "rating": 7,
       "mediaType": "movie"
     },
     {
-      "id": 1165366,
+      "id": 406997,
       "type": "tmdb",
-      "title": "戴高乐之战：淬炼时代",
-      "originalTitle": "La Bataille de Gaulle : L’Âge de fer",
-      "description": "1940年6月，法国战败并签署停战协定。戴高乐将军拒绝投降，独自前往伦敦，试图说服世界继续抵抗。面对重重困境，英国、法国和非洲各地逐渐集结起反抗力量，为自由而战。传记片《戴高乐之战》两部曲第一部。改编自朱利安·杰克逊书籍《戴高乐将军》。",
-      "posterPath": "https://image.tmdb.org/t/p/w500/2IZciUJOqEZPZzOF3Jm09EGZefI.jpg",
-      "backdropPath": "https://image.tmdb.org/t/p/w500/eZA5G4Ahe02jpVnF3bzy02F5wqD.jpg",
-      "releaseDate": "2026-12-08",
-      "rating": 7.773,
+      "title": "奇迹男孩",
+      "originalTitle": "Wonder",
+      "description": "10岁的奥吉天生面部缺陷，从小经历多次手术，一直由母亲在家中教导。五年级时，他第一次走进普通学校，开始真正接触家人之外的世界。然而与众不同的外表让奥吉成为同学关注和议论的焦点，也让他不得不面对疏远、嘲笑与校园霸凌。好在家人的陪伴和新朋友的善意始终给予他勇气。在一次次受伤、误解与重新接纳中，奥吉努力找到属于自己的位置，而他身边的人也开始学着用不同的眼光去认识这个特别的男孩……",
+      "posterPath": "https://image.tmdb.org/t/p/w500/zIcdHTMML8PSyrOQXFqASW3DOHj.jpg",
+      "backdropPath": "https://image.tmdb.org/t/p/w500/b7xQ5fuyVO4c24igizCfPgF6n7q.jpg",
+      "releaseDate": "2018-01-19",
+      "rating": 8.091,
       "mediaType": "movie"
     },
     {
@@ -130,7 +142,19 @@
       "posterPath": "https://image.tmdb.org/t/p/w500/k1qRZx7kEACuhMT5hCQFdpeVsnB.jpg",
       "backdropPath": "https://image.tmdb.org/t/p/w500/xxV9AJ3n5izxUd88UduwroYqXZp.jpg",
       "releaseDate": "2026-12-25",
-      "rating": 7.9,
+      "rating": 7.882,
+      "mediaType": "movie"
+    },
+    {
+      "id": 1165366,
+      "type": "tmdb",
+      "title": "戴高乐之战：淬炼时代",
+      "originalTitle": "La Bataille de Gaulle : L’Âge de fer",
+      "description": "1940年6月，法国战败并签署停战协定。戴高乐将军拒绝投降，独自前往伦敦，试图说服世界继续抵抗。面对重重困境，英国、法国和非洲各地逐渐集结起反抗力量，为自由而战。传记片《戴高乐之战》两部曲第一部。改编自朱利安·杰克逊书籍《戴高乐将军》。",
+      "posterPath": "https://image.tmdb.org/t/p/w500/2IZciUJOqEZPZzOF3Jm09EGZefI.jpg",
+      "backdropPath": "https://image.tmdb.org/t/p/w500/eZA5G4Ahe02jpVnF3bzy02F5wqD.jpg",
+      "releaseDate": "2026-12-08",
+      "rating": 7.771,
       "mediaType": "movie"
     },
     {
@@ -154,7 +178,7 @@
       "posterPath": "https://image.tmdb.org/t/p/w500/ic7sgKaVQrS9cLiORwfaVkx5wGT.jpg",
       "backdropPath": "https://image.tmdb.org/t/p/w500/mFC8CT6L6PaoPc3s8WpvALPNLRD.jpg",
       "releaseDate": "2026-12-04",
-      "rating": 8.595,
+      "rating": 8.396,
       "mediaType": "movie"
     },
     {
@@ -216,30 +240,6 @@
       "releaseDate": "2026-11-28",
       "rating": 6,
       "mediaType": "movie"
-    },
-    {
-      "id": 1071640,
-      "type": "tmdb",
-      "title": "火拼",
-      "originalTitle": "衝鋒: 火拼",
-      "description": "香港核心商业地带油尖旺地区近日突发连环抢劫大案，区域内多家珠宝店遭遇悍匪团伙的洗劫！奉命执行任务的冲锋队Car 3在组长郑志斌（方中信 饰）的带领下一路追击，但查探到的线索却令郑志斌心头一紧。原来，悍匪头目阮卓龙（张继聪 饰）、阮卓武（安志杰 饰）是多年前另一桩持枪抢劫案的在逃要犯。如今两兄弟卷土重来，犯案同时还不断向警方挑衅，令整个警队焦灼且困惑。此外，阮氏兄弟的步步紧逼亦令Car 3队员张家和（陈家乐 饰）难以自制，郑志斌看在眼里却也有心无力…..宿命般的四人在不断交锋中，揭开了背后尘封已久的秘密……",
-      "posterPath": "https://image.tmdb.org/t/p/w500/xqu6u29ToxZos0PojcgXy2hEx9b.jpg",
-      "backdropPath": "https://image.tmdb.org/t/p/w500/my0Be7yOeJzSaVBh77b7cyXE97a.jpg",
-      "releaseDate": "2026-12-05",
-      "rating": 6.857,
-      "mediaType": "movie"
-    },
-    {
-      "id": 552345,
-      "type": "tmdb",
-      "title": "悲伤逆流成河",
-      "originalTitle": "悲伤逆流成河",
-      "description": "多组校园欺凌事件，打破了5位主角本应该美好的青春校园生活。齐铭（赵英博 饰）清俊帅气，是人人称颂的优等生，而易遥（任敏 饰）却是大家口中的“赔钱货”。两人一同长大，感情很好。而这一切，在转学生唐小米（朱丹妮 饰）出现之后发生了翻天覆地的变化。流言成了毁人利器，处处对易瑶进行刁难，易遥的生活开始陷入黑暗，遭受各类残酷欺凌。顾森西（辛云来 饰）教会易瑶对校园暴力进行反击，他的出现给了易遥一丝曙光。可阴差阳错，顾森湘（章若楠 饰）的意外却将她再度推入黑暗。当受害者变成施暴者，当看客变成助推，在这一场名为“玩笑”的闹剧中，没有旁观者，只有施暴者……",
-      "posterPath": "https://image.tmdb.org/t/p/w500/9a6YsnWPgiI4xnLA5DhYuG2hImM.jpg",
-      "backdropPath": "https://image.tmdb.org/t/p/w500/2M7cCFVCWum25OSr3ZdjbNR0rjL.jpg",
-      "releaseDate": "2018-09-21",
-      "rating": 6.324,
-      "mediaType": "movie"
     }
   ],
   "upcoming": [
@@ -252,19 +252,7 @@
       "posterPath": "https://image.tmdb.org/t/p/w500/50vd3yjoLEr9bI7ATAgdNzLD8sa.jpg",
       "backdropPath": "https://image.tmdb.org/t/p/w500/a8xudyesPoFALJ7l56MY27MJivu.jpg",
       "releaseDate": "2027-01-09",
-      "rating": 6.849,
-      "mediaType": "movie"
-    },
-    {
-      "id": 1300926,
-      "type": "tmdb",
-      "title": "愤怒的小鸟3",
-      "originalTitle": "The Angry Birds Movie 3",
-      "description": "愤怒的小鸟胖红与炫舞银已组建家庭，育有三个性格各异的孩子。面对威胁鸟岛的新危机，胖红必须在应对父亲职责的同时，与飞镖黄、炸弹黑等好友并肩作战，守护家人并拯救世界。",
-      "posterPath": "https://image.tmdb.org/t/p/w500/8arjWHYY8BcHEZ3qO7Jk35pRGT1.jpg",
-      "backdropPath": "https://image.tmdb.org/t/p/w500/ieAytQ8YcWEZGQpbBy7vHVddwd.jpg",
-      "releaseDate": "2026-12-26",
-      "rating": 7.1,
+      "rating": 6.927,
       "mediaType": "movie"
     },
     {
@@ -276,7 +264,7 @@
       "posterPath": "https://image.tmdb.org/t/p/w500/rBthj7T20s4d1MMUcFK34PsDzkv.jpg",
       "backdropPath": "https://image.tmdb.org/t/p/w500/weAYfu6FfrNxEDJ3xH1XpgQcqUv.jpg",
       "releaseDate": "2009-11-25",
-      "rating": 6.267,
+      "rating": 6.3,
       "mediaType": "movie"
     },
     {
@@ -284,7 +272,7 @@
       "type": "tmdb",
       "title": "养蜂人2",
       "originalTitle": "The Beekeeper 2",
-      "description": "　　“养蜂人”秘密组织背弃初衷、企图夺取国家政府控制权，克莱被迫再度投身战局，迎战造就了自己的这一组织。",
+      "description": "“养蜂人”秘密组织背弃初衷、企图夺取国家政府控制权，克莱被迫再度投身战局，迎战造就了自己的这一组织。",
       "posterPath": "https://image.tmdb.org/t/p/w500/kjMXq11Ng4VoUthyPL6OJufRSra.jpg",
       "backdropPath": "https://image.tmdb.org/t/p/w500/zrjfnlSoBOdl6V5ph86tysQ6xBa.jpg",
       "releaseDate": "2027-01-15",
@@ -300,7 +288,7 @@
       "posterPath": "https://image.tmdb.org/t/p/w500/gLFwLAjOdywCT2wwkzmA3Me54xI.jpg",
       "backdropPath": "https://image.tmdb.org/t/p/w500/zoVeIgKzGJzpdG6Gwnr7iOYfIMU.jpg",
       "releaseDate": "2021-06-11",
-      "rating": 8.429,
+      "rating": 8.4,
       "mediaType": "movie"
     },
     {
@@ -316,6 +304,18 @@
       "mediaType": "movie"
     },
     {
+      "id": 50619,
+      "type": "tmdb",
+      "title": "暮光之城：破晓（上）",
+      "originalTitle": "The Twilight Saga: Breaking Dawn - Part 1",
+      "description": "贝拉与爱德华终于步入婚姻殿堂，然而蜜月期间的一次意外怀孕打破了新婚生活。随着孩子逐渐成长，贝拉的生命受到威胁，雅各布与狼人族群也因此陷入新的冲突。改编自斯蒂芬妮·梅尔的小说《破晓》。",
+      "posterPath": "https://image.tmdb.org/t/p/w500/lKqnD6PxYiACOWniWhL9HMqrtYc.jpg",
+      "backdropPath": "https://image.tmdb.org/t/p/w500/6Awt8LLvjnpcrBuxn6VQebwKyPS.jpg",
+      "releaseDate": "2012-10-23",
+      "rating": 6.172,
+      "mediaType": "movie"
+    },
+    {
       "id": 18239,
       "type": "tmdb",
       "title": "暮光之城：新月",
@@ -328,6 +328,18 @@
       "mediaType": "movie"
     },
     {
+      "id": 50620,
+      "type": "tmdb",
+      "title": "暮光之城：破晓（下）",
+      "originalTitle": "The Twilight Saga: Breaking Dawn - Part 2",
+      "description": "贝拉与爱德华的女儿出生后，卡伦家族因一场针对孩子的指控陷入危机。为了保护女儿和家人，他们召集其他吸血鬼盟友，共同面对吸血鬼统治者沃尔图里的威胁。改编自斯蒂芬妮·梅尔的小说《破晓》。",
+      "posterPath": "https://image.tmdb.org/t/p/w500/b2TqYJgsQ8BvRI2N2UX4xyIIeDX.jpg",
+      "backdropPath": "https://image.tmdb.org/t/p/w500/qkl57wzSFrpi2sRpoc2mZJbMuLP.jpg",
+      "releaseDate": "2027-01-22",
+      "rating": 6.446,
+      "mediaType": "movie"
+    },
+    {
       "id": 24021,
       "type": "tmdb",
       "title": "暮光之城：月食",
@@ -336,55 +348,7 @@
       "posterPath": "https://image.tmdb.org/t/p/w500/vOYLucRjpDz1FH2a0hewBCPTDrV.jpg",
       "backdropPath": "https://image.tmdb.org/t/p/w500/yiWfT2Bl1Nul3Xie39Ahs3FqSjA.jpg",
       "releaseDate": "2027-01-15",
-      "rating": 6.179,
-      "mediaType": "movie"
-    },
-    {
-      "id": 1436168,
-      "type": "tmdb",
-      "title": "奇妙萌可之鲸鱼宝石传说",
-      "originalTitle": "사랑의 하츄핑: 고래보석의 전설",
-      "description": "　　情感星球的乐美公主被鲸鱼宝石选中当继承人，邪恶大海龙觊觎宝石袭击星球。爱心王后为了保护女儿，被黑暗魔法变成鱼后失踪。乐美决心找回母亲，踏上冒险之旅。在海洋伙伴帮助下，她最终与母亲团聚，打破大海诅咒。",
-      "posterPath": "https://image.tmdb.org/t/p/w500/c9p7tngr37QJkzoAOaSjvpL94CY.jpg",
-      "backdropPath": "https://image.tmdb.org/t/p/w500/mGC9sOyugcUELQ8LH2kl2kQXtFu.jpg",
-      "releaseDate": "2027-01-01",
-      "rating": 9.5,
-      "mediaType": "movie"
-    },
-    {
-      "id": 1424330,
-      "type": "tmdb",
-      "title": "林冲：风雪山神庙",
-      "originalTitle": "林冲：风雪山神庙",
-      "description": "忍无可忍，不必再忍！痛快掀桌！燃爆跨年！中国文学史上的赛级热血复仇名场面，林冲故事首登大银幕，看老实人如何绝地反杀，拿下大结果！ 北宋末年，贪腐横行、小人当道。八十万禁军教头林冲遭连环陷害，蒙冤发配沧州。他一忍再忍只求安稳，却换来无耻小人一狠再狠赶尽杀绝。老实人被逼至绝境，忍无可忍，便不必再忍！风雪之中，他提枪而起，新仇旧账，一并清算！",
-      "posterPath": "https://image.tmdb.org/t/p/w500/lCq7uJGdWauEReP4CTHJg3gscnH.jpg",
-      "backdropPath": "https://image.tmdb.org/t/p/w500/5FUKRbCqqfYIlIdVDC1SbkHFbnp.jpg",
-      "releaseDate": "2026-12-26",
-      "rating": 7,
-      "mediaType": "movie"
-    },
-    {
-      "id": 1858633,
-      "type": "tmdb",
-      "title": "五月天5525大电影：昨日重现",
-      "originalTitle": "五月天 5525 大電影：昨日重現",
-      "description": "聚焦巡回经典现场，定格最具共鸣的舞台时刻。电影收录巡演中最具代表性的舞台段落，包含跨年场烟火、彩带、万人合唱、全场灯海等经典画面。选择在跨年夜上映，是希望在年末时刻，用一场满载回忆的舞台影像，和听众一起整理时光、告别旧岁。",
-      "posterPath": "https://image.tmdb.org/t/p/w500/lntfx7gLGb4pU6BZT7lEhdPxpFc.jpg",
-      "backdropPath": "https://image.tmdb.org/t/p/w500/8z19g73ooAqwhujX0YGzx5aSIc2.jpg",
-      "releaseDate": "2026-12-31",
-      "rating": 0,
-      "mediaType": "movie"
-    },
-    {
-      "id": 1866931,
-      "type": "tmdb",
-      "title": "见春天",
-      "originalTitle": "见春天",
-      "description": "　　改编自纵虎嗅花在晋江连载的小说《见春天》。  　　魏清越有一个执念，想要找到高中时给他写信的女孩江渡，但十八年来江渡却像人间蒸发一样不知所踪。终于，魏清越通过曾经让两人结缘的杂志找到了有关她的消息，也揭开了两人曾经炙热、真诚、互相慰藉却充满遗憾的青春。",
-      "posterPath": "https://image.tmdb.org/t/p/w500/eTs3yPgNuD5wkjVuQhO4G1KngLM.jpg",
-      "backdropPath": null,
-      "releaseDate": "2026-12-31",
-      "rating": 0,
+      "rating": 6.178,
       "mediaType": "movie"
     },
     {
@@ -400,62 +364,14 @@
       "mediaType": "movie"
     },
     {
-      "id": 1710414,
-      "type": "tmdb",
-      "title": "活久久",
-      "originalTitle": "活久久",
-      "description": "　　一纸癌症确诊书使得新婚夫妻大乔和孙倩的人生瞬间跌入谷底，爱情、事业、亲友的重压兜头而来。孙倩为自己取下新的名字“霍九九”，向命运宣战。在命途的终点前，他们用爱奏响生命的摇滚乐章，重新定义人生的维度。  　　影片根据真实故事改编。",
-      "posterPath": "https://image.tmdb.org/t/p/w500/3apeYCnkOcYabQZlygwPzP2MO26.jpg",
-      "backdropPath": "https://image.tmdb.org/t/p/w500/chIJtnP7JytFSi34ty8XPRhvoKx.jpg",
-      "releaseDate": "2026-12-31",
-      "rating": 0,
-      "mediaType": "movie"
-    },
-    {
       "id": 1481451,
       "type": "tmdb",
       "title": "消失的金凤娜",
       "originalTitle": "消失的金鳳娜",
-      "description": "曾在台湾风靡一时的秀场天后何真真，艺名金凤娜。在赌博成瘾、债台高筑后，她从此人间蒸发，甚至抛弃年幼的女儿，断绝一切联系。当她在多年后的某日醒来，发现自己身处一间诡异的疗养院。在这个看似平静的地方，隐藏着一场扭曲游戏——将垂死病患的寿命作为赌注来下注。为了逃离这场地狱并寻找失散多年的女儿，她奋力挣扎，却逐渐意识到超乎想象的现实……",
-      "posterPath": "https://image.tmdb.org/t/p/w500/2wIbCkWKoNXpWeLaqQCNM97G92N.jpg",
+      "description": "何真真，艺名“金凤娜”，曾是风靡一时的秀场天后，然而在她人生最灿烂时突然人间蒸发。多年后的某日，她从昏迷中醒来，却发现自己身处一间诡异的安养院。这里看似平静并提供所有免费服务，实则隐藏着毫无人性的富人游戏——寿命赌局：将垂死病患的死期作为赌注牟取暴利，患者越是病入膏肓，下注者越是兴奋癫狂。重病缠身、被监视的金凤娜，能否逃出这“人吃人”的地狱牢笼？",
+      "posterPath": "https://image.tmdb.org/t/p/w500/ksCzZlbiHEPZhiJAAlMNiRgMmId.jpg",
       "backdropPath": "https://image.tmdb.org/t/p/w500/A3kcA5K3CFaMSq5lTz7bVKP1Lpk.jpg",
       "releaseDate": "2027-01-15",
-      "rating": 0,
-      "mediaType": "movie"
-    },
-    {
-      "id": 1357301,
-      "type": "tmdb",
-      "title": "无名之辈：意义非凡",
-      "originalTitle": "无名之辈：意义非凡",
-      "description": "一笔回不来的账，即将燃尽小老板工厂里摇摇欲坠的灯火，更要熄灭工人们回家的希望。 一根断指，紧紧扼住了意大利龙王帮老江湖们残破的咽喉，更戳碎了年轻人辞旧迎新的幻想。 隔着半个地球，两桩倒霉事，在年末的寒风里撞了个满怀。生路还没找着，麻烦已经成团。新年的钟声就要敲响，谁能给这一地烂摊子指条明路?",
-      "posterPath": "https://image.tmdb.org/t/p/w500/rJ7ERHJldGvTyXd4YpwBiQrQemn.jpg",
-      "backdropPath": "https://image.tmdb.org/t/p/w500/d9P7YVYXJwZKBnWJ8G1QuteRQGk.jpg",
-      "releaseDate": "2026-12-31",
-      "rating": 0,
-      "mediaType": "movie"
-    },
-    {
-      "id": 1858780,
-      "type": "tmdb",
-      "title": "骗我一辈子",
-      "originalTitle": "骗我一辈子",
-      "description": "　　中年音乐制作人骆阳与年轻的女歌手程心儿结婚后生下有音乐天赋的女儿骆可可。骆阳为创作的一首歌曲使得程心儿一炮而红。但由于夫妻俩工作繁忙而忽略女儿的照顾，一次意外导致骆可可高烧后失明，导致程心儿精神衰弱而失踪。  　　在记者围攻下，骆阳决定放弃一切搬到一个偏远的村庄独自照顾失明的女儿骆可可。虽然可可失明，但骆阳想尽办法营造了一个与世隔绝的童话世界让可可不知道自己与别的小朋友不一样。两人住的小村庄里与一群老人和留守儿童为邻。  　　程心儿身体恢复后，到处寻找骆阳与可可的下落。程心儿寻找到骆阳与骆可可时，两人对可可的教育方式有着不一样的价值观而产生矛盾。最后乐观勇敢的骆可可化解了骆阳与程心儿的心结。",
-      "posterPath": "https://image.tmdb.org/t/p/w500/tl8YoyKezc90MwpZN982iAZShUa.jpg",
-      "backdropPath": null,
-      "releaseDate": "2026-12-31",
-      "rating": 0,
-      "mediaType": "movie"
-    },
-    {
-      "id": 1853979,
-      "type": "tmdb",
-      "title": "我们的太空",
-      "originalTitle": "我们的太空",
-      "description": "被“抢”到内蒙古四子王旗“星航小学”上学的肖宇宙，在这里遇到了两个特殊的同学，一位说自己是“航天员的亲人”，一位像“行走的航天百科”。三人从竞争到并肩作战，最后用火山土豆和鸿雁等为灵感造出了最神奇航模。多年后他从火星归来，开舱迎接他的竟是……",
-      "posterPath": "https://image.tmdb.org/t/p/w500/1kMyMnrYkzecrdwUaK4GGMHw3ac.jpg",
-      "backdropPath": "https://image.tmdb.org/t/p/w500/8mtIT2qdrN5WmhxKdSge4o1cAWl.jpg",
-      "releaseDate": "2027-01-19",
       "rating": 0,
       "mediaType": "movie"
     },
@@ -472,6 +388,18 @@
       "mediaType": "movie"
     },
     {
+      "id": 1853979,
+      "type": "tmdb",
+      "title": "我们的太空",
+      "originalTitle": "我们的太空",
+      "description": "被“抢”到内蒙古四子王旗“星航小学”上学的肖宇宙，在这里遇到了两个特殊的同学，一位说自己是“航天员的亲人”，一位像“行走的航天百科”。三人从竞争到并肩作战，最后用火山土豆和鸿雁等为灵感造出了最神奇航模。多年后他从火星归来，开舱迎接他的竟是……",
+      "posterPath": "https://image.tmdb.org/t/p/w500/1kMyMnrYkzecrdwUaK4GGMHw3ac.jpg",
+      "backdropPath": "https://image.tmdb.org/t/p/w500/8mtIT2qdrN5WmhxKdSge4o1cAWl.jpg",
+      "releaseDate": "2027-01-19",
+      "rating": 0,
+      "mediaType": "movie"
+    },
+    {
       "id": 1859879,
       "type": "tmdb",
       "title": "绿茵追梦者",
@@ -480,6 +408,78 @@
       "posterPath": "https://image.tmdb.org/t/p/w500/5jbhC98d4jpTY0kxDQ4XFtlIWAr.jpg",
       "backdropPath": null,
       "releaseDate": "2027-01-09",
+      "rating": 0,
+      "mediaType": "movie"
+    },
+    {
+      "id": 1453384,
+      "type": "tmdb",
+      "title": "匿名玩家",
+      "originalTitle": "匿名玩家",
+      "description": "影片以未来世界为背景，讲述人类与硅基文明的终极对抗。主角小龙集合着全球算力，在虚拟战场“星火城”中突破开发者预设的毁灭程序，以东方哲思催生自由意识的核心剧情引发热议。推介会现场首度曝光“以爱破局”的关键片段，中式古风机甲与超现实主义科幻的视觉设计，展现了独特的东方科幻美学。",
+      "posterPath": "https://image.tmdb.org/t/p/w500/kCx1vs8jb4JKoDctFO3WiLvwWLt.jpg",
+      "backdropPath": "https://image.tmdb.org/t/p/w500/i1GrdhT6esuFWqp7LcPnzsK7Pm0.jpg",
+      "releaseDate": "2027-01-08",
+      "rating": 0,
+      "mediaType": "movie"
+    },
+    {
+      "id": 1891870,
+      "type": "tmdb",
+      "title": "诛恶",
+      "originalTitle": "诛恶",
+      "description": "暴雨夜杀人埋尸、贫民窟拐卖妇女儿童、城中村暴力强拆夺命，黑恶势力(六蚂蝗）恶行横跨三十年，人性之恶层层撕开。刑警队长陈峰阳见证无数家庭家破人亡，战友殉职。即使褪去警服仍执念不灭，孤身奔赴边境，手刃六蚂蝗，誓要让累累血债，终得血偿。",
+      "posterPath": "https://image.tmdb.org/t/p/w500/UQnQuat9DA2zkOex6XIXYP2tBF.jpg",
+      "backdropPath": null,
+      "releaseDate": "2027-01-08",
+      "rating": 0,
+      "mediaType": "movie"
+    },
+    {
+      "id": 1891874,
+      "type": "tmdb",
+      "title": "天使的守望",
+      "originalTitle": "天使的守望",
+      "description": "在闽南的乡村，张医生把最好的岁月留给了乡亲。田埂古巷，留下她匆匆的脚步；家家户户，记着他温暖的身影。尽管收入微薄、条件艰苦，她仍数十年坚守，以仁心仁术守护一方安康。年轻医学生时光的到来，让这份坚守有了新的延续。他们医治病痛，抚慰人心，用平凡书写不凡。乡村医生的伟大，正藏在日复一日的默默守护中，为乡亲撑起安稳，也点亮希望。",
+      "posterPath": "https://image.tmdb.org/t/p/w500/81m00YQwOWOqhbIj3B9ziHZQ6eq.jpg",
+      "backdropPath": "https://image.tmdb.org/t/p/w500/hzf0N2fBmXzhTMjQFZJfpgDgeXw.jpg",
+      "releaseDate": "2027-01-08",
+      "rating": 0,
+      "mediaType": "movie"
+    },
+    {
+      "id": 832328,
+      "type": "tmdb",
+      "title": "魔法珊瑚",
+      "originalTitle": "Shorty und das Geheimnis des Zauberriffs",
+      "description": "　　跟着精力充沛的小矮人，聪明的靛蓝，和大胆的锯鳐杰克一起在一个多彩的珊瑚礁冒险。在一艘拖网渔船摧毁了他们的珊瑚礁后，三人别无选择，只能出发寻找一个新家。 他们在海洋寻找传说中的珊瑚礁的旅程中，遇到了各种有趣的环境，从海藻森林到沉船，甚至是外太空!难忘的旅程让他们与章鱼、海豚、琵琶鱼和其他外来生物面对面。他们必须避开饥饿的鲨鱼、污染和其他危险，因为他们寻找一个可能只是神话中的珊瑚礁。",
+      "posterPath": "https://image.tmdb.org/t/p/w500/tBmiOmyae0dZWYZCRIASKnk4r3M.jpg",
+      "backdropPath": "https://image.tmdb.org/t/p/w500/uknyZSpKoehAveUbXRL8WF4ITDs.jpg",
+      "releaseDate": "2027-01-09",
+      "rating": 7,
+      "mediaType": "movie"
+    },
+    {
+      "id": 1892547,
+      "type": "tmdb",
+      "title": "喜剧犟人",
+      "originalTitle": "喜剧犟人",
+      "description": "数十年舞台，一个“犟”字，台前幕后，尽在其中。戏台见众生，犟心守本真。",
+      "posterPath": "https://image.tmdb.org/t/p/w500/2hEYzCOLQdbm1x73Kf5BRoBUaLR.jpg",
+      "backdropPath": "https://image.tmdb.org/t/p/w500/lIvfm1XjvqOrrOv3D0ujnxE0ap3.jpg",
+      "releaseDate": "2027-01-06",
+      "rating": 0,
+      "mediaType": "movie"
+    },
+    {
+      "id": 1885021,
+      "type": "tmdb",
+      "title": "一双绣球草鞋",
+      "originalTitle": "一双绣球草鞋",
+      "description": "1934年10月，红军长征从于都出发时，黄春绣织好一双黄麻草鞋，送给未婚夫谢志坚，嘱咐他革命胜利后回到她的身边。长征路上谢志坚多次立下战功，却光荣负伤。解放后，谢志坚带着那双草鞋回到家乡，寻找未婚妻……",
+      "posterPath": "https://image.tmdb.org/t/p/w500/yy6n0MjmLnmJ41mgxekYy3foyd2.jpg",
+      "backdropPath": null,
+      "releaseDate": "2027-01-26",
       "rating": 0,
       "mediaType": "movie"
     }
