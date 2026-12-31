@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-31T07:39:57.525+08:00",
+  "last_updated": "2027-01-01T05:40:33.625+08:00",
   "now_playing": [
     {
       "id": 1003596,
@@ -10,7 +10,7 @@
       "posterPath": "https://image.tmdb.org/t/p/w500/8vLatLOSrVS5nyljHw6lBWA5aBu.jpg",
       "backdropPath": "https://image.tmdb.org/t/p/w500/9N21RJNwDuYJP5M0Of3mN4xG3IA.jpg",
       "releaseDate": "2026-12-16",
-      "rating": 6.516,
+      "rating": 6.494,
       "mediaType": "movie"
     },
     {
@@ -22,7 +22,7 @@
       "posterPath": "https://image.tmdb.org/t/p/w500/KDlLzHTTE7vjplaXT5SfRZahwZ.jpg",
       "backdropPath": "https://image.tmdb.org/t/p/w500/Ab0xvjvnZIbqKUItfX08jf1qH17.jpg",
       "releaseDate": "2026-12-31",
-      "rating": 7.409,
+      "rating": 7.407,
       "mediaType": "movie"
     },
     {
@@ -34,7 +34,7 @@
       "posterPath": "https://image.tmdb.org/t/p/w500/aYKyogZGZmrdn5QdEzPvViBkkVZ.jpg",
       "backdropPath": "https://image.tmdb.org/t/p/w500/24Ov8wnusgnzXwjV1eDm0Lzo5da.jpg",
       "releaseDate": "2024-03-08",
-      "rating": 8.146,
+      "rating": 8.147,
       "mediaType": "movie"
     },
     {
@@ -46,7 +46,7 @@
       "posterPath": "https://image.tmdb.org/t/p/w500/pJ39749QfmtCJELCct9JzMTtrjE.jpg",
       "backdropPath": "https://image.tmdb.org/t/p/w500/fAccm71iLrz8MTZ5ite2hgWV7I4.jpg",
       "releaseDate": "2021-10-22",
-      "rating": 7.789,
+      "rating": 7.788,
       "mediaType": "movie"
     },
     {
@@ -58,7 +58,7 @@
       "posterPath": "https://image.tmdb.org/t/p/w500/8AKvV4bJsfUBUZ7cgW41iv3EYaG.jpg",
       "backdropPath": "https://image.tmdb.org/t/p/w500/egKlexikp6Gty2xgd7TacPnS3oF.jpg",
       "releaseDate": "2026-11-27",
-      "rating": 7.717,
+      "rating": 7.713,
       "mediaType": "movie"
     },
     {
@@ -70,7 +70,7 @@
       "posterPath": "https://image.tmdb.org/t/p/w500/8arjWHYY8BcHEZ3qO7Jk35pRGT1.jpg",
       "backdropPath": "https://image.tmdb.org/t/p/w500/ieAytQ8YcWEZGQpbBy7vHVddwd.jpg",
       "releaseDate": "2026-12-26",
-      "rating": 6.9,
+      "rating": 6.639,
       "mediaType": "movie"
     },
     {
@@ -82,7 +82,7 @@
       "posterPath": "https://image.tmdb.org/t/p/w500/jsAhBolI6Rn9Iva635bNf27rJc2.jpg",
       "backdropPath": "https://image.tmdb.org/t/p/w500/wdjW11Tp4w9EfDBxbjyBJvDVHDA.jpg",
       "releaseDate": "2026-11-27",
-      "rating": 6.459,
+      "rating": 6.5,
       "mediaType": "movie"
     },
     {
@@ -94,7 +94,7 @@
       "posterPath": "https://image.tmdb.org/t/p/w500/2cmkk84vXmcQWtjAurvHuvgD53Z.jpg",
       "backdropPath": "https://image.tmdb.org/t/p/w500/9vVJCgiUJXbUSFOz1P4QOxHYnUU.jpg",
       "releaseDate": "2026-12-05",
-      "rating": 7.4,
+      "rating": 7.379,
       "mediaType": "movie"
     },
     {
@@ -106,7 +106,7 @@
       "posterPath": "https://image.tmdb.org/t/p/w500/rBthj7T20s4d1MMUcFK34PsDzkv.jpg",
       "backdropPath": "https://image.tmdb.org/t/p/w500/weAYfu6FfrNxEDJ3xH1XpgQcqUv.jpg",
       "releaseDate": "2009-11-25",
-      "rating": 6.3,
+      "rating": 6.267,
       "mediaType": "movie"
     },
     {
@@ -118,19 +118,7 @@
       "posterPath": "https://image.tmdb.org/t/p/w500/4BXPzuodW6MLFbd8WCUugwGnRFW.jpg",
       "backdropPath": "https://image.tmdb.org/t/p/w500/2IAY24dGrbGnafJ3ENXmCDTDvxg.jpg",
       "releaseDate": "2026-11-28",
-      "rating": 7,
-      "mediaType": "movie"
-    },
-    {
-      "id": 406997,
-      "type": "tmdb",
-      "title": "奇迹男孩",
-      "originalTitle": "Wonder",
-      "description": "10岁的奥吉天生面部缺陷，从小经历多次手术，一直由母亲在家中教导。五年级时，他第一次走进普通学校，开始真正接触家人之外的世界。然而与众不同的外表让奥吉成为同学关注和议论的焦点，也让他不得不面对疏远、嘲笑与校园霸凌。好在家人的陪伴和新朋友的善意始终给予他勇气。在一次次受伤、误解与重新接纳中，奥吉努力找到属于自己的位置，而他身边的人也开始学着用不同的眼光去认识这个特别的男孩……",
-      "posterPath": "https://image.tmdb.org/t/p/w500/zIcdHTMML8PSyrOQXFqASW3DOHj.jpg",
-      "backdropPath": "https://image.tmdb.org/t/p/w500/b7xQ5fuyVO4c24igizCfPgF6n7q.jpg",
-      "releaseDate": "2018-01-19",
-      "rating": 8.091,
+      "rating": 7.045,
       "mediaType": "movie"
     },
     {
@@ -154,19 +142,19 @@
       "posterPath": "https://image.tmdb.org/t/p/w500/2IZciUJOqEZPZzOF3Jm09EGZefI.jpg",
       "backdropPath": "https://image.tmdb.org/t/p/w500/eZA5G4Ahe02jpVnF3bzy02F5wqD.jpg",
       "releaseDate": "2026-12-08",
-      "rating": 7.771,
+      "rating": 7.8,
       "mediaType": "movie"
     },
     {
-      "id": 1100099,
+      "id": 406997,
       "type": "tmdb",
-      "title": "时间里的爱人",
-      "originalTitle": "We Live in Time",
-      "description": "阿尔穆特与托比亚斯因一次意外相遇，人生从此改变。两人相恋、组建家庭，在时间的考验与生活的变故中，学会珍惜彼此相伴的每一刻。",
-      "posterPath": "https://image.tmdb.org/t/p/w500/ytOxdx2jwJtRgx8jc0kUqp6HMnD.jpg",
-      "backdropPath": "https://image.tmdb.org/t/p/w500/4t8IXJF4umwCfbdpeKLvlN3zkKp.jpg",
-      "releaseDate": "2026-11-28",
-      "rating": 7.208,
+      "title": "奇迹男孩",
+      "originalTitle": "Wonder",
+      "description": "10岁的奥吉天生面部缺陷，从小经历多次手术，一直由母亲在家中教导。五年级时，他第一次走进普通学校，开始真正接触家人之外的世界。然而与众不同的外表让奥吉成为同学关注和议论的焦点，也让他不得不面对疏远、嘲笑与校园霸凌。好在家人的陪伴和新朋友的善意始终给予他勇气。在一次次受伤、误解与重新接纳中，奥吉努力找到属于自己的位置，而他身边的人也开始学着用不同的眼光去认识这个特别的男孩……",
+      "posterPath": "https://image.tmdb.org/t/p/w500/zIcdHTMML8PSyrOQXFqASW3DOHj.jpg",
+      "backdropPath": "https://image.tmdb.org/t/p/w500/b7xQ5fuyVO4c24igizCfPgF6n7q.jpg",
+      "releaseDate": "2018-01-19",
+      "rating": 8.091,
       "mediaType": "movie"
     },
     {
@@ -179,6 +167,18 @@
       "backdropPath": "https://image.tmdb.org/t/p/w500/mFC8CT6L6PaoPc3s8WpvALPNLRD.jpg",
       "releaseDate": "2026-12-04",
       "rating": 8.396,
+      "mediaType": "movie"
+    },
+    {
+      "id": 1100099,
+      "type": "tmdb",
+      "title": "时间里的爱人",
+      "originalTitle": "We Live in Time",
+      "description": "阿尔穆特与托比亚斯因一次意外相遇，人生从此改变。两人相恋、组建家庭，在时间的考验与生活的变故中，学会珍惜彼此相伴的每一刻。",
+      "posterPath": "https://image.tmdb.org/t/p/w500/ytOxdx2jwJtRgx8jc0kUqp6HMnD.jpg",
+      "backdropPath": "https://image.tmdb.org/t/p/w500/4t8IXJF4umwCfbdpeKLvlN3zkKp.jpg",
+      "releaseDate": "2026-11-28",
+      "rating": 7.2,
       "mediaType": "movie"
     },
     {
@@ -252,7 +252,7 @@
       "posterPath": "https://image.tmdb.org/t/p/w500/50vd3yjoLEr9bI7ATAgdNzLD8sa.jpg",
       "backdropPath": "https://image.tmdb.org/t/p/w500/a8xudyesPoFALJ7l56MY27MJivu.jpg",
       "releaseDate": "2027-01-09",
-      "rating": 6.927,
+      "rating": 6.938,
       "mediaType": "movie"
     },
     {
@@ -264,7 +264,7 @@
       "posterPath": "https://image.tmdb.org/t/p/w500/rBthj7T20s4d1MMUcFK34PsDzkv.jpg",
       "backdropPath": "https://image.tmdb.org/t/p/w500/weAYfu6FfrNxEDJ3xH1XpgQcqUv.jpg",
       "releaseDate": "2009-11-25",
-      "rating": 6.3,
+      "rating": 6.267,
       "mediaType": "movie"
     },
     {
@@ -288,7 +288,7 @@
       "posterPath": "https://image.tmdb.org/t/p/w500/gLFwLAjOdywCT2wwkzmA3Me54xI.jpg",
       "backdropPath": "https://image.tmdb.org/t/p/w500/zoVeIgKzGJzpdG6Gwnr7iOYfIMU.jpg",
       "releaseDate": "2021-06-11",
-      "rating": 8.4,
+      "rating": 8.429,
       "mediaType": "movie"
     },
     {
@@ -304,6 +304,18 @@
       "mediaType": "movie"
     },
     {
+      "id": 18239,
+      "type": "tmdb",
+      "title": "暮光之城：新月",
+      "originalTitle": "The Twilight Saga: New Moon",
+      "description": "一次险些夺去贝拉性命的袭击后，爱德华为了保护她而选择离开。陷入悲伤的贝拉逐渐与好友雅各布·布莱克走近，却也因此揭开超自然世界的更多秘密。改编自斯蒂芬妮·梅尔的同名小说。",
+      "posterPath": "https://image.tmdb.org/t/p/w500/vbe6RYcew9zbIe2EPADygGwWs7B.jpg",
+      "backdropPath": "https://image.tmdb.org/t/p/w500/dF2c20sRDgySZLaLS2OUerL07sz.jpg",
+      "releaseDate": "2027-01-14",
+      "rating": 5.973,
+      "mediaType": "movie"
+    },
+    {
       "id": 50619,
       "type": "tmdb",
       "title": "暮光之城：破晓（上）",
@@ -313,18 +325,6 @@
       "backdropPath": "https://image.tmdb.org/t/p/w500/6Awt8LLvjnpcrBuxn6VQebwKyPS.jpg",
       "releaseDate": "2012-10-23",
       "rating": 6.172,
-      "mediaType": "movie"
-    },
-    {
-      "id": 18239,
-      "type": "tmdb",
-      "title": "暮光之城：新月",
-      "originalTitle": "The Twilight Saga: New Moon",
-      "description": "一次险些夺去贝拉性命的袭击后，爱德华为了保护她而选择离开。陷入悲伤的贝拉逐渐与好友雅各布·布莱克走近，却也因此揭开超自然世界的更多秘密。改编自斯蒂芬妮·梅尔的同名小说。",
-      "posterPath": "https://image.tmdb.org/t/p/w500/vbe6RYcew9zbIe2EPADygGwWs7B.jpg",
-      "backdropPath": "https://image.tmdb.org/t/p/w500/dF2c20sRDgySZLaLS2OUerL07sz.jpg",
-      "releaseDate": "2027-01-14",
-      "rating": 5.974,
       "mediaType": "movie"
     },
     {
@@ -349,6 +349,42 @@
       "backdropPath": "https://image.tmdb.org/t/p/w500/yiWfT2Bl1Nul3Xie39Ahs3FqSjA.jpg",
       "releaseDate": "2027-01-15",
       "rating": 6.178,
+      "mediaType": "movie"
+    },
+    {
+      "id": 1451238,
+      "type": "tmdb",
+      "title": "拽",
+      "originalTitle": "Drag",
+      "description": "两名窃贼在一次简单的入室盗窃中遭遇了灾难，其中一人背部受伤。随着时间一分一秒过去，疼痛袭来，在屋主回来之前，他们的逃跑变得越来越混乱。",
+      "posterPath": "https://image.tmdb.org/t/p/w500/npoctPRM2NtNfwarwa3FMgwi0ev.jpg",
+      "backdropPath": "https://image.tmdb.org/t/p/w500/pY8W4m3JjSPa97aOYpbggMCKTJE.jpg",
+      "releaseDate": "2027-01-15",
+      "rating": 0,
+      "mediaType": "movie"
+    },
+    {
+      "id": 1357449,
+      "type": "tmdb",
+      "title": "摩托GP大电影：极速传承",
+      "originalTitle": "Ídolos",
+      "description": "鲁莽的天才摩托手埃杜·塞拉获得Aspar Moto2车队的参赛机会，却必须接受疏离多年的父亲——曾因事故退役的前冠军车手安东尼奥·贝拉尔迪的训练。在竞速梦想、父子旧怨与意外爱情的三重拉扯中，他踏上自我蜕变与和解的赛道。",
+      "posterPath": "https://image.tmdb.org/t/p/w500/nHwNEeajr4I5N993rM2JqLG7WSJ.jpg",
+      "backdropPath": "https://image.tmdb.org/t/p/w500/y3j0JkvgKNN9hhDxLwp1xEmhFme.jpg",
+      "releaseDate": "2027-01-15",
+      "rating": 6.8,
+      "mediaType": "movie"
+    },
+    {
+      "id": 1364629,
+      "type": "tmdb",
+      "title": "无名女孩",
+      "originalTitle": "无名女孩",
+      "description": "一个有着三个不同名字的中国年轻女子在摸索自己的过去、现在和未来时的动荡生活——每一个名字都受到抚养她的家庭的不同动态的影响。",
+      "posterPath": "https://image.tmdb.org/t/p/w500/rbnvO3nieS6amv7D00YruqRMEMd.jpg",
+      "backdropPath": "https://image.tmdb.org/t/p/w500/drxcijx3V0iaLIL4ibfRAi1wySQ.jpg",
+      "releaseDate": "2027-01-23",
+      "rating": 0,
       "mediaType": "movie"
     },
     {
@@ -444,42 +480,6 @@
       "posterPath": "https://image.tmdb.org/t/p/w500/81m00YQwOWOqhbIj3B9ziHZQ6eq.jpg",
       "backdropPath": "https://image.tmdb.org/t/p/w500/hzf0N2fBmXzhTMjQFZJfpgDgeXw.jpg",
       "releaseDate": "2027-01-08",
-      "rating": 0,
-      "mediaType": "movie"
-    },
-    {
-      "id": 832328,
-      "type": "tmdb",
-      "title": "魔法珊瑚",
-      "originalTitle": "Shorty und das Geheimnis des Zauberriffs",
-      "description": "　　跟着精力充沛的小矮人，聪明的靛蓝，和大胆的锯鳐杰克一起在一个多彩的珊瑚礁冒险。在一艘拖网渔船摧毁了他们的珊瑚礁后，三人别无选择，只能出发寻找一个新家。 他们在海洋寻找传说中的珊瑚礁的旅程中，遇到了各种有趣的环境，从海藻森林到沉船，甚至是外太空!难忘的旅程让他们与章鱼、海豚、琵琶鱼和其他外来生物面对面。他们必须避开饥饿的鲨鱼、污染和其他危险，因为他们寻找一个可能只是神话中的珊瑚礁。",
-      "posterPath": "https://image.tmdb.org/t/p/w500/tBmiOmyae0dZWYZCRIASKnk4r3M.jpg",
-      "backdropPath": "https://image.tmdb.org/t/p/w500/uknyZSpKoehAveUbXRL8WF4ITDs.jpg",
-      "releaseDate": "2027-01-09",
-      "rating": 7,
-      "mediaType": "movie"
-    },
-    {
-      "id": 1892547,
-      "type": "tmdb",
-      "title": "喜剧犟人",
-      "originalTitle": "喜剧犟人",
-      "description": "数十年舞台，一个“犟”字，台前幕后，尽在其中。戏台见众生，犟心守本真。",
-      "posterPath": "https://image.tmdb.org/t/p/w500/2hEYzCOLQdbm1x73Kf5BRoBUaLR.jpg",
-      "backdropPath": "https://image.tmdb.org/t/p/w500/lIvfm1XjvqOrrOv3D0ujnxE0ap3.jpg",
-      "releaseDate": "2027-01-06",
-      "rating": 0,
-      "mediaType": "movie"
-    },
-    {
-      "id": 1885021,
-      "type": "tmdb",
-      "title": "一双绣球草鞋",
-      "originalTitle": "一双绣球草鞋",
-      "description": "1934年10月，红军长征从于都出发时，黄春绣织好一双黄麻草鞋，送给未婚夫谢志坚，嘱咐他革命胜利后回到她的身边。长征路上谢志坚多次立下战功，却光荣负伤。解放后，谢志坚带着那双草鞋回到家乡，寻找未婚妻……",
-      "posterPath": "https://image.tmdb.org/t/p/w500/yy6n0MjmLnmJ41mgxekYy3foyd2.jpg",
-      "backdropPath": null,
-      "releaseDate": "2027-01-26",
       "rating": 0,
       "mediaType": "movie"
     }
