@@ -1,5 +1,5 @@
 {
-  "last_updated": "2027-01-01T05:40:33.625+08:00",
+  "last_updated": "2027-01-02T05:55:21.418+08:00",
   "now_playing": [
     {
       "id": 1003596,
@@ -10,7 +10,7 @@
       "posterPath": "https://image.tmdb.org/t/p/w500/8vLatLOSrVS5nyljHw6lBWA5aBu.jpg",
       "backdropPath": "https://image.tmdb.org/t/p/w500/9N21RJNwDuYJP5M0Of3mN4xG3IA.jpg",
       "releaseDate": "2026-12-16",
-      "rating": 6.494,
+      "rating": 6.483,
       "mediaType": "movie"
     },
     {
@@ -20,9 +20,9 @@
       "originalTitle": "Dune: Part Three",
       "description": "保罗·厄崔迪夺取帝国统治权近二十年后，成为冷酷的皇帝。面对旧盟友回归、新威胁浮现与暗中背叛，保罗深陷一场阴谋，并必须直面权力的代价与所爱之人的命运。改编自弗兰克·赫伯特的科幻小说《沙丘2：沙丘救世主》。",
       "posterPath": "https://image.tmdb.org/t/p/w500/KDlLzHTTE7vjplaXT5SfRZahwZ.jpg",
-      "backdropPath": "https://image.tmdb.org/t/p/w500/Ab0xvjvnZIbqKUItfX08jf1qH17.jpg",
+      "backdropPath": "https://image.tmdb.org/t/p/w500/i5E9H7Ik0u61ylDDTbmUpTL3Yw.jpg",
       "releaseDate": "2026-12-31",
-      "rating": 7.407,
+      "rating": 7.4,
       "mediaType": "movie"
     },
     {
@@ -34,7 +34,7 @@
       "posterPath": "https://image.tmdb.org/t/p/w500/aYKyogZGZmrdn5QdEzPvViBkkVZ.jpg",
       "backdropPath": "https://image.tmdb.org/t/p/w500/24Ov8wnusgnzXwjV1eDm0Lzo5da.jpg",
       "releaseDate": "2024-03-08",
-      "rating": 8.147,
+      "rating": 8.146,
       "mediaType": "movie"
     },
     {
@@ -70,7 +70,7 @@
       "posterPath": "https://image.tmdb.org/t/p/w500/8arjWHYY8BcHEZ3qO7Jk35pRGT1.jpg",
       "backdropPath": "https://image.tmdb.org/t/p/w500/ieAytQ8YcWEZGQpbBy7vHVddwd.jpg",
       "releaseDate": "2026-12-26",
-      "rating": 6.639,
+      "rating": 7.146,
       "mediaType": "movie"
     },
     {
@@ -82,7 +82,7 @@
       "posterPath": "https://image.tmdb.org/t/p/w500/jsAhBolI6Rn9Iva635bNf27rJc2.jpg",
       "backdropPath": "https://image.tmdb.org/t/p/w500/wdjW11Tp4w9EfDBxbjyBJvDVHDA.jpg",
       "releaseDate": "2026-11-27",
-      "rating": 6.5,
+      "rating": 6.507,
       "mediaType": "movie"
     },
     {
@@ -94,7 +94,7 @@
       "posterPath": "https://image.tmdb.org/t/p/w500/2cmkk84vXmcQWtjAurvHuvgD53Z.jpg",
       "backdropPath": "https://image.tmdb.org/t/p/w500/9vVJCgiUJXbUSFOz1P4QOxHYnUU.jpg",
       "releaseDate": "2026-12-05",
-      "rating": 7.379,
+      "rating": 7.4,
       "mediaType": "movie"
     },
     {
@@ -106,7 +106,7 @@
       "posterPath": "https://image.tmdb.org/t/p/w500/rBthj7T20s4d1MMUcFK34PsDzkv.jpg",
       "backdropPath": "https://image.tmdb.org/t/p/w500/weAYfu6FfrNxEDJ3xH1XpgQcqUv.jpg",
       "releaseDate": "2009-11-25",
-      "rating": 6.267,
+      "rating": 6.266,
       "mediaType": "movie"
     },
     {
@@ -130,7 +130,7 @@
       "posterPath": "https://image.tmdb.org/t/p/w500/k1qRZx7kEACuhMT5hCQFdpeVsnB.jpg",
       "backdropPath": "https://image.tmdb.org/t/p/w500/xxV9AJ3n5izxUd88UduwroYqXZp.jpg",
       "releaseDate": "2026-12-25",
-      "rating": 7.882,
+      "rating": 7.889,
       "mediaType": "movie"
     },
     {
@@ -142,7 +142,7 @@
       "posterPath": "https://image.tmdb.org/t/p/w500/2IZciUJOqEZPZzOF3Jm09EGZefI.jpg",
       "backdropPath": "https://image.tmdb.org/t/p/w500/eZA5G4Ahe02jpVnF3bzy02F5wqD.jpg",
       "releaseDate": "2026-12-08",
-      "rating": 7.8,
+      "rating": 7.784,
       "mediaType": "movie"
     },
     {
@@ -166,7 +166,7 @@
       "posterPath": "https://image.tmdb.org/t/p/w500/ic7sgKaVQrS9cLiORwfaVkx5wGT.jpg",
       "backdropPath": "https://image.tmdb.org/t/p/w500/mFC8CT6L6PaoPc3s8WpvALPNLRD.jpg",
       "releaseDate": "2026-12-04",
-      "rating": 8.396,
+      "rating": 8.4,
       "mediaType": "movie"
     },
     {
@@ -190,7 +190,7 @@
       "posterPath": "https://image.tmdb.org/t/p/w500/gVkcQybYz3Xj48TyEu086PelFhw.jpg",
       "backdropPath": "https://image.tmdb.org/t/p/w500/nLOXUrCKxCbQtezUbXWUZbOlX7T.jpg",
       "releaseDate": "2026-12-04",
-      "rating": 5.915,
+      "rating": 5.871,
       "mediaType": "movie"
     },
     {
@@ -202,7 +202,7 @@
       "posterPath": "https://image.tmdb.org/t/p/w500/1XaadQbZVQ27Kk2aekVYC1nUlLX.jpg",
       "backdropPath": "https://image.tmdb.org/t/p/w500/iYivIgRjEbxsS3Jgt64k4zpCTyv.jpg",
       "releaseDate": "2026-11-27",
-      "rating": 6.7,
+      "rating": 6.8,
       "mediaType": "movie"
     },
     {
@@ -252,7 +252,7 @@
       "posterPath": "https://image.tmdb.org/t/p/w500/50vd3yjoLEr9bI7ATAgdNzLD8sa.jpg",
       "backdropPath": "https://image.tmdb.org/t/p/w500/a8xudyesPoFALJ7l56MY27MJivu.jpg",
       "releaseDate": "2027-01-09",
-      "rating": 6.938,
+      "rating": 6.883,
       "mediaType": "movie"
     },
     {
@@ -264,7 +264,7 @@
       "posterPath": "https://image.tmdb.org/t/p/w500/rBthj7T20s4d1MMUcFK34PsDzkv.jpg",
       "backdropPath": "https://image.tmdb.org/t/p/w500/weAYfu6FfrNxEDJ3xH1XpgQcqUv.jpg",
       "releaseDate": "2009-11-25",
-      "rating": 6.267,
+      "rating": 6.266,
       "mediaType": "movie"
     },
     {
@@ -304,18 +304,6 @@
       "mediaType": "movie"
     },
     {
-      "id": 18239,
-      "type": "tmdb",
-      "title": "暮光之城：新月",
-      "originalTitle": "The Twilight Saga: New Moon",
-      "description": "一次险些夺去贝拉性命的袭击后，爱德华为了保护她而选择离开。陷入悲伤的贝拉逐渐与好友雅各布·布莱克走近，却也因此揭开超自然世界的更多秘密。改编自斯蒂芬妮·梅尔的同名小说。",
-      "posterPath": "https://image.tmdb.org/t/p/w500/vbe6RYcew9zbIe2EPADygGwWs7B.jpg",
-      "backdropPath": "https://image.tmdb.org/t/p/w500/dF2c20sRDgySZLaLS2OUerL07sz.jpg",
-      "releaseDate": "2027-01-14",
-      "rating": 5.973,
-      "mediaType": "movie"
-    },
-    {
       "id": 50619,
       "type": "tmdb",
       "title": "暮光之城：破晓（上）",
@@ -324,7 +312,19 @@
       "posterPath": "https://image.tmdb.org/t/p/w500/lKqnD6PxYiACOWniWhL9HMqrtYc.jpg",
       "backdropPath": "https://image.tmdb.org/t/p/w500/6Awt8LLvjnpcrBuxn6VQebwKyPS.jpg",
       "releaseDate": "2012-10-23",
-      "rating": 6.172,
+      "rating": 6.171,
+      "mediaType": "movie"
+    },
+    {
+      "id": 18239,
+      "type": "tmdb",
+      "title": "暮光之城：新月",
+      "originalTitle": "The Twilight Saga: New Moon",
+      "description": "一次险些夺去贝拉性命的袭击后，爱德华为了保护她而选择离开。陷入悲伤的贝拉逐渐与好友雅各布·布莱克走近，却也因此揭开超自然世界的更多秘密。改编自斯蒂芬妮·梅尔的同名小说。",
+      "posterPath": "https://image.tmdb.org/t/p/w500/vbe6RYcew9zbIe2EPADygGwWs7B.jpg",
+      "backdropPath": "https://image.tmdb.org/t/p/w500/dF2c20sRDgySZLaLS2OUerL07sz.jpg",
+      "releaseDate": "2027-01-14",
+      "rating": 5.972,
       "mediaType": "movie"
     },
     {
@@ -336,7 +336,7 @@
       "posterPath": "https://image.tmdb.org/t/p/w500/b2TqYJgsQ8BvRI2N2UX4xyIIeDX.jpg",
       "backdropPath": "https://image.tmdb.org/t/p/w500/qkl57wzSFrpi2sRpoc2mZJbMuLP.jpg",
       "releaseDate": "2027-01-22",
-      "rating": 6.446,
+      "rating": 6.445,
       "mediaType": "movie"
     },
     {
@@ -348,7 +348,19 @@
       "posterPath": "https://image.tmdb.org/t/p/w500/vOYLucRjpDz1FH2a0hewBCPTDrV.jpg",
       "backdropPath": "https://image.tmdb.org/t/p/w500/yiWfT2Bl1Nul3Xie39Ahs3FqSjA.jpg",
       "releaseDate": "2027-01-15",
-      "rating": 6.178,
+      "rating": 6.176,
+      "mediaType": "movie"
+    },
+    {
+      "id": 1364629,
+      "type": "tmdb",
+      "title": "无名女孩",
+      "originalTitle": "无名女孩",
+      "description": "一个有着三个不同名字的中国年轻女子在摸索自己的过去、现在和未来时的动荡生活——每一个名字都受到抚养她的家庭的不同动态的影响。",
+      "posterPath": "https://image.tmdb.org/t/p/w500/rbnvO3nieS6amv7D00YruqRMEMd.jpg",
+      "backdropPath": "https://image.tmdb.org/t/p/w500/drxcijx3V0iaLIL4ibfRAi1wySQ.jpg",
+      "releaseDate": "2027-01-23",
+      "rating": 0,
       "mediaType": "movie"
     },
     {
@@ -373,18 +385,6 @@
       "backdropPath": "https://image.tmdb.org/t/p/w500/y3j0JkvgKNN9hhDxLwp1xEmhFme.jpg",
       "releaseDate": "2027-01-15",
       "rating": 6.8,
-      "mediaType": "movie"
-    },
-    {
-      "id": 1364629,
-      "type": "tmdb",
-      "title": "无名女孩",
-      "originalTitle": "无名女孩",
-      "description": "一个有着三个不同名字的中国年轻女子在摸索自己的过去、现在和未来时的动荡生活——每一个名字都受到抚养她的家庭的不同动态的影响。",
-      "posterPath": "https://image.tmdb.org/t/p/w500/rbnvO3nieS6amv7D00YruqRMEMd.jpg",
-      "backdropPath": "https://image.tmdb.org/t/p/w500/drxcijx3V0iaLIL4ibfRAi1wySQ.jpg",
-      "releaseDate": "2027-01-23",
-      "rating": 0,
       "mediaType": "movie"
     },
     {
@@ -460,25 +460,25 @@
       "mediaType": "movie"
     },
     {
-      "id": 1891870,
+      "id": 1892547,
       "type": "tmdb",
-      "title": "诛恶",
-      "originalTitle": "诛恶",
-      "description": "暴雨夜杀人埋尸、贫民窟拐卖妇女儿童、城中村暴力强拆夺命，黑恶势力(六蚂蝗）恶行横跨三十年，人性之恶层层撕开。刑警队长陈峰阳见证无数家庭家破人亡，战友殉职。即使褪去警服仍执念不灭，孤身奔赴边境，手刃六蚂蝗，誓要让累累血债，终得血偿。",
-      "posterPath": "https://image.tmdb.org/t/p/w500/UQnQuat9DA2zkOex6XIXYP2tBF.jpg",
-      "backdropPath": null,
-      "releaseDate": "2027-01-08",
+      "title": "喜剧犟人",
+      "originalTitle": "喜剧犟人",
+      "description": "数十年舞台，一个“犟”字，台前幕后，尽在其中。戏台见众生，犟心守本真。",
+      "posterPath": "https://image.tmdb.org/t/p/w500/2hEYzCOLQdbm1x73Kf5BRoBUaLR.jpg",
+      "backdropPath": "https://image.tmdb.org/t/p/w500/lIvfm1XjvqOrrOv3D0ujnxE0ap3.jpg",
+      "releaseDate": "2027-01-06",
       "rating": 0,
       "mediaType": "movie"
     },
     {
-      "id": 1891874,
+      "id": 1893255,
       "type": "tmdb",
-      "title": "天使的守望",
-      "originalTitle": "天使的守望",
-      "description": "在闽南的乡村，张医生把最好的岁月留给了乡亲。田埂古巷，留下她匆匆的脚步；家家户户，记着他温暖的身影。尽管收入微薄、条件艰苦，她仍数十年坚守，以仁心仁术守护一方安康。年轻医学生时光的到来，让这份坚守有了新的延续。他们医治病痛，抚慰人心，用平凡书写不凡。乡村医生的伟大，正藏在日复一日的默默守护中，为乡亲撑起安稳，也点亮希望。",
-      "posterPath": "https://image.tmdb.org/t/p/w500/81m00YQwOWOqhbIj3B9ziHZQ6eq.jpg",
-      "backdropPath": "https://image.tmdb.org/t/p/w500/hzf0N2fBmXzhTMjQFZJfpgDgeXw.jpg",
+      "title": "听 风在耳后",
+      "originalTitle": "听 风在耳后",
+      "description": "影片讲述短道速滑少年林念因一次赛场事故陷入自责，进入大学后加入越野滑雪队，在伙伴与教练的陪伴下重新面对过去、找回勇气。影片以冰雪运动为载体，展现青年成长、担当，珍惜伙伴、尊重规则、勇敢前行的价值观。",
+      "posterPath": "https://image.tmdb.org/t/p/w500/exStnyJ3yKfG0rlhUoFtrgrxzi9.jpg",
+      "backdropPath": null,
       "releaseDate": "2027-01-08",
       "rating": 0,
       "mediaType": "movie"
