@@ -1,5 +1,5 @@
 {
-  "last_updated": "2027-01-02T05:55:21.418+08:00",
+  "last_updated": "2027-01-03T04:27:09.140+08:00",
   "now_playing": [
     {
       "id": 1003596,
@@ -8,9 +8,9 @@
       "originalTitle": "Avengers: Doomsday",
       "description": "来自三个截然不同宇宙、深受喜爱的英雄们，被命运推向一场生死对决，并共同面对前所未见、足以威胁万物存亡的终极危机。漫威电影宇宙的多重宇宙传奇将由此翻开全新篇章。",
       "posterPath": "https://image.tmdb.org/t/p/w500/8vLatLOSrVS5nyljHw6lBWA5aBu.jpg",
-      "backdropPath": "https://image.tmdb.org/t/p/w500/9N21RJNwDuYJP5M0Of3mN4xG3IA.jpg",
+      "backdropPath": "https://image.tmdb.org/t/p/w500/tXNt66khUBZcusc22INKCeGRr4l.jpg",
       "releaseDate": "2026-12-16",
-      "rating": 6.483,
+      "rating": 6.465,
       "mediaType": "movie"
     },
     {
@@ -22,7 +22,7 @@
       "posterPath": "https://image.tmdb.org/t/p/w500/KDlLzHTTE7vjplaXT5SfRZahwZ.jpg",
       "backdropPath": "https://image.tmdb.org/t/p/w500/i5E9H7Ik0u61ylDDTbmUpTL3Yw.jpg",
       "releaseDate": "2026-12-31",
-      "rating": 7.4,
+      "rating": 7.397,
       "mediaType": "movie"
     },
     {
@@ -46,7 +46,7 @@
       "posterPath": "https://image.tmdb.org/t/p/w500/pJ39749QfmtCJELCct9JzMTtrjE.jpg",
       "backdropPath": "https://image.tmdb.org/t/p/w500/fAccm71iLrz8MTZ5ite2hgWV7I4.jpg",
       "releaseDate": "2021-10-22",
-      "rating": 7.788,
+      "rating": 7.789,
       "mediaType": "movie"
     },
     {
@@ -58,7 +58,7 @@
       "posterPath": "https://image.tmdb.org/t/p/w500/8AKvV4bJsfUBUZ7cgW41iv3EYaG.jpg",
       "backdropPath": "https://image.tmdb.org/t/p/w500/egKlexikp6Gty2xgd7TacPnS3oF.jpg",
       "releaseDate": "2026-11-27",
-      "rating": 7.713,
+      "rating": 7.711,
       "mediaType": "movie"
     },
     {
@@ -70,7 +70,7 @@
       "posterPath": "https://image.tmdb.org/t/p/w500/8arjWHYY8BcHEZ3qO7Jk35pRGT1.jpg",
       "backdropPath": "https://image.tmdb.org/t/p/w500/ieAytQ8YcWEZGQpbBy7vHVddwd.jpg",
       "releaseDate": "2026-12-26",
-      "rating": 7.146,
+      "rating": 6.6,
       "mediaType": "movie"
     },
     {
@@ -82,7 +82,7 @@
       "posterPath": "https://image.tmdb.org/t/p/w500/jsAhBolI6Rn9Iva635bNf27rJc2.jpg",
       "backdropPath": "https://image.tmdb.org/t/p/w500/wdjW11Tp4w9EfDBxbjyBJvDVHDA.jpg",
       "releaseDate": "2026-11-27",
-      "rating": 6.507,
+      "rating": 6.503,
       "mediaType": "movie"
     },
     {
@@ -94,7 +94,19 @@
       "posterPath": "https://image.tmdb.org/t/p/w500/2cmkk84vXmcQWtjAurvHuvgD53Z.jpg",
       "backdropPath": "https://image.tmdb.org/t/p/w500/9vVJCgiUJXbUSFOz1P4QOxHYnUU.jpg",
       "releaseDate": "2026-12-05",
-      "rating": 7.4,
+      "rating": 7.34,
+      "mediaType": "movie"
+    },
+    {
+      "id": 1165369,
+      "type": "tmdb",
+      "title": "戴高乐之战：我写下你的名字",
+      "originalTitle": "La Bataille de Gaulle : J'écris ton nom",
+      "description": "1943年，戴高乐在伦敦面临盟军的不信任，尤其是罗斯福试图以吉罗将军取代他。在这场外交较量中，他得到让·穆兰和勒克莱尔将军的支持。传记片《戴高乐之战》两部曲第二部。改编自朱利安·杰克逊书籍《戴高乐将军》。",
+      "posterPath": "https://image.tmdb.org/t/p/w500/k1qRZx7kEACuhMT5hCQFdpeVsnB.jpg",
+      "backdropPath": "https://image.tmdb.org/t/p/w500/xxV9AJ3n5izxUd88UduwroYqXZp.jpg",
+      "releaseDate": "2026-12-25",
+      "rating": 7.88,
       "mediaType": "movie"
     },
     {
@@ -122,18 +134,6 @@
       "mediaType": "movie"
     },
     {
-      "id": 1165369,
-      "type": "tmdb",
-      "title": "戴高乐之战：我写下你的名字",
-      "originalTitle": "La Bataille de Gaulle : J'écris ton nom",
-      "description": "1943年，戴高乐在伦敦面临盟军的不信任，尤其是罗斯福试图以吉罗将军取代他。在这场外交较量中，他得到让·穆兰和勒克莱尔将军的支持。传记片《戴高乐之战》两部曲第二部。改编自朱利安·杰克逊书籍《戴高乐将军》。",
-      "posterPath": "https://image.tmdb.org/t/p/w500/k1qRZx7kEACuhMT5hCQFdpeVsnB.jpg",
-      "backdropPath": "https://image.tmdb.org/t/p/w500/xxV9AJ3n5izxUd88UduwroYqXZp.jpg",
-      "releaseDate": "2026-12-25",
-      "rating": 7.889,
-      "mediaType": "movie"
-    },
-    {
       "id": 1165366,
       "type": "tmdb",
       "title": "戴高乐之战：淬炼时代",
@@ -142,7 +142,7 @@
       "posterPath": "https://image.tmdb.org/t/p/w500/2IZciUJOqEZPZzOF3Jm09EGZefI.jpg",
       "backdropPath": "https://image.tmdb.org/t/p/w500/eZA5G4Ahe02jpVnF3bzy02F5wqD.jpg",
       "releaseDate": "2026-12-08",
-      "rating": 7.784,
+      "rating": 7.777,
       "mediaType": "movie"
     },
     {
@@ -155,6 +155,18 @@
       "backdropPath": "https://image.tmdb.org/t/p/w500/b7xQ5fuyVO4c24igizCfPgF6n7q.jpg",
       "releaseDate": "2018-01-19",
       "rating": 8.091,
+      "mediaType": "movie"
+    },
+    {
+      "id": 1357301,
+      "type": "tmdb",
+      "title": "无名之辈：意义非凡",
+      "originalTitle": "无名之辈：意义非凡",
+      "description": "一笔回不来的账，即将燃尽小老板工厂里摇摇欲坠的灯火，更要熄灭工人们回家的希望。 一根断指，紧紧扼住了意大利龙王帮老江湖们残破的咽喉，更戳碎了年轻人辞旧迎新的幻想。 隔着半个地球，两桩倒霉事，在年末的寒风里撞了个满怀。生路还没找着，麻烦已经成团。新年的钟声就要敲响，谁能给这一地烂摊子指条明路?",
+      "posterPath": "https://image.tmdb.org/t/p/w500/rJ7ERHJldGvTyXd4YpwBiQrQemn.jpg",
+      "backdropPath": "https://image.tmdb.org/t/p/w500/d9P7YVYXJwZKBnWJ8G1QuteRQGk.jpg",
+      "releaseDate": "2026-12-31",
+      "rating": 8,
       "mediaType": "movie"
     },
     {
@@ -178,7 +190,7 @@
       "posterPath": "https://image.tmdb.org/t/p/w500/ytOxdx2jwJtRgx8jc0kUqp6HMnD.jpg",
       "backdropPath": "https://image.tmdb.org/t/p/w500/4t8IXJF4umwCfbdpeKLvlN3zkKp.jpg",
       "releaseDate": "2026-11-28",
-      "rating": 7.2,
+      "rating": 7.204,
       "mediaType": "movie"
     },
     {
@@ -190,7 +202,19 @@
       "posterPath": "https://image.tmdb.org/t/p/w500/gVkcQybYz3Xj48TyEu086PelFhw.jpg",
       "backdropPath": "https://image.tmdb.org/t/p/w500/nLOXUrCKxCbQtezUbXWUZbOlX7T.jpg",
       "releaseDate": "2026-12-04",
-      "rating": 5.871,
+      "rating": 5.883,
+      "mediaType": "movie"
+    },
+    {
+      "id": 1424330,
+      "type": "tmdb",
+      "title": "林冲：风雪山神庙",
+      "originalTitle": "林冲：风雪山神庙",
+      "description": "忍无可忍，不必再忍！痛快掀桌！燃爆跨年！中国文学史上的赛级热血复仇名场面，林冲故事首登大银幕，看老实人如何绝地反杀，拿下大结果！ 北宋末年，贪腐横行、小人当道。八十万禁军教头林冲遭连环陷害，蒙冤发配沧州。他一忍再忍只求安稳，却换来无耻小人一狠再狠赶尽杀绝。老实人被逼至绝境，忍无可忍，便不必再忍！风雪之中，他提枪而起，新仇旧账，一并清算！",
+      "posterPath": "https://image.tmdb.org/t/p/w500/lCq7uJGdWauEReP4CTHJg3gscnH.jpg",
+      "backdropPath": "https://image.tmdb.org/t/p/w500/5FUKRbCqqfYIlIdVDC1SbkHFbnp.jpg",
+      "releaseDate": "2026-12-26",
+      "rating": 7,
       "mediaType": "movie"
     },
     {
@@ -202,7 +226,7 @@
       "posterPath": "https://image.tmdb.org/t/p/w500/1XaadQbZVQ27Kk2aekVYC1nUlLX.jpg",
       "backdropPath": "https://image.tmdb.org/t/p/w500/iYivIgRjEbxsS3Jgt64k4zpCTyv.jpg",
       "releaseDate": "2026-11-27",
-      "rating": 6.8,
+      "rating": 6.806,
       "mediaType": "movie"
     },
     {
@@ -216,30 +240,6 @@
       "releaseDate": "2026-11-28",
       "rating": 5.4,
       "mediaType": "movie"
-    },
-    {
-      "id": 1841905,
-      "type": "tmdb",
-      "title": "像风一样自由",
-      "originalTitle": "像风一样自由",
-      "description": "女主角伊娜(屈菁菁饰)和未婚夫古兵(范逸臣饰)历经7年的爱情长跑后，终于决定走入婚姻的殿堂。然而在婚礼前夕，伊娜却打包行装只身奔赴古老的村落……",
-      "posterPath": "https://image.tmdb.org/t/p/w500/1cuvc6ovOqBrEm6Nxtvu9doY7tK.jpg",
-      "backdropPath": "https://image.tmdb.org/t/p/w500/lEyluO4WrXLnlhJt4E4vDU7C96F.jpg",
-      "releaseDate": "2026-11-27",
-      "rating": 0,
-      "mediaType": "movie"
-    },
-    {
-      "id": 1650345,
-      "type": "tmdb",
-      "title": "指尖谋杀",
-      "originalTitle": "指尖谋杀",
-      "description": "　　一次随手敲击，正在无声吞噬每个人。 　　一段被篡改的影像流传开来，铺天盖地的流言将当事人陈云舒（周依然 饰）推向社会性死亡，无差别围猎不断发酵。始料未及的突发事件层层叠加，反转频出，未婚夫王铮（梁靖康 饰）、检察官丁凡（周放 饰）、好友俞蓉（曾梦雪 饰）等等，越来越多的人被卷入，事态向着更加扑朔迷离的方向发展。受害者、加害者、旁观者、被牵连者，人人都拿着一把“指尖刀”，人人又都被“指尖刀”捅伤。是谁隐匿在黑暗中操控着这一切？真相又是什么？",
-      "posterPath": "https://image.tmdb.org/t/p/w500/ddIQCbb4NnEQ9HsVuokYgRqmH4T.jpg",
-      "backdropPath": "https://image.tmdb.org/t/p/w500/tPfsiWaYvcshAqMA6AjYcSMgl0D.jpg",
-      "releaseDate": "2026-11-28",
-      "rating": 6,
-      "mediaType": "movie"
     }
   ],
   "upcoming": [
@@ -252,19 +252,7 @@
       "posterPath": "https://image.tmdb.org/t/p/w500/50vd3yjoLEr9bI7ATAgdNzLD8sa.jpg",
       "backdropPath": "https://image.tmdb.org/t/p/w500/a8xudyesPoFALJ7l56MY27MJivu.jpg",
       "releaseDate": "2027-01-09",
-      "rating": 6.883,
-      "mediaType": "movie"
-    },
-    {
-      "id": 8966,
-      "type": "tmdb",
-      "title": "暮光之城",
-      "originalTitle": "Twilight",
-      "description": "17岁的贝拉·斯旺搬到华盛顿州福克斯小镇，与父亲一起生活。在新学校，她结识了神秘的爱德华·卡伦，并逐渐发现他隐藏着一个令人震惊的秘密——他是一名吸血鬼。一段危险的爱情也由此展开。改编自斯蒂芬妮·梅尔的同名小说。",
-      "posterPath": "https://image.tmdb.org/t/p/w500/rBthj7T20s4d1MMUcFK34PsDzkv.jpg",
-      "backdropPath": "https://image.tmdb.org/t/p/w500/weAYfu6FfrNxEDJ3xH1XpgQcqUv.jpg",
-      "releaseDate": "2009-11-25",
-      "rating": 6.266,
+      "rating": 6.884,
       "mediaType": "movie"
     },
     {
@@ -277,6 +265,18 @@
       "backdropPath": "https://image.tmdb.org/t/p/w500/zrjfnlSoBOdl6V5ph86tysQ6xBa.jpg",
       "releaseDate": "2027-01-15",
       "rating": 0,
+      "mediaType": "movie"
+    },
+    {
+      "id": 8966,
+      "type": "tmdb",
+      "title": "暮光之城",
+      "originalTitle": "Twilight",
+      "description": "17岁的贝拉·斯旺搬到华盛顿州福克斯小镇，与父亲一起生活。在新学校，她结识了神秘的爱德华·卡伦，并逐渐发现他隐藏着一个令人震惊的秘密——他是一名吸血鬼。一段危险的爱情也由此展开。改编自斯蒂芬妮·梅尔的同名小说。",
+      "posterPath": "https://image.tmdb.org/t/p/w500/rBthj7T20s4d1MMUcFK34PsDzkv.jpg",
+      "backdropPath": "https://image.tmdb.org/t/p/w500/weAYfu6FfrNxEDJ3xH1XpgQcqUv.jpg",
+      "releaseDate": "2009-11-25",
+      "rating": 6.266,
       "mediaType": "movie"
     },
     {
@@ -312,7 +312,7 @@
       "posterPath": "https://image.tmdb.org/t/p/w500/lKqnD6PxYiACOWniWhL9HMqrtYc.jpg",
       "backdropPath": "https://image.tmdb.org/t/p/w500/6Awt8LLvjnpcrBuxn6VQebwKyPS.jpg",
       "releaseDate": "2012-10-23",
-      "rating": 6.171,
+      "rating": 6.2,
       "mediaType": "movie"
     },
     {
@@ -324,7 +324,7 @@
       "posterPath": "https://image.tmdb.org/t/p/w500/vbe6RYcew9zbIe2EPADygGwWs7B.jpg",
       "backdropPath": "https://image.tmdb.org/t/p/w500/dF2c20sRDgySZLaLS2OUerL07sz.jpg",
       "releaseDate": "2027-01-14",
-      "rating": 5.972,
+      "rating": 6,
       "mediaType": "movie"
     },
     {
@@ -336,7 +336,7 @@
       "posterPath": "https://image.tmdb.org/t/p/w500/b2TqYJgsQ8BvRI2N2UX4xyIIeDX.jpg",
       "backdropPath": "https://image.tmdb.org/t/p/w500/qkl57wzSFrpi2sRpoc2mZJbMuLP.jpg",
       "releaseDate": "2027-01-22",
-      "rating": 6.445,
+      "rating": 6.4,
       "mediaType": "movie"
     },
     {
@@ -348,7 +348,7 @@
       "posterPath": "https://image.tmdb.org/t/p/w500/vOYLucRjpDz1FH2a0hewBCPTDrV.jpg",
       "backdropPath": "https://image.tmdb.org/t/p/w500/yiWfT2Bl1Nul3Xie39Ahs3FqSjA.jpg",
       "releaseDate": "2027-01-15",
-      "rating": 6.176,
+      "rating": 6.2,
       "mediaType": "movie"
     },
     {
@@ -388,6 +388,18 @@
       "mediaType": "movie"
     },
     {
+      "id": 1690780,
+      "type": "tmdb",
+      "title": "明天，会更好",
+      "originalTitle": "明天，会更好",
+      "description": "王牌主持人沈佳（周迅 饰），在耀眼的职业光环背后，个人生活却溃不成军。 一边是长期“缺位”的丈夫（王骁 饰），一边是高压下失语的女儿（文淇 饰），更有性格执拗、正与家族遗传病抗争的父亲（田壮壮 饰）。当名存实亡的婚姻以离婚收场，命运也开了最残酷的玩笑。当记忆开始褪色，沈佳能否在遗忘之前，重新找回自我？那些与家人共同经历的甜酸苦辣，最终还能留下多少痕迹？",
+      "posterPath": "https://image.tmdb.org/t/p/w500/p3SfKD2KCQFSevpxLlQk5uY0AEP.jpg",
+      "backdropPath": "https://image.tmdb.org/t/p/w500/oCBCXYEkplayWgUCYCdwHGGB9iv.jpg",
+      "releaseDate": "2026-12-24",
+      "rating": 0,
+      "mediaType": "movie"
+    },
+    {
       "id": 1866943,
       "type": "tmdb",
       "title": "少年歌行",
@@ -408,18 +420,6 @@
       "posterPath": "https://image.tmdb.org/t/p/w500/ksCzZlbiHEPZhiJAAlMNiRgMmId.jpg",
       "backdropPath": "https://image.tmdb.org/t/p/w500/A3kcA5K3CFaMSq5lTz7bVKP1Lpk.jpg",
       "releaseDate": "2027-01-15",
-      "rating": 0,
-      "mediaType": "movie"
-    },
-    {
-      "id": 1690780,
-      "type": "tmdb",
-      "title": "明天，会更好",
-      "originalTitle": "明天，会更好",
-      "description": "王牌主持人沈佳（周迅 饰），在耀眼的职业光环背后，个人生活却溃不成军。 一边是长期“缺位”的丈夫（王骁 饰），一边是高压下失语的女儿（文淇 饰），更有性格执拗、正与家族遗传病抗争的父亲（田壮壮 饰）。当名存实亡的婚姻以离婚收场，命运也开了最残酷的玩笑。当记忆开始褪色，沈佳能否在遗忘之前，重新找回自我？那些与家人共同经历的甜酸苦辣，最终还能留下多少痕迹？",
-      "posterPath": "https://image.tmdb.org/t/p/w500/p3SfKD2KCQFSevpxLlQk5uY0AEP.jpg",
-      "backdropPath": "https://image.tmdb.org/t/p/w500/oCBCXYEkplayWgUCYCdwHGGB9iv.jpg",
-      "releaseDate": "2026-12-24",
       "rating": 0,
       "mediaType": "movie"
     },
@@ -472,14 +472,14 @@
       "mediaType": "movie"
     },
     {
-      "id": 1893255,
+      "id": 1885021,
       "type": "tmdb",
-      "title": "听 风在耳后",
-      "originalTitle": "听 风在耳后",
-      "description": "影片讲述短道速滑少年林念因一次赛场事故陷入自责，进入大学后加入越野滑雪队，在伙伴与教练的陪伴下重新面对过去、找回勇气。影片以冰雪运动为载体，展现青年成长、担当，珍惜伙伴、尊重规则、勇敢前行的价值观。",
-      "posterPath": "https://image.tmdb.org/t/p/w500/exStnyJ3yKfG0rlhUoFtrgrxzi9.jpg",
+      "title": "一双绣球草鞋",
+      "originalTitle": "一双绣球草鞋",
+      "description": "1934年10月，红军长征从于都出发时，黄春绣织好一双黄麻草鞋，送给未婚夫谢志坚，嘱咐他革命胜利后回到她的身边。长征路上谢志坚多次立下战功，却光荣负伤。解放后，谢志坚带着那双草鞋回到家乡，寻找未婚妻……",
+      "posterPath": "https://image.tmdb.org/t/p/w500/yy6n0MjmLnmJ41mgxekYy3foyd2.jpg",
       "backdropPath": null,
-      "releaseDate": "2027-01-08",
+      "releaseDate": "2027-01-26",
       "rating": 0,
       "mediaType": "movie"
     }
